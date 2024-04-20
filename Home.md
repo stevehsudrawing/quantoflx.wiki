@@ -4,7 +4,7 @@
 
 > ## Get Started
 > It describes how to install and use Quanto Flx.
-> ## Docs of Pre-Installed Packages
+> ## [Docs of Pre-Installed Packages](/SteveHsuDrawing/quantoflx/wiki/Docs-of-Pre‐Installed-Packages)
 > They detail each skin of the pre-installed Package.
 > ## Troubleshooting
 > It describes some common issues and how to fix them.
