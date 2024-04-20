@@ -3,10 +3,10 @@
 # Where do you start?
 
 > ## Get Started
-> This article describes how to install and use Quanto Flx.
-> ## Personalization
-> You'll learn how to better use Quanto Flx to decorate your desktop.
+> It describes how to install and use Quanto Flx.
+> ## Docs of Pre-Installed Packages
+> They detail each skin of the pre-installed Package.
 > ## Troubleshooting
-> This article describes some common issues and how to fix them.
+> It describes some common issues and how to fix them.
 > ## Quanto Flx Package Design Specifications
 > Learn about how to make a skin under Quanto Flx.
