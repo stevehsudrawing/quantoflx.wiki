@@ -4,6 +4,8 @@
 
 > ## Get Started
 > It describes how to install and use Quanto Flx.
+> ## Docs of Global Settings
+> This article may help you customize Quanto Flx.
 > ## [Docs of Pre-Installed Packages](/SteveHsuDrawing/quantoflx/wiki/Docs-of-Pre‐Installed-Packages)
 > They detail each skin of the pre-installed Package.
 > ## Troubleshooting
