@@ -101,12 +101,12 @@ There are no operations available.
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| String Align | Selection | - Left<br>- Center<br>- Right | Center | It's about the way the text is arranged. Only available in 2x1 and 4x2 styles. |
+| String Align | Selection | `Left` `Center` `Right` | `Center` | It's about the way the text is arranged. Only available in 2x1 and 4x2 styles. |
 | Always Hide `Second` | Boolean Value | OFF / ON | OFF | If not enabled, seconds will only be hidden when Energy-Saving Mode is on. |
 | Hide `AM/PM` | Boolean Value | OFF / ON | OFF | Only available in 2x2 and 4x4 styles. |
 | Show Second Hand instead of a Circle | Boolean Value | OFF / ON | OFF | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/41e26623-bf63-4065-b635-b67e04de31e3). Only available in 2x2 and 4x4 styles. |
 | Show Clock Face | Boolean Value | OFF / ON | ON | Only available in 2x2 and 4x4 styles. |
-| Number Type | Selection | - None<br>- Western Arabic<br>- Roman<br>- Chinese Double Hour | None | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/42a0fa69-983a-498e-a21a-f0597de1cbe7). Only available in 4x4 style. |
+| Number Type | Selection | `None` `Western Arabic` `Roman` `Chinese Double Hour` | `None` | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/42a0fa69-983a-498e-a21a-f0597de1cbe7). Only available in 4x4 style. |
 | Display numbers elsewhere | Boolean Value | OFF / ON | OFF | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/42a0fa69-983a-498e-a21a-f0597de1cbe7). Only available in 4x4 style. |
 | Text Position Offset (Horizontal/Vertical) | Integer | Any integer | 0 | If the numbers displayed on the skin are in the wrong position, you can try adjusting these values. Only available in 4x4 style. |
 
@@ -171,7 +171,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Path | Text Value | A local path | `%HOMEDRIVE%%HOMEPATH%\Desktop` | Select a folder you want to display. |
-| Title | Text Value | Any text | `[Ms.DftTte]`, the name of this folder | You can customize the title of this skin. |
+| Title | Text Value | Any text | `[Ms.DftTte]` | You can customize the title of this skin. |
 | Quantity | Integer | 4 ~ 32 | 6 | Defines the capacity of this skin. This will determine the size of it. |
 | Dynamic Quantity | Boolean Value | OFF / ON | OFF | If enabled, this skin will change its size based on the quantity of files in the folder. |
 | Hide Extensions | Boolean Value | OFF / ON | ON | If turned off, files will show their full name. |
@@ -253,8 +253,8 @@ When the cursor is moved over it, the skin's appearance will change and some but
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| Plugin | Selection | - NowPlaying<br>- WebNowPlaying | NowPlaying | This relates to how this skin works. See `Recommended Settings` below for details. |
-| Player Name | Selection | - AIMP<br>- CAD<br>- iTunes<br>- Spotify<br>- Winamp<br>- WMP<br>- WLM | WMP | This relates to how this skin works. See `Recommended Settings` below for details. It only works when the `Plugin` is `NowPlaying`. |
+| Plugin | Selection | `NowPlaying` `WebNowPlaying` | `NowPlaying` | This relates to how this skin works. See `Recommended Settings` below for details. |
+| Player Name | Selection | `AIMP` `CAD` `iTunes` `Spotify` `Winamp` `WMP` `WLM` | `WMP` | This relates to how this skin works. See `Recommended Settings` below for details. It only works when the `Plugin` is `NowPlaying`. |
 | Player Path | Text Value | A local path | `%ProgramFiles(x86)%\Windows Media Player\wmplayer.exe` | This option determines the executable program that opens when "Open" is clicked. |
 
 #### Recommended Settings
@@ -342,7 +342,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 |-|-|-|-|-|
 | Width | Integer | 2 ~ 16 | 4 | The custom width of this skin. | 
 | Enable `Quick Resize` | Boolean Value | OFF / ON | ON | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden in `Customizable Size` style. |
-| Search Engine | Selection | - Baidu<br> - Google<br> - Microsoft Bing<br> - Wikipedia<br> - Yahoo!<br> - Yandex<br> | Microsoft Bing | Choose a search engine that you commonly use. |
+| Search Engine | Selection | `Baidu` `Google` `Microsoft Bing` `Wikipedia` `Yahoo!` `Yandex` | `Microsoft Bing` | Choose a search engine that you commonly use. |
 | Hotkey | Text Value | A vaild key combination | `Crtl /` | Separate the two keys with a space. If you do not need to use it, leave it blank. |
 | Cylindrical | Boolean Value | OFF / ON | OFF | If enabled, the skin's appearance will become cylindrical. |
 
@@ -379,7 +379,7 @@ Only available in `Customizable Size` style: Drag <picture><source media="(prefe
 | Width | Integer | 2 ~ 16 | 4 | The custom width of this skin in `Customizable Size` style. |
 | Height | Integer | 2 ~ 16 | 2 | The custom height of this skin in `Customizable Size` style. |
 | Enable `Quick Resize` | Boolean Value | OFF / ON | ON | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden in `Customizable Size` style. |
-| Icon Style | Selection | - Windows 11<br>- Windows 8/10<br>- Windows 7<br>- Custom Image<br> | (Depends on the system you're using) | The first three icons will be colored according to the Accent Color. If you select `Custom Image`, you must select a valid image. |
+| Icon Style | Selection | `Windows 11` `Windows 8/10` `Windows 7` `Custom Image`<br> | (Depends on the system you're using) | The first three icons will be colored according to the Accent Color. If you select `Custom Image`, you must select a valid image. |
 | Custom Image | Text Value | The path of any image | `#@#Image\Null.png` | It only works when the `Icon Style` is `Custom Image`. |
 | Fill entire panel with image | Boolean Value | OFF / ON | OFF | If enabled, the image fills the entire skin. It only works when the `Icon Style` is `Custom Image`. |
 
@@ -417,9 +417,9 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 |-|-|-|-|-|
 | Width | Integer | 2 ~ 16 | 4 | The custom width of this skin in `Customizable Size` style. |
 | Height | Integer | 2 ~ 16 | 4 | The custom height of this skin in `Customizable Size` style. |
-| Color | Selection | Default / Yellow / Green / Pink / Purple / Blue / Gray / Charcoal | Default | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/1c94802f-b6da-4ead-96b5-6192469143f1). |
+| Color | Selection | `Default` `Yellow` `Green` `Pink` `Purple` `Blue` `Gray` `Charcoal` | `Default` | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/1c94802f-b6da-4ead-96b5-6192469143f1). |
 | Font | Text Value | Any font installed in your device | (Default Font) | The set font only affects its content. |
-| String Align | Selection | LeftTop / LeftCenter / LeftBottom / CenterTop / CenterCenter / CenterBottom / RightTop / RightCenter / RightBottom | Center | It's about the way the text is arranged. |
+| String Align | Selection | `Left Top` `Left Center` `Left Bottom` `Center Top` `Center Center` `Center Bottom` `Right Top` `Right Center` `Right Bottom` | `Left Top` | It's about the way the text is arranged. |
 | Hide Title | Boolean Value | OFF / ON | OFF | If enabled, its content will fill the entire skin. |
 
 ### Other Related Configuration Files
@@ -461,7 +461,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Quantity | Integer | 1 ~ 8 | 3 | Defines the capacity of this skin. This will determine the size of it. |
-| Title | Text Value | Any text | `To-Do List` | You can customize the title of this skin. |
+| Title | Text Value | Any text | `#Tm.To_Do_List#` | You can customize the title of this skin. |
 
 ## Weather
 ### Usage
