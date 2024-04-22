@@ -4,10 +4,13 @@
 
 > ## Get Started
 > It describes how to install and use Quanto Flx.
-> ## Docs of Global Settings
-> This article may help you customize Quanto Flx.
-> ## [Docs of Pre-Installed Packages](/SteveHsuDrawing/quantoflx/wiki/Docs-of-Pre‐Installed-Packages)
-> They detail each skin of the pre-installed Package.
+> ## Documents of Global Settings & Pre-Installed Packages
+> These documents may help you customize Quanto Flx.
+> - Global Settings
+> - [Quanto Flx Gadgets](/SteveHsuDrawing/quantoflx/wiki/Document-of-%22Quanto-Flx-Gadgets%22-Package)
+> - Quanto Flx Miscellaneous
+> - Quanto Flx Shortcuts
+> - Quanto Flx System
 > ## Troubleshooting
 > It describes some common issues and how to fix them.
 > ## Quanto Flx Package Design Specifications
