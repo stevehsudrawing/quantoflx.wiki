@@ -1,13 +1,10 @@
 > [!NOTE]
 > This article is still under construction.
 
-Quanto Flx comes with four pre-installed packages:
-- [Quanto Flx Gadgets](#Quanto-Flx-Gadgets)
-- [Quanto Flx Miscellaneous](#Quanto-Flx-Miscellaneous)
-- [Quanto Flx Shortcuts](#Quanto-Flx-Shortcuts)
-- [Quanto Flx System](#Quanto-Flx-System)
+> [!TIP]
+> Use a widescreen device such as a computer or tablet to view this page for better readability.
 
-# Quanto Flx Gadgets
+# Content
 
 | Item | Item | Item | Item |
 |:-:|:-:|:-:|:-:|
@@ -22,7 +19,7 @@ Quanto Flx comes with four pre-installed packages:
   <img alt="Calculator Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/ed75f1ae-64cf-4e28-b0cc-8ec40ce5f939" align="right" width="32" height="32">
 </picture>
 
-## Calculator
+# Calculator
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/388bbf5e-8d37-49db-a277-82e4a5df37dd">
@@ -32,11 +29,17 @@ Quanto Flx comes with four pre-installed packages:
 
 A simple desktop calculator.
 
-### Usage
+## Usage
 
-Click the button to enter calculations into the calculator. Click "=" to display the operation result, and click "C" to clear the input content.
+Click buttons to enter the formula into the calculator. Click "=" to display the operation result, and click "C" to clear the input content.
 
-### Skin Settings
+## Extra Context Menu
+
+| Option | Description |
+|-|-|
+| Copy the Value | Copy the calculation in the calculator. |
+
+## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -48,7 +51,7 @@ Click the button to enter calculations into the calculator. Click "=" to display
  <img alt="Calendar Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/7c56d114-7c76-474c-bbee-e54295b16e6c" align="right" width="32" height="32">
 </picture>
 
-## Calendar
+# Calendar
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/629746af-fb48-47a3-84ce-0b9c9b25d892">
@@ -58,20 +61,20 @@ Click the button to enter calculations into the calculator. Click "=" to display
 
 Shows today's date or the calendar for the month.
 
-### Usage
+## Usage
 
 For 2x2 styles, there are no operations available.
 
 For 4x4 style: Move the cursor to the highlighted date to view the holiday (if `Show Events` is turned on). Press `<` or slide the wheel up to switch to the previous month, and press `>` or slide the wheel down to switch to the next month. Click the text of year and month above to switch to today's month.
 
-### Skin Settings
+## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Start on Monday | Boolean Value | OFF / ON | OFF | Use Monday as the first day of the week. |
 | Show Events | Boolean Value | OFF / ON | ON | If turned off, holidays will not be displayed in the monthly calendar. |
 
-### Other Related Configuration Files
+## Other Related Configuration Files
 
 | Friendly File Name | Located in | Description |
 |-|-|-|
@@ -83,7 +86,7 @@ For 4x4 style: Move the cursor to the highlighted date to view the holiday (if `
  <img alt="Clock Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/58fb4661-0eff-4909-aeac-93c45fee8ed0" align="right" width="32" height="32">
 </picture>
 
-## Clock
+# Clock
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/2f948cab-3e35-447c-b0fb-7035151fac9d">
@@ -93,11 +96,11 @@ For 4x4 style: Move the cursor to the highlighted date to view the holiday (if `
 
 Displays the current time in the form of a digital or skeuomorphic clock.
 
-### Usage
+## Usage
 
 There are no operations available.
 
-### Skin Settings
+## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -116,7 +119,7 @@ There are no operations available.
  <img alt="Desktop Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/628b55ba-d139-4641-9fbc-fbd3e0ee60ad" align="right" width="32" height="32">
 </picture>
 
-## Desktop
+# Desktop
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/fb4eae09-55ec-4626-a458-cf21cfd002bb">
@@ -126,13 +129,13 @@ There are no operations available.
 
 Click to show or hide skins on the desktop.
 
-### Usage
+## Usage
 
 Click to show or hide skins on the desktop.
 
 Only available in `Customizable Size` style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
-### Skin Settings
+## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -146,7 +149,7 @@ Only available in `Customizable Size` style: Drag <picture><source media="(prefe
  <img alt="Folder Viewer Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/f569e4a5-7d4a-4eb3-99a8-f90fba895354" align="right" width="32" height="32">
 </picture>
 
-## Folder Viewer
+# Folder Viewer
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/a0d5ad83-9e9b-47f0-a454-4bd932055a51">
@@ -156,7 +159,7 @@ Only available in `Customizable Size` style: Drag <picture><source media="(prefe
 
 Displays the contents of a folder and can interact with files.
 
-### Usage
+## Usage
 
 This will only work if there are files in the selected folder.
 
@@ -166,7 +169,13 @@ When the quantity of files in the folder exceeds the capacity of this panel, you
 
 Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
-### Skin Settings
+## Extra Context Menu
+
+| Option | Description |
+|-|-|
+| Open this Folder via Explorer | Use Windows Explorer to open the folder displayed by this Folder Viewer. |
+
+## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -185,7 +194,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
  <img alt="Gallery Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/f8fead4b-bde7-4c76-8d4e-7f536845345e" align="right" width="32" height="32">
 </picture>
 
-## Gallery
+# Gallery
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/58848b38-c0fc-4b39-8e1c-a9aa8943e238">
@@ -195,7 +204,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 
 Shuffle images from a folder.
 
-### Usage
+## Usage
 
 When the cursor is placed over it, the action bar will appear.
 
@@ -205,7 +214,7 @@ Clicking the `Zoom` icon will use the image viewer to open the image. Clicking t
 
 Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
-### Skin Settings
+## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -221,7 +230,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
  <img alt="Media Control Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/05aeee2f-3806-4e80-89be-938152de3516" align="right" width="32" height="32">
 </picture>
 
-## Media Control
+# Media Control
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/00572c52-7c5e-4f50-83f2-1530cb6872cd">
@@ -231,7 +240,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 
 To control your music player in your fingertips.
 
-### Usage
+## Usage
 
 This skin will only work properly if your music player is playing music and this skin is configured correctly.
 
@@ -249,7 +258,7 @@ When the cursor is moved over it, the skin's appearance will change and some but
 |<picture> <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/c008b6f8-e7a3-4caf-8f1c-c2397d21b9d5"> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/8dc5fb3c-c89c-4c4e-b39f-000ed0c94bca"> <img alt="Like or Dislike" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/c008b6f8-e7a3-4caf-8f1c-c2397d21b9d5" width="54" height="24"></picture>| Like or Dislike. Shows only in certain modes |
 |<picture> <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/20141ed6-8235-4335-b495-c10301e12d32"> <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/a94f0852-f911-4483-be21-24360134a2ad"> <img alt="Stars" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/20141ed6-8235-4335-b495-c10301e12d32" width="144" height="24"></picture>| Rating. Shows only in certain modes |
 
-### Skin Settings
+## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -257,7 +266,7 @@ When the cursor is moved over it, the skin's appearance will change and some but
 | Player Name | Selection | `AIMP` `CAD` `iTunes` `Spotify` `Winamp` `WMP` `WLM` | `WMP` | This relates to how this skin works. See `Recommended Settings` below for details. It only works when the `Plugin` is `NowPlaying`. |
 | Player Path | Text Value | A local path | `%ProgramFiles(x86)%\Windows Media Player\wmplayer.exe` | This option determines the executable program that opens when "Open" is clicked. |
 
-#### Recommended Settings
+## Recommended Settings
 
 If you are using the following players, please set `Plugin` to `NowPlaying` and follow the following settings:
 
@@ -284,7 +293,7 @@ When you are using Last.fm Client, TTPlayer (千千靜聽), OpenPandora or Zune,
  <img alt="RSS Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/e434a81b-8c6b-498c-8c67-297f4d3e664e" align="right" width="32" height="32">
 </picture>
 
-## RSS
+# RSS
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/a9406778-e0fd-4968-8eb5-21a54f3ea71c">
@@ -294,7 +303,7 @@ When you are using Last.fm Client, TTPlayer (千千靜聽), OpenPandora or Zune,
 
 Keep track of the latest news from your RSS feeds.
 
-### Usage
+## Usage
 
 The content will only be displayed if the network conditions are normal, the target website is a normal RSS feed and the skin is configured correctly.
 
@@ -302,7 +311,7 @@ Click a title to open the pointed website. Scroll the wheel to browse the retrie
 
 Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
-### Skin Settings
+## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -320,7 +329,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
  <img alt="Search Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/086b9eb7-b4dc-4b2c-a396-4261edc97d1c" align="right" width="32" height="32">
 </picture>
 
-## Search
+# Search
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/2e2a6b15-db66-4347-9892-65599a7688f7">
@@ -330,13 +339,13 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 
 A simple desktop search bar.
 
-### Usage
+## Usage
 
 Click the skin or press the set shortcut key to activate the text box. Enter what you want to search for and press `Enter` key to view the search results through the browser.
 
 Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
-### Skin Settings
+## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -352,7 +361,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
  <img alt="Start Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/a422516e-8a4b-4047-8c23-7a2913bf3af6" align="right" width="32" height="32">
 </picture>
 
-## Start
+# Start
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/597dd7ae-19e4-49cd-b9e7-2a739b558cdb">
@@ -366,13 +375,13 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 >
 > -- The Rolling Stones, *Start Me Up*
 
-### Usage
+## Usage
 
 Click to open the Start Menu. 
 
 Only available in `Customizable Size` style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
-### Skin Settings
+## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -389,7 +398,7 @@ Only available in `Customizable Size` style: Drag <picture><source media="(prefe
  <img alt="Sticky Notes Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/a422516e-8a4b-4047-8c23-7a2913bf3af6" align="right" width="32" height="32">
 </picture>
 
-## Sticky Notes
+# Sticky Notes
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/88679023-6b75-4153-bdea-19224f9f2f21">
@@ -399,7 +408,7 @@ Only available in `Customizable Size` style: Drag <picture><source media="(prefe
 
 A simple tool for documenting something.
 
-### Usage
+## Usage
 
 Double-click its contents to edit it. Since its content is stored in a text file, your text editor will open when you start editing. When you are finished editing, please save it as ***UTF-8 encoding*** and then refresh the skin.
 
@@ -411,18 +420,18 @@ Click the `Settings` button to open Skin Settings.
 
 Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
-### Skin Settings
+## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| Width | Integer | 2 ~ 16 | 4 | The custom width of this skin in `Customizable Size` style. |
-| Height | Integer | 2 ~ 16 | 4 | The custom height of this skin in `Customizable Size` style. |
-| Color | Selection | `Default` `Yellow` `Green` `Pink` `Purple` `Blue` `Gray` `Charcoal` | `Default` | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/1c94802f-b6da-4ead-96b5-6192469143f1). |
+| Width | Integer | 2 ~ 16 | 4 | The custom width of this skin. |
+| Height | Integer | 2 ~ 16 | 4 | The custom height of this skin. |
+| Color | Selection | `Default` `Yellow` `Green` `Pink` `Purple` `Blue` `Gray` `Charcoal` | `Default` | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/8efa512a-bbeb-4519-895e-69909eb54a93). |
 | Font | Text Value | Any font installed in your device | (Default Font) | The set font only affects its content. |
-| String Align | Selection | `Left Top` `Left Center` `Left Bottom` `Center Top` `Center Center` `Center Bottom` `Right Top` `Right Center` `Right Bottom` | `Left Top` | It's about the way the text is arranged. |
+| String Align | Selection | `LeftTop` `LeftCenter` `LeftBottom` `CenterTop` `CenterCenter` `CenterBottom` `RightTop` `RightCenter` `RightBottom` | `LeftTop` | It's about the way the text is arranged. |
 | Hide Title | Boolean Value | OFF / ON | OFF | If enabled, its content will fill the entire skin. |
 
-### Other Related Configuration Files
+## Other Related Configuration Files
 
 | Friendly File Name | Located in | Description |
 |-|-|-|
@@ -434,7 +443,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
  <img alt="To-Do List Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/cfdcfd1e-8fff-4dbe-91ea-f8f3213144f3" align="right" width="32" height="32">
 </picture>
 
-## To-Do List
+# To-Do List
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/91bcd59e-fef0-416a-a051-d8cdacb74b4a">
@@ -444,7 +453,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 
 A practical tool for recording matters.
 
-### Usage
+## Usage
 
 Click `Add an event` to add an event.
 
@@ -456,67 +465,16 @@ When the quantity of files in the folder exceeds the capacity of this panel, you
 
 Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
-### Skin Settings
+## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Quantity | Integer | 1 ~ 8 | 3 | Defines the capacity of this skin. This will determine the size of it. |
 | Title | Text Value | Any text | `#Tm.To_Do_List#` | You can customize the title of this skin. |
 
-## Weather
-### Usage
-#### What's OpenWeatherMap API key and Why?
-#### How to get a API key and use it?
-### Skin Settings
-## World Clock
-### Usage
-### Skin Settings
-# Quanto Flx Miscellaneous
-## Background
-### Usage
-### Skin Settings
-## Control Bar
-### Usage
-### Skin Settings
-## Customizable Image Skins
-### Usage
-### Skin Settings
-## Digital Clock
-### Usage
-### Skin Settings
-## Ruler
-### Usage
-### Skin Settings
-## Skeuomorphic Clock
-### Usage
-### Skin Settings
-## Text Options
-### Usage
-### Skin Settings
-## Visualizer
-### Usage
-### Skin Settings
-# Quanto Flx Shortcuts
-## Shortcuts
-### Usage
-### Skin Settings
-## Shortcut Groups
-### Usage
-### Skin Settings
-# Quanto Flx System
-## Performance Monitors
-### Usage
-### Configuration
-#### For HWiNFO users
-#### For AIDA users
-#### Skin Settings and Configurations for HWiNFO/AIDA
-#### Customize one
-## Recycle Bin
-### Usage
-### Skin Settings
-## Screen Brightness
-### Usage
-### Skin Settings
-## Volume
-### Usage
-### Skin Settings
+# Weather
+## Before you use it
+## Skin Settings
+# World Clock
+## Usage
+## Skin Settings
