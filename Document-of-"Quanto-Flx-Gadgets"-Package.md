@@ -28,7 +28,7 @@ A simple desktop calculator.
 
 ## Usage
 
-Click buttons to enter the formula into the calculator. Click "=" to display the operation result, and click "C" to clear the input content.
+Click buttons to enter the formula into the calculator. Click `=` to display the operation result, and click `C` to clear the input content.
 
 ## Extra Context Menu
 
@@ -611,9 +611,9 @@ View time around the world.
 
 ## Usage
 
-For 2x2 and 4x2 styles, there are no operations available.
+For 4x2 and 4x4 styles, there are no operations available.
 
-For 4x4 style: Move your cursor over any anchor point on the map to see its local time.
+For 8x4 style: Move the cursor over any anchor point on the map to see its local time.
 
 ## Skin Settings
 
