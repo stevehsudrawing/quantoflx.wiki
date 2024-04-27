@@ -11,9 +11,9 @@
 | [Weather](#Weather) | [WorldClock](#WorldClock) | | |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/ed75f1ae-64cf-4e28-b0cc-8ec40ce5f939">
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/a0ee902a-6053-4635-b358-336663ca8650">
-  <img alt="Calculator Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/ed75f1ae-64cf-4e28-b0cc-8ec40ce5f939" align="right" width="32" height="32">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/04829287-1faf-4ea9-b584-dd299cdbb227">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/8ed8f16e-8ea5-4f7f-9b43-24ab6715cca2">
+  <img alt="Calculator Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/04829287-1faf-4ea9-b584-dd299cdbb227" align="right" width="32" height="48">
 </picture>
 
 # Calculator
@@ -43,9 +43,9 @@ Click buttons to enter the formula into the calculator. Click `=` to display the
 | Sound | Boolean Value | True or false | True | This option determines whether the button makes a sound when clicked. |
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/7c56d114-7c76-474c-bbee-e54295b16e6c">
- <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/61f816b2-1824-482d-b739-8b4a45626c38">
- <img alt="Calendar Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/7c56d114-7c76-474c-bbee-e54295b16e6c" align="right" width="32" height="32">
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/db6b2e0b-065c-4926-b860-8e12cdeb7a8b">
+ <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/3a685a8b-bc89-45bf-b84a-75e3b4a82a40">
+ <img alt="Calendar Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/db6b2e0b-065c-4926-b860-8e12cdeb7a8b" align="right" width="32" height="48">
 </picture>
 
 # Calendar
@@ -78,9 +78,9 @@ For 4x4 style: Move the cursor to the highlighted date to view the holiday (if `
 | List of Events | `QuantoFlx\@Resources\Config\Language\(Language)\CalendarEvents.xml` | You can find the correct way to edit it in the `Using Event Files` entry in [this document](https://smurfier.github.io/LuaCalendar/). |
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/58fb4661-0eff-4909-aeac-93c45fee8ed0">
- <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/76c5c53e-1ad3-4549-b6c1-64deb9da30a4">
- <img alt="Clock Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/58fb4661-0eff-4909-aeac-93c45fee8ed0" align="right" width="32" height="32">
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/1916ed5e-ead5-40f5-bcee-b89f6c2bb314">
+ <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/dafc06c6-4527-4565-898c-61e049693cbc">
+ <img alt="Clock Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/1916ed5e-ead5-40f5-bcee-b89f6c2bb314" align="right" width="32" height="48">
 </picture>
 
 # Clock
@@ -111,9 +111,9 @@ There are no operations available.
 | Text Position Offset (Horizontal/Vertical) | Integer | Any integer | 0 | If the numbers displayed on the skin are in the wrong position, you can try adjusting these values. Only available in 4x4 style. |
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/628b55ba-d139-4641-9fbc-fbd3e0ee60ad">
- <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/1b852d18-a843-4345-bd57-d76a05739ad6">
- <img alt="Desktop Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/628b55ba-d139-4641-9fbc-fbd3e0ee60ad" align="right" width="32" height="32">
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/fe203daf-8d68-4b5d-ba8c-a035f99bde82">
+ <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/e6018bd0-98ba-49d2-bf06-830c3fb544ef">
+ <img alt="Desktop Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/fe203daf-8d68-4b5d-ba8c-a035f99bde82" align="right" width="32" height="48">
 </picture>
 
 # Desktop
@@ -141,9 +141,9 @@ Only available in `Customizable Size` style: Drag <picture><source media="(prefe
 | Enable `Quick Resize` | Boolean Value | True or false | True | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden in `Customizable Size` style. |
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/f569e4a5-7d4a-4eb3-99a8-f90fba895354">
- <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/b3094278-3237-46c8-a490-da51bff54161">
- <img alt="Folder Viewer Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/f569e4a5-7d4a-4eb3-99a8-f90fba895354" align="right" width="32" height="32">
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/ad72d97b-7b63-4fb3-a399-22e5ed81d42c">
+ <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/e077ff9b-956a-4541-9fcc-252f065c252a">
+ <img alt="Folder Viewer Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/ad72d97b-7b63-4fb3-a399-22e5ed81d42c" align="right" width="32" height="48">
 </picture>
 
 # Folder Viewer
@@ -186,9 +186,9 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 | Scaling | Floating-Point Number | [1,4] | 2 | It's only available in `Icons` styles. |
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/f8fead4b-bde7-4c76-8d4e-7f536845345e">
- <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/2e2b60e9-14cf-478a-b1e5-28fabc782ea7">
- <img alt="Gallery Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/f8fead4b-bde7-4c76-8d4e-7f536845345e" align="right" width="32" height="32">
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/f5392e35-38ad-4507-94f5-4ee9cd9b846b">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/16073870-bf1d-40ad-aa28-3680cc46203d">
+ <img alt="Gallery Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/f5392e35-38ad-4507-94f5-4ee9cd9b846b" align="right" width="32" height="48">
 </picture>
 
 # Gallery
@@ -222,9 +222,9 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 | Update Interval | Integer | [10,86400] | 30 | This option determines how often the image will be changed. |
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/05aeee2f-3806-4e80-89be-938152de3516">
- <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/ba1636b9-be04-4103-b252-7cbb309aca7e">
- <img alt="Media Control Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/05aeee2f-3806-4e80-89be-938152de3516" align="right" width="32" height="32">
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/0797516f-f464-47c9-baec-d3970992668b">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/2745b75e-3c5d-4625-9b78-46242f960619">
+ <img alt="Media Control Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/0797516f-f464-47c9-baec-d3970992668b" align="right" width="32" height="48">
 </picture>
 
 # Media Control
@@ -293,9 +293,9 @@ When you are using Last.fm Client, TTPlayer (千千靜聽), OpenPandora or Zune,
 [Here](https://github.com/ModernFlyouts-Community/ModernFlyouts/blob/main/docs/GSMTC-Support-And-Popular-Apps.md) you can find players that can be accessed and controlled using the `WebNowPlaying` Plugin.
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/e434a81b-8c6b-498c-8c67-297f4d3e664e">
- <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/79b53892-e96f-41bc-bef3-312d98796391">
- <img alt="RSS Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/e434a81b-8c6b-498c-8c67-297f4d3e664e" align="right" width="32" height="32">
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6e62e057-0ad6-452f-b46e-f4ca60e5941c">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/235112fe-4dd9-4fab-9032-a5f593f0676a">
+ <img alt="RSS Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6e62e057-0ad6-452f-b46e-f4ca60e5941c" align="right" width="32" height="48">
 </picture>
 
 # RSS
@@ -329,9 +329,9 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 | User Agent | Text Value | A [vaild user agent](https://docs.rainmeter.net/manual/measures/webparser/#UserAgent) | `Rainmeter WebParser plugin` | Normally, you don't need to modify it unless you have special needs. |
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/086b9eb7-b4dc-4b2c-a396-4261edc97d1c">
- <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/d7a38403-71de-4aee-833f-ec302bbc924f">
- <img alt="Search Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/086b9eb7-b4dc-4b2c-a396-4261edc97d1c" align="right" width="32" height="32">
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/c72578b4-72ad-40a0-92c7-dc270663d709">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/05f8f7ca-d058-423a-9027-c0965e5dd9f1">
+ <img alt="Search Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/c72578b4-72ad-40a0-92c7-dc270663d709" align="right" width="32" height="48">
 </picture>
 
 # Search
@@ -361,9 +361,9 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 | Cylindrical | Boolean Value | True or false | False | If enabled, the skin's appearance will become cylindrical. |
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/a422516e-8a4b-4047-8c23-7a2913bf3af6">
- <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/4e8fe274-f390-46e1-86c9-71ccf7e511b1">
- <img alt="Start Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/a422516e-8a4b-4047-8c23-7a2913bf3af6" align="right" width="32" height="32">
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/c4c14a96-5fef-4ff7-af86-6fd52961f3ae">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/80a55306-a25b-4202-859b-c26ff25fc649">
+ <img alt="Start Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/c4c14a96-5fef-4ff7-af86-6fd52961f3ae" align="right" width="32" height="48">
 </picture>
 
 # Start
@@ -398,9 +398,9 @@ Only available in `Customizable Size` style: Drag <picture><source media="(prefe
 | Fill entire panel with image | Boolean Value | True or false | False | If enabled, the image fills the entire skin. It only works when the `Icon Style` is `Custom Image`. |
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/e47b569c-fc20-4f3e-beb7-c30640766a26">
- <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/a8de4c75-790e-4e40-837c-6f0f847b4a75">
- <img alt="Sticky Notes Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/a422516e-8a4b-4047-8c23-7a2913bf3af6" align="right" width="32" height="32">
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/452772c8-4a57-466f-8c52-d936efb57445">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/59623616-1a3b-48d6-b649-44f0f6d3149f">
+ <img alt="Sticky Notes Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/452772c8-4a57-466f-8c52-d936efb57445" align="right" width="32" height="48">
 </picture>
 
 # Sticky Notes
@@ -443,9 +443,9 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 | Contents | `#Pk@#Config\SkinSettings\StickyNotes\(Index).txt` | This text file stores the contents of the corresponding Sticky Note. |
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/cfdcfd1e-8fff-4dbe-91ea-f8f3213144f3">
- <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/8e625eea-844d-455c-ac56-aa677094fc90">
- <img alt="To-Do List Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/cfdcfd1e-8fff-4dbe-91ea-f8f3213144f3" align="right" width="32" height="32">
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/504e5a93-9e2e-413d-8550-3f3e0db3ecb5">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/ec038c5f-698d-45dc-9c5d-89737e2dc86e">
+ <img alt="To-Do List Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/504e5a93-9e2e-413d-8550-3f3e0db3ecb5" align="right" width="32" height="48">
 </picture>
 
 # To-Do List
@@ -478,9 +478,9 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 | Title | Text Value | Any text | `#Tm.To_Do_List#` | You can customize the title of this skin. |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/97eb4f09-bc52-4f0a-8a6d-707da337a4f5">
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/ab690d7e-6baf-4419-a630-62308af7114a">
-  <img alt="Weather Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/97eb4f09-bc52-4f0a-8a6d-707da337a4f5" align="right" width="32" height="32">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/880d855c-05dc-46a8-a510-87baf7223936">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/b50f9360-6a1d-42dd-8267-e4c86cdeee42">
+  <img alt="Weather Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/880d855c-05dc-46a8-a510-87baf7223936" align="right" width="32" height="48">
 </picture>
 
 # Weather
@@ -594,9 +594,9 @@ Click the `Settings` button to open Skin Settings.
 | Proxy Server | Text Value | A [vaild proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer) | `/auto` | Normally, you don't need to modify it unless you have special needs. |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/1dd506a8-390e-407a-9618-028cb83cd12c">
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/908ec5bb-982c-4651-adc5-156c7e5216cb">
-  <img alt="World Clock Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/1dd506a8-390e-407a-9618-028cb83cd12c" align="right" width="32" height="32">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/53ebbd22-bef2-4d8d-b877-3f39dab376f3">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/ebdb8b4f-f400-43ff-8c18-313087ac1e60">
+  <img alt="World Clock Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/1dd506a8-390e-407a-9618-028cb83cd12c" align="right" width="32" height="48">
 </picture>
 
 # World Clock
