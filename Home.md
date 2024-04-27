@@ -8,7 +8,7 @@
 > These documents may help you customize Quanto Flx.
 > - [Global Settings](/SteveHsuDrawing/quantoflx/wiki/Document-of-Global-Settings)
 > - [Quanto Flx Gadgets](/SteveHsuDrawing/quantoflx/wiki/Document-of-%22Quanto-Flx-Gadgets%22-Package)
-> - Quanto Flx Miscellaneous
+> - [Quanto Flx Miscellaneous](/SteveHsuDrawing/quantoflx/wiki/Document-of-%22Quanto-Flx-Miscellaneous%22-Package)
 > - Quanto Flx Shortcuts
 > - Quanto Flx System
 > ## Troubleshooting
