@@ -6,7 +6,7 @@
 > It describes how to install and use Quanto Flx.
 > ## Documents of Global Settings & Pre-Installed Packages
 > These documents may help you customize Quanto Flx.
-> - Global Settings
+> - [Global Settings](/SteveHsuDrawing/quantoflx/wiki/Document-of-Global-Settings)
 > - [Quanto Flx Gadgets](/SteveHsuDrawing/quantoflx/wiki/Document-of-%22Quanto-Flx-Gadgets%22-Package)
 > - Quanto Flx Miscellaneous
 > - Quanto Flx Shortcuts
