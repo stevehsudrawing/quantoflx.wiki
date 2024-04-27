@@ -8,7 +8,7 @@
 | [Calculator](#calculator) | [Calendar](#Calendar) | [Clock](#Clock) | [Desktop](#Desktop) |
 | [Folder Viewer](#Folder-Viewer)| [Gallery](#Gallery) | [Media Control](#Media-Control)| [RSS](#RSS) |
 | [Start](#Start) | [Search](#Search) | [Sticky Notes](#Sticky-Notes)| [To-Do List](#To-Do-List)|
-| [Weather](#Weather) | [WorldClock](#WorldClock) | | |
+| [Weather](#Weather) | [World Clock](#World-Clock) | | |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/04829287-1faf-4ea9-b584-dd299cdbb227">
@@ -176,8 +176,8 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| Path | Text Value | A local path | `%HOMEDRIVE%%HOMEPATH%\Desktop` | Select a folder you want to display. |
-| Title | Text Value | Any text | `[Ms.DftTte]` | You can customize the title of this skin. |
+| Path | String Value | A local path | `%HOMEDRIVE%%HOMEPATH%\Desktop` | Select a folder you want to display. |
+| Title | String Value | Any text | `[Ms.DftTte]` | You can customize the title of this skin. |
 | Quantity | Integer | [4,32] | 6 | Defines the capacity of this skin. This will determine the size of it. |
 | Dynamic Quantity | Boolean Value | True or False | False | If enabled, this skin will change its size based on the quantity of files in the folder. |
 | Hide Extensions | Boolean Value | True or False | True | If turned off, files will show their full name. |
@@ -217,7 +217,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 |-|-|-|-|-|
 | Width | Integer | [2,16] | 4 | The custom width of this skin. |
 | Height | Integer | [2,16] | 4 | The custom height of this skin. |
-| Referenced Folder | Text Value | A local path | `%SYSTEMROOT%\Web\Wallpaper` | Select a folder you want to display. |
+| Referenced Folder | String Value | A local path | `%SYSTEMROOT%\Web\Wallpaper` | Select a folder you want to display. |
 | Including Subfolder(s) | Boolean Value | True or False | True | If turned off, pictures in its subfolders will not be read. |
 | Update Interval | Integer | [10,86400] | 30 | This option determines how often the image will be changed. |
 
@@ -260,8 +260,8 @@ When the cursor is moved over it, the skin's appearance will change and some but
 | Option | Description |
 |-|-|
 | Play / Pause | Play or pause. |
-| Next | Next track. |
-| Previous | Previous Track. |
+| Next | Switch to the next track. |
+| Previous | Switch to the previous track. |
 
 ## Skin Settings
 
@@ -269,7 +269,7 @@ When the cursor is moved over it, the skin's appearance will change and some but
 |-|-|-|-|-|
 | Plugin | Selection | `NowPlaying` `WebNowPlaying` | `NowPlaying` | This relates to how this skin works. See `Recommended Settings` below for details. |
 | Player Name | Selection | `AIMP` `CAD` `iTunes` `Spotify` `Winamp` `WMP` `WLM` | `WMP` | This relates to how this skin works. See `Recommended Settings` below for details. It only works when the `Plugin` is `NowPlaying`. |
-| Player Path | Text Value | A local path | `%ProgramFiles(x86)%\Windows Media Player\wmplayer.exe` | This option determines the executable program that opens when "Open" is clicked. |
+| Player Path | String Value | A local path | `%ProgramFiles(x86)%\Windows Media Player\wmplayer.exe` | This option determines the executable program that opens when "Open" is clicked. |
 
 ### Recommended Settings
 
@@ -288,9 +288,13 @@ If you are using the following players, please set `Plugin` to `NowPlaying` and 
 
 Although there is a `Spotify` option, using the `NowPlaying` Plugin to control Spotify Client is **not recommended**. You should use `WebNowPlaying` Plugin instead of `NowPlaying` to control it.
 
-When you are using Last.fm Client, TTPlayer (千千靜聽), OpenPandora or Zune, you can select the `WLM` option. **However, currently both Plugins are not fully adapted to it.**
+When you are using Last.fm Client, TTPlayer, OpenPandora or Zune, you can select the `WLM` option. **However, currently both Plugins are not fully adapted to it.**
 
-[Here](https://github.com/ModernFlyouts-Community/ModernFlyouts/blob/main/docs/GSMTC-Support-And-Popular-Apps.md) you can find players that can be accessed and controlled using the `WebNowPlaying` Plugin.
+You can use `WebNowPlaying` Plugin when you are using Windows 10 1507 (Original Release, Build 10240.0) or newer Windows and [a music player that supports System Media Transport Controls (aka SMTC)](https://github.com/ModernFlyouts-Community/ModernFlyouts/blob/main/docs/GSMTC-Support-And-Popular-Apps.md).
+
+If you are using browser-based players, please install [`WebNowPlaying` Extension](https://wnp.keifufu.dev/extension/getting-started) for your browser and use `WebNowPlaying` Plugin. You can view the list of supported sites [here](https://wnp.keifufu.dev/supported-sites).
+
+When using `WebNowPlaying` Plugin, make sure that **only one player is running**, otherwise conflicts may occur.
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6e62e057-0ad6-452f-b46e-f4ca60e5941c">
@@ -320,13 +324,13 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| URL | Text Value | A vaild RSS feed URL | (Non-fixed value) | This URL must be an RSS feed that complies with RSS standards and displays at least 15 titles at once. |
-| URL Title | Text Value | Any text | (Non-fixed value) | You can customize the title of this skin. |
+| URL | String Value | A vaild RSS feed URL | (Non-fixed value) | This URL must be an RSS feed that complies with RSS standards and displays at least 15 titles at once. |
+| URL Title | String Value | Any text | (Non-fixed value) | You can customize the title of this skin. |
 | Grab more Titles | Boolean Value | True or False | (Non-fixed value) | If this RSS feed can display 30 or more titles at once, you can turn on it. |
 | `Link-at-First` Format | Boolean Value | True or False | (Non-fixed value) | If this RSS feed provides entries in a format with links first and titles last, please turn on it, otherwise an exception will occur. |
-| Code Page | Text Value | Any [vaild code page identifier](https://learn.microsoft.com/en-us/windows/win32/intl/code-page-identifiers) | Usually `65001` | Normally, you don't need to modify it unless it's garbled. |
-| Proxy Server | Text Value | A [vaild proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer) | `/auto` | Normally, you don't need to modify it unless you have special needs. |
-| User Agent | Text Value | A [vaild user agent](https://docs.rainmeter.net/manual/measures/webparser/#UserAgent) | `Rainmeter WebParser plugin` | Normally, you don't need to modify it unless you have special needs. |
+| Code Page | String Value | Any [vaild code page identifier](https://learn.microsoft.com/en-us/windows/win32/intl/code-page-identifiers) | Usually `65001` | Normally, you don't need to modify it unless it's garbled. |
+| Proxy Server | String Value | A [vaild proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer) | `/auto` | Normally, you don't need to modify it unless you have special needs. |
+| User Agent | String Value | A [vaild user agent](https://docs.rainmeter.net/manual/measures/webparser/#UserAgent) | `Rainmeter WebParser plugin` | Normally, you don't need to modify it unless you have special needs. |
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/c72578b4-72ad-40a0-92c7-dc270663d709">
@@ -357,7 +361,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 | Width | Integer | [2,16] | 4 | The custom width of this skin. | 
 | Enable `Quick Resize` | Boolean Value | True or False | True | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden in `Customizable Size` style. |
 | Search Engine | Selection | `Baidu` `Google` `Microsoft Bing` `Wikipedia` `Yahoo!` `Yandex` | `Microsoft Bing` | Choose a search engine that you commonly use. |
-| Hotkey | Text Value | A vaild key combination | `Crtl /` | Separate the two keys with a space. If you do not need to use it, leave it blank. |
+| Hotkey | String Value | A vaild key combination | `Crtl /` | Separate the two keys with a space. If you do not need to use it, leave it blank. |
 | Cylindrical | Boolean Value | True or False | False | If enabled, the skin's appearance will become cylindrical. |
 
 <picture>
@@ -394,7 +398,7 @@ Only available in `Customizable Size` style: Drag <picture><source media="(prefe
 | Height | Integer | [2,16] | 2 | The custom height of this skin in `Customizable Size` style. |
 | Enable `Quick Resize` | Boolean Value | True or False | True | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden in `Customizable Size` style. |
 | Icon Style | Selection | `Windows 11` `Windows 8/10` `Windows 7` `Custom Image`<br> | `#Sy.Vr#` | The first three icons will be colored according to the Accent Color. If you select `Custom Image`, you must select a valid image. |
-| Custom Image | Text Value | The path of any image | `#@#Image\Null.png` | It only works when the `Icon Style` is `Custom Image`. |
+| Custom Image | String Value | The path of any image | `#@#Image\Null.png` | It only works when the `Icon Style` is `Custom Image`. |
 | Fill entire panel with image | Boolean Value | True or False | False | If enabled, the image fills the entire skin. It only works when the `Icon Style` is `Custom Image`. |
 
 <picture>
@@ -432,7 +436,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 | Width | Integer | [2,16] | 4 | The custom width of this skin. |
 | Height | Integer | [2,16] | 4 | The custom height of this skin. |
 | Color | Selection | `Default` `Yellow` `Green` `Pink` `Purple` `Blue` `Gray` `Charcoal` | `Default` | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/8efa512a-bbeb-4519-895e-69909eb54a93). |
-| Font | Text Value | Any font installed in your device | `#Ft.Fc.Gn#` | The set font only affects its content. |
+| Font | String Value | Any font installed in your device | `#Ft.Fc.Gn#` | The set font only affects its content. |
 | String Align | Selection | `LeftTop` `LeftCenter` `LeftBottom` `CenterTop` `CenterCenter` `CenterBottom` `RightTop` `RightCenter` `RightBottom` | `LeftTop` | It's about the way the text is arranged. |
 | Hide Title | Boolean Value | True or False | False | If enabled, its content will fill the entire skin. |
 
@@ -475,7 +479,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Quantity | Integer | [1,8] | 3 | Defines the capacity of this skin. This will determine the size of it. |
-| Title | Text Value | Any text | `#Tm.To_Do_List#` | You can customize the title of this skin. |
+| Title | String Value | Any text | `#Tm.To_Do_List#` | You can customize the title of this skin. |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/880d855c-05dc-46a8-a510-87baf7223936">
@@ -586,12 +590,12 @@ Click the `Settings` button to open Skin Settings.
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| Location Name | Text Value | Any city or region | `#Dv.LocationName#` | When you can use the weather service normally, you can directly enter the location to obtain the latitude and longitude. |
-| Latitude & Longitude | Floating-Point Number | [-90,90] / [-180,180] | `#Dv.Latitude#` | When you **cannot** use the positioning service provided by OWM, you can directly enter the latitude and longitude. [This website](https://www.latlong.net/) may be helpful to you. |
+| Location Name | String Value | Any city or region | `#Dv.LocationName#` | When you can use the weather service normally, you can directly enter the location to obtain the latitude and longitude. |
+| Latitude & Longitude | Floating-Point Number | [-90,90] / [-180,180] | `#Dv.Latitude#` `#Dv.Longitude#` | When you **cannot** use the positioning service provided by OWM, you can directly enter the latitude and longitude. [This website](https://www.latlong.net/) may be helpful to you. |
 | Mono Icons | Boolean Value | True or False | False | If enabled, the entire skin will use monochrome icons. |
-| OWM API Key | Text Value | A vaild API key | (Null Value) | You must fill in a valid API key to use this feature. |
-| Update Rate | Integer | [600,86400] | 3600 | This option determines how often the data will be updated. |
-| Proxy Server | Text Value | A [vaild proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer) | `/auto` | Normally, you don't need to modify it unless you have special needs. |
+| OWM API Key | String Value | A vaild API key | (Null Value) | **You must fill in a valid API key to use this feature.** |
+| Update Rate | Integer | [600,86400] | 3600 | This option determines how often the data will be updated. It is **not recommended** to adjust this interval too short. |
+| Proxy Server | String Value | A [vaild proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer) | `/auto` | Normally, you don't need to modify it unless you have special needs. |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/53ebbd22-bef2-4d8d-b877-3f39dab376f3">
@@ -619,5 +623,5 @@ For 8x4 style: Move the cursor over any anchor point on the map to see its local
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| Location Name | Text Value | Any city or region | `#Tm.US.New_York#` `#Tm.GB.London#` `#Tm.JP.Tokyo#` | You can customize these location names. |
+| Location Name | String Value | Any city or region | `#Tm.US.New_York#` `#Tm.GB.London#` `#Tm.JP.Tokyo#` | You can customize these location names. |
 | Time Zone | Integer | [-12,14] | -4, 1, 9 | This skin uses GMT to measure time. |
