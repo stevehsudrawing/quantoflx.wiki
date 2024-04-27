@@ -277,14 +277,14 @@ If you are using the following players, please set `Plugin` to `NowPlaying` and 
 
 | If you're using ... | Choose `Player Name` as ... | Limitation |
 |-|-|-|
-| AIMP | AIMP | - |
-| foobar2000 | CAD | [Plugin required](https://github.com/RangerCD/foo-cad-plus/releases/) |
-| iTunes | iTunes | - |
-| J. River Media Center | CAD | Must be 19 or higher version |
-| Media Jukebox | CAD | - |
-| MusicBee | CAD | Must be 1.2 or higher version |
-| Winamp | Winamp | - |
-| Windows Media Player (Legacy) | WMP | Cannot switch the status of `Repeat` and `Shuffle`  |
+| AIMP | `AIMP` | - |
+| foobar2000 | `CAD` | [Plugin required](https://github.com/RangerCD/foo-cad-plus/releases/) |
+| iTunes | `iTunes` | - |
+| J. River Media Center | `CAD` | Must be 19 or higher version |
+| Media Jukebox | `CAD` | - |
+| MusicBee | `CAD` | Must be 1.2 or higher version |
+| Winamp | `Winamp` | - |
+| Windows Media Player (Legacy) | `WMP` | Cannot switch the status of `Repeat` and `Shuffle`  |
 
 Although there is a `Spotify` option, using the `NowPlaying` Plugin to control Spotify Client is **not recommended**. You should use `WebNowPlaying` Plugin instead of `NowPlaying` to control it.
 
@@ -324,13 +324,13 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| URL | String Value | A vaild RSS feed URL | (Non-fixed value) | This URL must be an RSS feed that complies with RSS standards and displays at least 15 titles at once. |
+| URL | String Value | A valid RSS feed URL | (Non-fixed value) | This URL must be an RSS feed that complies with RSS standards and displays at least 15 titles at once. |
 | URL Title | String Value | Any text | (Non-fixed value) | You can customize the title of this skin. |
 | Grab more Titles | Boolean Value | True or False | (Non-fixed value) | If this RSS feed can display 30 or more titles at once, you can turn on it. |
 | `Link-at-First` Format | Boolean Value | True or False | (Non-fixed value) | If this RSS feed provides entries in a format with links first and titles last, please turn on it, otherwise an exception will occur. |
-| Code Page | String Value | Any [vaild code page identifier](https://learn.microsoft.com/en-us/windows/win32/intl/code-page-identifiers) | Usually `65001` | Normally, you don't need to modify it unless it's garbled. |
-| Proxy Server | String Value | A [vaild proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer) | `/auto` | Normally, you don't need to modify it unless you have special needs. |
-| User Agent | String Value | A [vaild user agent](https://docs.rainmeter.net/manual/measures/webparser/#UserAgent) | `Rainmeter WebParser plugin` | Normally, you don't need to modify it unless you have special needs. |
+| Code Page | String Value | Any [valid code page identifier](https://learn.microsoft.com/en-us/windows/win32/intl/code-page-identifiers) | Usually `65001` | Normally, you don't need to modify it unless it's garbled. |
+| Proxy Server | String Value | A [valid proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer) | `/auto` | Normally, you don't need to modify it unless you have special needs. |
+| User Agent | String Value | A [valid user agent](https://docs.rainmeter.net/manual/measures/webparser/#UserAgent) | `Rainmeter WebParser plugin` | Normally, you don't need to modify it unless you have special needs. |
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/c72578b4-72ad-40a0-92c7-dc270663d709">
@@ -361,7 +361,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 | Width | Integer | [2,16] | 4 | The custom width of this skin. | 
 | Enable `Quick Resize` | Boolean Value | True or False | True | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden in `Customizable Size` style. |
 | Search Engine | Selection | `Baidu` `Google` `Microsoft Bing` `Wikipedia` `Yahoo!` `Yandex` | `Microsoft Bing` | Choose a search engine that you commonly use. |
-| Hotkey | String Value | A vaild key combination | `Crtl /` | Separate the two keys with a space. If you do not need to use it, leave it blank. |
+| Hotkey | String Value | A valid key combination | `Crtl /` | Separate the two keys with a space. If you do not need to use it, leave it blank. |
 | Cylindrical | Boolean Value | True or False | False | If enabled, the skin's appearance will become cylindrical. |
 
 <picture>
@@ -593,9 +593,9 @@ Click the `Settings` button to open Skin Settings.
 | Location Name | String Value | Any city or region | `#Dv.LocationName#` | When you can use the weather service normally, you can directly enter the location to obtain the latitude and longitude. |
 | Latitude & Longitude | Floating-Point Number | [-90,90] / [-180,180] | `#Dv.Latitude#` `#Dv.Longitude#` | When you **cannot** use the positioning service provided by OWM, you can directly enter the latitude and longitude. [This website](https://www.latlong.net/) may be helpful to you. |
 | Mono Icons | Boolean Value | True or False | False | If enabled, the entire skin will use monochrome icons. |
-| OWM API Key | String Value | A vaild API key | (Null Value) | **You must fill in a valid API key to use this feature.** |
+| OWM API Key | String Value | A valid API key | (Null Value) | **You must fill in a valid API key to use this feature.** |
 | Update Rate | Integer | [600,86400] | 3600 | This option determines how often the data will be updated. It is **not recommended** to adjust this interval too short. |
-| Proxy Server | String Value | A [vaild proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer) | `/auto` | Normally, you don't need to modify it unless you have special needs. |
+| Proxy Server | String Value | A [valid proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer) | `/auto` | Normally, you don't need to modify it unless you have special needs. |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/53ebbd22-bef2-4d8d-b877-3f39dab376f3">
