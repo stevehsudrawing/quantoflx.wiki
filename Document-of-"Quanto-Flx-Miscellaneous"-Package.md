@@ -199,7 +199,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
   <img alt="Digital Clock Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/112565fb-9626-47c8-bbc7-696fb79d53a5" align="right" width="32" height="48">
 </picture>
 
-# Digital Clock
+# Skeuomorphic Clock
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/e021059e-d6c0-4d1f-ab36-c91d81f9f6fa">
