@@ -9,7 +9,7 @@
 > - [Global Settings](/SteveHsuDrawing/quantoflx/wiki/Document-of-Global-Settings)
 > - [Quanto Flx Gadgets](/SteveHsuDrawing/quantoflx/wiki/Document-of-%22Quanto-Flx-Gadgets%22-Package)
 > - [Quanto Flx Miscellaneous](/SteveHsuDrawing/quantoflx/wiki/Document-of-%22Quanto-Flx-Miscellaneous%22-Package)
-> - Quanto Flx Shortcuts
+> - [Quanto Flx Shortcuts](/SteveHsuDrawing/quantoflx/wiki/Document-of-%22Quanto-Flx-Shortcuts%22-Package)
 > - Quanto Flx System
 > ## Troubleshooting
 > It describes some common issues and how to fix them.
