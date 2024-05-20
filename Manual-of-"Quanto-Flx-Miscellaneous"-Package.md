@@ -196,7 +196,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/112565fb-9626-47c8-bbc7-696fb79d53a5">
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/7e2cd8d0-a0ac-4e1d-90e2-bc40130cff81">
-  <img alt="Digital Clock Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/112565fb-9626-47c8-bbc7-696fb79d53a5" align="right" width="32" height="48">
+  <img alt="Skeuomorphic Clock Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/112565fb-9626-47c8-bbc7-696fb79d53a5" align="right" width="32" height="48">
 </picture>
 
 # Skeuomorphic Clock
@@ -204,7 +204,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/e021059e-d6c0-4d1f-ab36-c91d81f9f6fa">
  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/c3fdcd99-f1dc-4faa-94dc-1fff6c5221cf">
- <img alt="Digital Clock Demo" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/e021059e-d6c0-4d1f-ab36-c91d81f9f6fa" align="right" width="256" height="256">
+ <img alt="Skeuomorphic Clock Demo" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/e021059e-d6c0-4d1f-ab36-c91d81f9f6fa" align="right" width="256" height="256">
 </picture>
 
 A wallpaper skeuomorphic clock.
@@ -215,15 +215,15 @@ There are no operations available.
 
 ## Skin Settings
 
-Except for the following settings, other settings are consistent with [the skin settings of `Clock` in the QF Gadget Package](/SteveHsuDrawing/quantoflx/wiki/Document-of-%22Quanto-Flx-Gadgets%22-Package#skin-settings-2).
+Except for the following settings, other settings are consistent with [the skin settings of `Clock` in the QF Gadget Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package#skin-settings-2).
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Scaling | Floating-Point Number | [1,32] | 4 | - |
 | Color | String Value | Any RGB color | `255,255,255` | - |
 | Opacity | Floating-Point Number | [0,1] | 1 | - |
-| Crystal Effect | Boolean Value | True or False | True | It is only effective when the `Intensity of Crystal Effect` in the [Global Settings](/SteveHsuDrawing/quantoflx/wiki/Document-of-Global-Settings#appearance) is non-zero. |
-| Aero Effect | Boolean Value | True or False | True | It is only effective when the system you're running is Windows 7 and the `Blur Mode` in the [Global Settings](/SteveHsuDrawing/quantoflx/wiki/Document-of-Global-Settings#appearance) is `Aero`. |
+| Crystal Effect | Boolean Value | True or False | True | It is only effective when the `Intensity of Crystal Effect` in the [Global Settings](/SteveHsuDrawing/quantoflx/wiki/Manual-of-Global-Settings#appearance) is non-zero. |
+| Aero Effect | Boolean Value | True or False | True | It is only effective when the system you're running is Windows 7 and the `Blur Mode` in the [Global Settings](/SteveHsuDrawing/quantoflx/wiki/Manual-of-Global-Settings#appearance) is `Aero`. |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/031c3459-a149-4367-b62d-0141a45f9bd9">
