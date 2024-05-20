@@ -7,7 +7,7 @@
 |-|-|-|-|
 | Language | Selection | List [here](/SteveHsuDrawing/quantoflx/blob/main/%40Resources/Config/Language/LanguageList.inc) | Choose a language. You can also [create one yourself](/SteveHsuDrawing/quantoflx/blob/main/%40Resources/Config/Language/README.md). |
 | 24-Hour Time Format | Boolean Value | True or False | When disabled, all times displayed within Quanto Flx will be displayed in 12-hour format. |
-| Imperial Units | Boolean Value | True or False | This option is currently only valid for [`Weather` Gadget](/SteveHsuDrawing/quantoflx/wiki/Document-of-%22Quanto-Flx-Gadgets%22-Package#Weather). |
+| Imperial Units | Boolean Value | True or False | Temperature and wind speed are expressed in degrees Fahrenheit and miles per second, respectively, when using imperial units, otherwise in degrees Celsius and kilometers per second. |
 | Username | String Value | Any text | This option only affects the username displayed within Quanto Flx. |
 | User Image | String Value | A vaild local path of an image | This option only affects the user image displayed within Quanto Flx. |
 | Refresh System Settings | Action | - | Quanto Flx's identification of your system may not always be accurate. Click `Refresh` to try the calibration. |
@@ -43,7 +43,7 @@
 | Shadow | Boolean Value | True or False | This option is only available when `Blur Mode` is `Plugin`. |
 | Corners | Selection | `Square` `Rounded` `Slightly Rounded` | This option is **independent** of the `Corner Radius` option mentioned above. When this option is set to anything other than `Square`, the skin will render shadows by default and will not be affected by the `Shadow` option mentioned above. This option is only available when `Blur Mode` is `Plugin`. |
 
-# Features
+# Functions
 
 | Option | Description |
 |-|-|
