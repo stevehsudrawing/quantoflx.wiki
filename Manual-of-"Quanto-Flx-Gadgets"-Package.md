@@ -176,7 +176,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| Path | String Value | A local path | `%HOMEDRIVE%%HOMEPATH%\Desktop` | Select a folder you want to display. |
+| Path | String Value | A local path | `%USERPROFILE%\Desktop` | Select a folder you want to display. |
 | Title | String Value | Any text | `[Ms.DftTte]` | You can customize the title of this skin. |
 | Quantity | Integer | [4,32] | 6 | Defines the capacity of this skin. This will determine the size of it. |
 | Dynamic Quantity | Boolean Value | True or False | False | If enabled, this skin will change its size based on the quantity of files in the folder. |
@@ -378,15 +378,11 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
  <img alt="Start Demo" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/597dd7ae-19e4-49cd-b9e7-2a739b558cdb" align="right" width="192" height="64">
 </picture>
 
-> If you start me up,
->
-> If you start me up I'll never stop.
->
-> -- The Rolling Stones, *Start Me Up*
+Like the Start button on the taskbar, click to open the Start menu.
 
 ## Usage
 
-Click to open the Start Menu. 
+Like the Start button on the taskbar, click to open the Start menu. 
 
 Only available in `Customizable Size` style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
@@ -397,7 +393,7 @@ Only available in `Customizable Size` style: Drag <picture><source media="(prefe
 | Width | Integer | [2,16] | 4 | The custom width of this skin in `Customizable Size` style. |
 | Height | Integer | [2,16] | 2 | The custom height of this skin in `Customizable Size` style. |
 | Enable `Quick Resize` | Boolean Value | True or False | True | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden in `Customizable Size` style. |
-| Icon Style | Selection | `Windows 11` `Windows 8/10` `Windows 7` `Custom Image`<br> | `#Sy.Vr#` | The first three icons will be colored according to the Accent Color. If you select `Custom Image`, you must select a valid image. |
+| Icon Style | Selection | `Windows 11` `Windows 8/10` `Windows 7` `Custom Image` | `#Sy.Vr#` | The first three icons will be colored according to the Accent Color. If you select `Custom Image`, you must select a valid image. |
 | Custom Image | String Value | The path of any image | `#@#Image\Null.png` | It only works when the `Icon Style` is `Custom Image`. |
 | Fill entire panel with image | Boolean Value | True or False | False | If enabled, the image fills the entire skin. It only works when the `Icon Style` is `Custom Image`. |
 
