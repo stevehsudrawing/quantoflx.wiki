@@ -2,18 +2,19 @@
 
 # Where do you start?
 
-> ## Get Started
+> ### Get Started
 > It describes how to install and use Quanto Flx.
-> ## Documents
-> These documents may help you customize Quanto Flx.
-> - [Global Settings](/SteveHsuDrawing/quantoflx/wiki/Document-of-Global-Settings)
-> - [Quanto Flx Gadgets](/SteveHsuDrawing/quantoflx/wiki/Document-of-%22Quanto-Flx-Gadgets%22-Package)
-> - [Quanto Flx Miscellaneous](/SteveHsuDrawing/quantoflx/wiki/Document-of-%22Quanto-Flx-Miscellaneous%22-Package)
-> - [Quanto Flx Shortcuts](/SteveHsuDrawing/quantoflx/wiki/Document-of-%22Quanto-Flx-Shortcuts%22-Package)
+
+> ### Manuals
+> These manuals may help you customize Quanto Flx.
+> - [Global Settings and Functions](/SteveHsuDrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions)
+> - [Quanto Flx Gadgets](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package)
+> - [Quanto Flx Miscellaneous](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Miscellaneous%22-Package)
+> - [Quanto Flx Shortcuts](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Shortcuts%22-Package)
 > - Quanto Flx System
-> ## Update and Backup Functions
-> Learn about how to backup your QF settings and update QF.
-> ## Frequently Asked Questions (FAQ)
+
+> ### Frequently Asked Questions (FAQ)
 > It describes some common issues and how to fix them.
-> ## Quanto Flx Package Design Specifications (QFPDS)
+
+> ### Documentation of Quanto Flx Package Design Specifications (QFPDS)
 > Learn about how to make a skin under Quanto Flx.
