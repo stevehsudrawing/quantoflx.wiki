@@ -1,6 +1,14 @@
 > [!TIP]
 > Use a widescreen device such as a computer or tablet for better readability.
 
+# Content
+
+* [General](#General)
+* [Appearance](#Appearance)
+* [Global Functions](#Global-Functions)
+* [Backup & Restore Function](#backup--restore-function)
+* [Update Quanto Flx](#Update-Quanto-Flx)
+
 # General
 
 | Option | Type | Possible Values | Description |
