@@ -415,7 +415,10 @@ A simple tool for documenting something.
 
 ## Usage
 
-Double-click its contents to edit it. Since its content is stored in a text file, your text editor will open when you start editing. When you are finished editing, please save it as ***UTF-8 encoding*** and then refresh the skin.
+Double-click its contents to edit it. Since its content is stored in a text file, your text editor will open when you start editing.
+
+> [!IMPORTANT]
+> When you are finished editing, please save it as ***UTF-8 encoding*** and then refresh the skin.
 
 Double-click its title to edit it. When you're done editing, press `Enter` to confirm.
 
@@ -424,6 +427,23 @@ Click the `Add Another` button to add another Sticky Note.
 Click the `Settings` button to open Skin Settings.
 
 Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
+
+### Text Style
+
+Insert the following string into the two ends of the text you want to modify its style, you can get the corresponding style. Nested style is supported.
+
+| String | Description |
+|--:|:--|
+| `**` | Italic text. | 
+| `%%` | Bold text. |
+| `__` | Underline text. |
+| `--` | Strikethrough text. |
+| ` `` ` | Monospaced text. |
+| `^^` | Uppercased text. |
+| `@@` | Colored text. |
+| `++` | Larger text (14pt). |
+| `++++` | Larger text (18pt). |
+| `++++++` | Larger text (22pt). |
 
 ## Skin Settings
 
