@@ -290,6 +290,8 @@ Although there is a `Spotify` option, using the `NowPlaying` Plugin to control S
 
 When you are using Last.fm Client, TTPlayer, OpenPandora or Zune, you can select the `WLM` option. **However, currently both Plugins are not fully adapted to it.**
 
+The `WebNowPlaying` Plugin is **only available** if you are using **Windows 10/11**.
+
 You can use `WebNowPlaying` Plugin when you are using Windows 10 1507 (Original Release, Build 10240.0) or newer Windows and [a music player that supports System Media Transport Controls (aka SMTC)](https://github.com/ModernFlyouts-Community/ModernFlyouts/blob/main/docs/GSMTC-Support-And-Popular-Apps.md).
 
 If you are using browser-based players, please install [`WebNowPlaying` Extension](https://wnp.keifufu.dev/extension/getting-started) for your browser and use `WebNowPlaying` Plugin. You can view the list of supported sites [here](https://wnp.keifufu.dev/supported-sites).
@@ -434,8 +436,8 @@ Insert the following string into the two ends of the text you want to modify its
 
 | String | Description |
 |--:|:--|
-| `**` | Italic text. | 
-| `%%` | Bold text. |
+| `//` | Italic text. | 
+| `**` | Bold text. |
 | `__` | Underline text. |
 | `--` | Strikethrough text. |
 | ` `` ` | Monospaced text. |
