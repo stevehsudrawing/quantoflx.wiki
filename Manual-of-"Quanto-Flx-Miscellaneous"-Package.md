@@ -268,15 +268,15 @@ Click an option to open its target you set.
 # Visualiser
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/7dd873b8-eb3c-43c9-a7f4-99581749c8f9">
- <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/d55b3480-5425-469a-8ddd-100f7b958518">
- <img alt="Visualiser Demo" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/7dd873b8-eb3c-43c9-a7f4-99581749c8f9" align="right" width="256" height="192">
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/ab70ec93-5949-444c-b045-0f0603ee89c3">
+ <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/ed212771-e26a-4a16-8b08-bc639e2390d2">
+ <img alt="Visualiser Demo" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/ab70ec93-5949-444c-b045-0f0603ee89c3" align="right" width="512" height="192">
 </picture>
 
 Bring the music to the screen!
 
 > [!WARNING]
-> This skin may **take up a lot of performance**, causing the device to freeze. Please use it with caution.
+> It can be **performance intensive**, which can cause your device to become sluggish. You can use [the "Game Mode" of Rainmeter](https://docs.rainmeter.net/manual/user-interface/manage/#GameModeTab) to turn it off when appropriate.
 
 ## Usage
 
@@ -288,15 +288,19 @@ There are no operations available.
 |-|-|-|-|-|
 | Width of Bands | Integer | Any positive number | 4 | - |
 | Height | Integer | Any positive number | 256 | - |
-| Spacing of Each Bands | Integer | Any positive number | 4 | - |
-| Corner Radius | Integer | Any non-negative number | 2 | - |
+| Spacing of Each Bands | Integer | Any positive number | 4 | This setting is only effective in "Horizontal" and "Vertical" styles. |
+| Corner Radius | Integer | Any non-negative number | 2 | This setting is only effective in styles that displays volume as bars. |
 | Quantity of Bands | Integer | [1,128] | 128 | - |
 | Color | String Value | Any RGB color | `255,255,255` | - |
 | Opacity | Floating-Point Number | [0,1] | 1 | - |
-| Show Reflection | Boolean Value | True or False | True | It refers to the graph of this visualizer flipped up and down. |
-| Height of Reflection | Integer | Any positive number | 256 | - |
-| Color of Reflection | String Value | Any RGB color | `255,255,255` | - |
-| Opacity of Reflection | Floating-Point Number | [0,1] | 0.5 | - |
+| Flip | Boolean Value | True or False | False | This setting is only effective in "Horizontal" and "Vertical" styles. |
+| Show Reflection | Boolean Value | True or False | True | It refers to the graph of this visualizer flipped up and down. This setting is only effective in "Horizontal" and "Vertical" styles. |
+| Height of Reflection | Integer | Any positive number | 256 | This setting is only effective in "Horizontal" and "Vertical" styles. |
+| Color of Reflection | String Value | Any RGB color | `255,255,255` | This setting is only effective in "Horizontal" and "Vertical" styles. |
+| Opacity of Reflection | Floating-Point Number | [0,1] | 0.5 | This setting is only effective in "Horizontal" and "Vertical" styles. |
+| Flip (Reflection) | Boolean Value | True or False | False | This setting is only effective in "Horizontal" and "Vertical" styles. |
+| Spacing of two Graphs | Integer | Any number | 4 | This is the distance between the upright and inverted graphs in "Horizontal" and "Vertical" styles. When it is negative, it will appear as if the two graphs are overlapped. |
 | Higher Sensitivity | Boolean Value | True or False | False | - |
-| Always show dots | Boolean Value | True or False | True | If it is turned off, the skin will **display nothing** when the device has no sound playing. |
+| Inner Radius | Integer | Any non-negative number | 128 | This setting is only available in the "Radial" styles. |
+| Rotate Clockwise... | Integer | [0,360] | 0 | This setting is only available in the "Radial" styles. |
 | Binaural Mode | Boolean Value | True or False | False | By default, this skin represents the average of the volume amplitude for each frequency across all channels. After this function is enabled, it is expressed as the volume amplitude of each frequency of the left and right channels, and is forced to be displayed as 128 bands. |
