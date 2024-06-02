@@ -33,11 +33,20 @@ If your device does not have a system monitoring software installed, please clic
 
 > HWiNFO is **free software**, and its authors work closely with the Rainmeter community to keep it as free as possible. Although Quanto Flx does not require its Pro version to be installed on your device, I personally recommend that you at least purchase a copy to show your appreciation.
 
+> [!IMPORTANT]
+> If you are using a 64-bit system, please **download the 64-bit version** instead of the 32-bit version.
+
 <details>
 
 <summary>For AIDA64 Users</summary>
 
 ### For AIDA64 Users
+
+1. Open AIDA64, cilck "File" at menu and select "Preferences".
+
+2. Down "Hardware Monitoring" category at the left menu, select "External Applications" page, check "Enable writing sensor values to Registry" at right. Check the [required entries](#Parameters--Variables) in the list.
+
+3. Confirm all the dialog, and refresh these skins. Ensure that AIDA64 is running in the background.
 
 </details>
 
@@ -47,6 +56,40 @@ If your device does not have a system monitoring software installed, please clic
 
 ### For HWiNFO Users
 
+1. When you launch it for the first time, check "Sensors-only", then click "Start".
+
+<div align="center">
+	<img width="500" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/4eee3a8f-4363-406d-8475-412d89fb0b20">
+</div>
+
+2. You will open Sensors Status. Click "Configure Sensors" below.
+
+<div align="center">
+	<img width="750" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/703dc479-8328-447d-b88b-fbace386ed1a">
+</div>
+
+3. Click "Main Settings", and set up as shown below.
+
+<div align="center">
+	<img width="750" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/adac1eeb-4603-458c-bb44-72cd06536f4d">
+</div>
+
+4. Click "OK" to go back to Sensor Settings, then select "HWiNFO Gadget" at the top, and check "Enable reporting to Gadget" below.
+
+<div align="center">
+	<img width="750" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/b102bbfa-f975-4b0f-b2f3-51d719bf6569">
+</div>
+
+5. Enable the [required entries](#Parameters--Variables) in the list. If you need to make an entry available:
+   
+   1. Click this entry in the window.
+   
+   2. Check "Report value in Gadget". 
+   
+   3. **Once you've made all the entries you need available, you'll need to look at the list from the beginning and record the index of the enabled entries. This will facilitate subsequent setups.**
+
+6. When you're done, click OK and let HWiNFO keep running in the background.
+
 </details>
 
 ## Additional Configuration Files
@@ -54,6 +97,8 @@ If your device does not have a system monitoring software installed, please clic
 ### Overview
 
 Some skins require additional settings in addition to their own skin settings in order to obtain information from system monitoring software.
+
+You can view them by clicking the "Browse Files" button next to "Edit Additional Configurations" option in the Package's "Settings" page, or by opening the skin settings for these skins and selecting "Edit Configurations".
 
 For an entry, there are four variables that can be set:
 
@@ -108,7 +153,7 @@ In HWiNFO, an entry in the registry is divided into five values:
 
 | Value | Description |
 |-|-|
-| `Color(I)` | This refers to the color of the items displayed in Windows 7 Gadgets. **This has nothing to do with Quanto Flx.** | 
+| `Color(I)` | This refers to the color of the entries displayed in Windows 7 Gadgets. **This has nothing to do with Quanto Flx.** | 
 | `Label(I)` | The label of this sensor. | 
 | `Sensor(I)` | The hardware name corresponding to this sensor. | 
 | `Value(I)` | The **value** reported by this sensor. It **comes with units**, but Quanto Flx uses **raw values**, so this has nothing to do with Quanto Flx. | 
@@ -173,10 +218,10 @@ Find these in your system monitoring software:
 
 | Internal Name | Friendly Name | Possible Unit | Possible Name in AIDA64 | Possible Name in HWiNFO |
 |-|-|-|-|-|
-| `Temperature` | Temperature | `°C` / `°F` | (Not required) | 🌡️ \*-core \* [CPU: DTS] |
-| `CPUClock` | CPU Clock | `MHz` | (Not required) | 🕒 \*-core \* Clocks [CPU] |
+| `Temperature` | Temperature | `°C` / `°F` | CPU Core #* `Value.TCC-*-*` | 🌡️ \*-core \* [CPU: DTS] |
+| `CPUClock` | CPU Clock | `MHz` | CPU Core #* Clock `Value.SCC-*-*` | 🕒 \*-core \* Clocks [CPU] |
 
-It is important to note that these system monitoring software monitors *physical* CPU cores, not *logical* CPU cores. Most computers today are *hyperthreaded*, which means that one *physical* CPU core can run two threads, and therefore, will be seen as two *logical* CPU cores in Windows. Some newer CPUs have hybrid CPU cores, which will be distinguished as hyperthreaded performance cores (P-core) and low-power efficiency cores (E-core) in these system monitoring software.
+> These system monitoring software monitors *physical* CPU cores, not *logical* CPU cores. Most computers today are *hyperthreaded*, which means that one *physical* CPU core can run two threads, and therefore, will be seen as two *logical* CPU cores in Windows. Some newer CPUs have hybrid CPU cores, which will be distinguished as hyperthreaded performance cores (P-core) and low-power efficiency cores (E-core) in these system monitoring software. In this skin, one *physical* core is seen as two *logical* cores.
 
 #### GPU
 
