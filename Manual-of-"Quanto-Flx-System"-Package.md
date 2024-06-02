@@ -44,7 +44,15 @@ If your device does not have a system monitoring software installed, please clic
 
 1. Open AIDA64, cilck "File" at menu and select "Preferences".
 
+<div align="center">
+	<img width="500" alt="Configuring AIDA64 #1" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/472d7c57-ceec-424b-bb24-8bcf17ffc187">
+</div>
+
 2. Down "Hardware Monitoring" category at the left menu, select "External Applications" page, check "Enable writing sensor values to Registry" at right. Check the [required entries](#Parameters--Variables) in the list.
+
+<div align="center">
+	<img width="500" alt="Configuring AIDA64 #2" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/2d4b54db-cbac-4be7-97fc-4231b271916f">
+</div>
 
 3. Confirm all the dialog, and refresh these skins. Ensure that AIDA64 is running in the background.
 
@@ -59,34 +67,38 @@ If your device does not have a system monitoring software installed, please clic
 1. When you launch it for the first time, check "Sensors-only", then click "Start".
 
 <div align="center">
-	<img width="500" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/4eee3a8f-4363-406d-8475-412d89fb0b20">
+	<img width="500" alt="Configuring HWiNFO #1" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/4eee3a8f-4363-406d-8475-412d89fb0b20">
 </div>
 
 2. You will open Sensors Status. Click "Configure Sensors" below.
 
 <div align="center">
-	<img width="750" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/703dc479-8328-447d-b88b-fbace386ed1a">
+	<img width="500" alt="Configuring HWiNFO #2" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/703dc479-8328-447d-b88b-fbace386ed1a">
 </div>
 
 3. Click "Main Settings", and set up as shown below.
 
 <div align="center">
-	<img width="750" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/adac1eeb-4603-458c-bb44-72cd06536f4d">
+	<img width="500" alt="Configuring HWiNFO #3" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/93e68dcf-3402-4dfe-9fa5-8371fc1e9a6d">
+</div>
+
+<div align="center">
+	<img width="500" alt="Configuring HWiNFO #4" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/adac1eeb-4603-458c-bb44-72cd06536f4d">
 </div>
 
 4. Click "OK" to go back to Sensor Settings, then select "HWiNFO Gadget" at the top, and check "Enable reporting to Gadget" below.
 
 <div align="center">
-	<img width="750" alt="19" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/b102bbfa-f975-4b0f-b2f3-51d719bf6569">
+	<img width="500" alt="Configuring HWiNFO #5" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/b102bbfa-f975-4b0f-b2f3-51d719bf6569">
 </div>
 
 5. Enable the [required entries](#Parameters--Variables) in the list. If you need to make an entry available:
-   
-   1. Click this entry in the window.
-   
-   2. Check "Report value in Gadget". 
-   
-   3. **Once you've made all the entries you need available, you'll need to look at the list from the beginning and record the index of the enabled entries. This will facilitate subsequent setups.**
+ 
+ 1. Click this entry in the window.
+ 
+ 2. Check "Report value in Gadget". 
+ 
+ 3. **Once you've made all the entries you need available, you'll need to look at the list from the beginning and record the index of the enabled entries. This will facilitate subsequent setups.**
 
 6. When you're done, click OK and let HWiNFO keep running in the background.
 
@@ -98,7 +110,7 @@ If your device does not have a system monitoring software installed, please clic
 
 Some skins require additional settings in addition to their own skin settings in order to obtain information from system monitoring software.
 
-You can view them by clicking the "Browse Files" button next to "Edit Additional Configurations" option in the Package's "Settings" page, or by opening the skin settings for these skins and selecting "Edit Configurations".
+You can view them by clicking the "Browse Files" button next to "Edit Additional Configurations" option in the Package's "Settings" page, or by opening the skin settings for these skins and selecting "Edit Additional Configuration".
 
 For an entry, there are four variables that can be set:
 
@@ -108,7 +120,7 @@ For an entry, there are four variables that can be set:
 |-|-|-|
 | `SMLs.(IN).Show` | It determines whether this entry is displayed in the skin. | 0 - Hide<br>1 - Show |
 | `SMLs.(IN).RSKN` | It determines which value in the registry this entry reads. | **AIDA64** - The full name of the value<br>**HWiNFO** - Index displayed in HWiNFO, just numbers |
-| `SMLs.(IN).Sbtt` | It determines which keywords will be replaced in the displayed text. [Regular expressions](https://perldoc.perl.org/perlre) are supported. | Format: `"pattern1":"replacement1","pattern2":"replacement2"`<br>[Rainmeter Manual](https://docs.rainmeter.net/manual/measures/general-options/substitute/#Substitute) |
+| `SMLs.(IN).Sbtt` | It determines which keywords will be replaced in the displayed text. [Regular expressions](https://perldoc.perl.org/perlre) are supported. | Format: `"pattern1":"replacement1","pattern2":"replacement2"`<br>[Rainmeter Manual](https://docs.rainmeter.net/manual/Measures/general-options/substitute/#Substitute) |
 | `SMLs.(IN).Sufx` | It determines its suffix and usually its unit. | Its unit |
 
 It can be seen that these skins read the information of system monitoring software through the *Registry*. Once you have followed [the instructions above](#Install--Configure-your-System-Monitoring-Software), you should be able to find the values under the following keys:
@@ -163,11 +175,15 @@ In HWiNFO, an entry in the registry is divided into five values:
 
 ### Parameters & Variables
 
-> `IN` refers to the internal name. `*` refers to the coatings, which represents any number or letters.
-
 Your device may not have all of the below parameters, or some of the parameters may use different names. Please configure **as many of them as possible** according to your device. If you want to hide some parameters because they do not exist, please set `SMLs.(IN).Show` variable as `0`.
 
 For HWiNFO users, please try to find the following entries **ALL AT ONCE**, because in HWiNFO, the index of the sensors may change as the order changes, making the previously set index list unusable.
+
+<details>
+
+<summary>Click to view the list</summary>
+
+> `IN` refers to the internal name. `*` refers to the coatings, which represents any number or letters.
 
 #### Battery
 
@@ -278,6 +294,8 @@ Then, you need to determine how the **total video memory** is calculated using t
 | `0` | Total Video Memory is already known |
 | `1` | Free Video Memory + Used Video Memory |
 
+</details>
+
 # Generic System Monitoring Skins
 
 "Generic System Monitoring Skins" is a collective name for the following 11 skins:
@@ -290,7 +308,7 @@ Then, you need to determine how the **total video memory** is calculated using t
 
 ## Usage
 
-## Skin Settings
+Click the icon to perform a specific action, such as opening the Task Manager.
 
 ## "Skin Settings" Configuration File (Advanced)
 
@@ -300,7 +318,101 @@ Generally, you don't need to understand this section unless you want to create a
 
 <summary>Click to view content</summary>
 
-WRITE HERE
+### Basic Information
+
+| Variable Name | Friendly Name | Possible Values | Description |
+|-|-|-|-|
+| `Pn.Im` | Icon | The path of a local image | This icon must be a square, monochrome icon. |
+| `Pn.Im.Tltt` | "Tool Tip Text" of the icon | Any text | Leave blank if not required. |
+| `Pn.Im.Enab` | Enable actions after clicking the icon | 0 - Disable<br>1- Enable | - |
+| `Pn.Im.LMUA` | The action that is taken when the icon is clicked | [Rainmeter Bangs Command](https://docs.rainmeter.net/manual/bangs/), enclosed with `[]` | If you want to open a directory or application, you need to fill in: `["(Path)"]`. |
+| `Pn.Tt` | Title | Any text | It *cannot* be blank. |
+| `Pn.PrgBCalc` | The formula for the source of the progress bar | [Formula](https://docs.rainmeter.net/manual/formulas/) | It must have a maximum value of 100 and a minimum value of 0. If not needed, write `0` or `100`. |
+| `Pn.Dsply1x1` | The value displayed by the skin in 1x1 & 2x2 styles | Any text | It is recommended to fill in `[Ms.PrgBCalc:0]`. |
+
+### Information of the Skin in 4x1 Style
+
+The variable names in this part consist of `Pn.Dsply4x1.(Position).(Suffix)`.
+
+| Position | Friendly Name |
+|-|-|
+| `00` | Left Top |
+| `10` | Left Bottom |
+| `01` | Right Top |
+| `11` | Right Bottom |
+
+| Suffix | Friendly Name | Possible Values | Description |
+|-|-|-|-|
+| `Sw` | Show up or not | 0 - Hide<br>1- Show | - |
+| `Tx` | Displayed text content | Any text | `%1` - Display the current value of the Measure defined in `P1`<br>`%2` - Display the current value of the Measure defined in `P2`<br>`#Pn.Tt#` - Title of the skin<br>`#Tm.1_used#` - Equivalent to "`%1` used", `P1` is required to define<br>`#Tm.1_available#` - Equivalent to "`%1` available", `P1` is required to define |
+| `P1` | Measure Name #1 | The name of a valid Measure | When filling in the Measure name, there is no need to enclose it with `[]`. |
+| `P2` | Measure Name #2 | The name of a valid Measure | When filling in the Measure name, there is no need to enclose it with `[]`. |
+| `AS` | Automatically scales the Measure values or not | See in [Rainmeter Manual](https://docs.rainmeter.net/manual/meters/string/#AutoScale) | This is equivalent to the `AutoScale` option in the `String` meter. |
+
+### Information of the Skin in Detailed Style
+
+The variable names in this part consist of `Pn.DsplyDtd.(Position).(Suffix)`.
+
+"Position" indicates the row position of this entry in the skin. When you specify that a row is hidden, the row will be collapsed and covered by the items below it.
+
+The explanation about "Suffix" is the same as above.
+
+### Line Chart Information
+
+First, you need to determine the quantity of line charts to display by setting the `Pn.DplHisto.Qtt` variable. It ***must be*** `1` or `2`, even if the skin don't need to have a style with line chart.
+
+The variable names in this part consist of `Pn.DplHisto.(Position).(Suffix)`.
+
+"Position" means first or second.
+
+| Suffix | Friendly Name | Possible Values | Description |
+|-|-|-|-|
+| `Ms`    | Measure Name | The name of a valid Measure | This Measure must be able to provide a *numeric* value. When filling in the Measure name, there is no need to enclose it with `[]`. |
+| `AS`    | Automatically scales the Measure values or not | 0/1, See in [Rainmeter Manual](https://docs.rainmeter.net/manual/meters/histogram/#AutoScale) | It is recommended to set it to `1` *only when* this Measure does not specify a maximum or minimum value. |
+| `Tx.Tt` | Title displayed in the lower left of the line chart | Any text | `%1` and `%2` are *not available*. |
+| `Tx.Tx` | Text displayed in the upper right of the line chart | Any text | `%1` - Display the current value of the Measure defined in `P1`<br>`%2` - Display the current value of the Measure defined in `P2`<br>`#Pn.Tt#` - Title of the skin<br>`#Tm.1_used#` - Equivalent to "`%1` used", `P1` is required to define<br>`#Tm.1_available#` - Equivalent to "`%1` available", `P1` is required to define |
+| `P1` | Measure Name #1 | The name of a valid Measure | When filling in the Measure name, there is no need to enclose it with `[]`. |
+| `P2` | Measure Name #2 | The name of a valid Measure | When filling in the Measure name, there is no need to enclose it with `[]`. |
+| `Tx.AS` | Automatically scales the Measure values or not | See in [Rainmeter Manual](https://docs.rainmeter.net/manual/meters/string/#AutoScale) | This is equivalent to the `AutoScale` option in the `String` meter. |
+
+### Additional variables and custom Measures
+
+If needed, you can add variables in the `[Variables]` section.
+
+Customized system monitoring skins often require the addition of custom [Measures](https://docs.rainmeter.net/manual/Measures/). Please add Measures as appropriate.
+
+Here are some sample Measures:
+
+```INI
+[Ms.CPU.Percent]
+Measure=Plugin
+Plugin=UsageMonitor
+Category=Processor Information
+Counter=% Processor Utility
+Name="0,_Total"
+DynamicVariables=1
+
+[Ms.CPU.Percent_Suffix]
+Measure=String
+String=[Ms.CPU.Percent:1]%
+DynamicVariables=1
+
+[Ms.Registry.Identifier]
+Measure=Registry
+RegHKey=HKEY_LOCAL_MACHINE
+RegKey=HARDWARE\DESCRIPTION\System\CentralProcessor\0
+RegValue=Identifier
+RegExpSubstitute=1
+Substitute="\(R\)":"","\(TM\)":"","\(tm\)":"","Intel ":"","\d+th Gen ":"","CPU ":""," @.*":"","AMD ":"","Threadripper PRO ":"TRP ","Threadripper ":"TR "," \w+-Core.*":""," \d+-Core.*":""," with.*":""," w/.*":""," Microsoft.*Edition":"","\s{2,}":" ","\s$":""
+UpdateDivider=-1
+
+[Ms.Registry.Temperature]
+Measure=Registry
+RegHKey=HKEY_CURRENT_USER
+RegKey=Software\FinalWire\AIDA[#Is64bit_[#Is64bit]]\SensorValues
+RegValue=Value.TCPU
+DynamicVariables=1
+```
 
 </details>
 
