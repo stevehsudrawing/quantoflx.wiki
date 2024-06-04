@@ -37,7 +37,7 @@ There are four sizes of shortcut: 1x1, 2x2, 4x1, and 4x2. Click to open its targ
 
 ## Skin Settings
 
-### Options that can be set in `Skin Settings`
+### Options that can be set in "Skin Settings"
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -97,8 +97,8 @@ Just like the "Folder" icon on the phone, click to show or hide multiple shortcu
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Choose an icon | Action | - | - | This will **only** affect the appearance of this skin **without** affecting the selected shortcut. |
-| Width & Height | Integer | [2,16] | 2, 2 | The custom width and height of this skin in `Customizable Size` style. |
-| Enable `Quick Resize` | Boolean Value | True or False | True | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden in `Customizable Size` style. |
+| Width & Height | Integer | [2,16] | 2, 2 | The custom width and height of this skin in "Customizable Size" style. |
+| Enable "Quick Resize" | Boolean Value | True or False | True | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden in "Customizable Size" style. |
 
 ## Prepare Shortcuts
 
@@ -107,7 +107,7 @@ Just like the "Folder" icon on the phone, click to show or hide multiple shortcu
 3. When these shortcuts are hidden, click (once or twice) the "Shortcut Group" skin to observe whether they will be shown or hidden together.
 
 >[!TIP]
->If a shortcut is always hidden due to the configuration error, you can go to `Quanto Flx Manager`, go to `Quanto Flx Shortcut -> Settings`, and click "Show up all shortcuts immediately".
+>If a shortcut is always hidden due to the configuration error, you can go to "Quanto Flx Manager", go to "Quanto Flx Shortcut" -> "Settings", and click "Show up all shortcuts immediately".
 
 ### Why "Auto-Hide"?
 
