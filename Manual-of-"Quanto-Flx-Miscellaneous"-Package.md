@@ -87,6 +87,8 @@ Below is the explanation of buttons.
 | Hide "User Image" | Boolean Value | True or False | False | - |
 | Hide "Start" | Boolean Value | True or False | False | - |
 | "Start" Icon Style | Selection | `Windows 11` `Windows 8/10` `Windows 7` `Custom Image` | `#Sy.Vr#` | - |
+| Background Color | String Value | Any RGB color | `255,255,255` | - |
+| Background Opacity | Floating-Point Number | [0,1] | 0 | - |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/1febe89f-78a6-4613-9643-b1907f7467a7">
