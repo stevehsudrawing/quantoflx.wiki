@@ -26,9 +26,9 @@ To acccommodate panels.
 
 ## Usage
 
-For `Full Work Area/Screen` and `Customizable Size` styles: There are no operations available.
+For "Full Work Area/Screen" and "Customizable Size" styles: There are no operations available.
 
-For other styles: Click `Collapse` button on both sides to hide all skins, and click `Expand` to restore.
+For other styles: Click "Collapse" button on both sides to hide all skins, and click "Expand" to restore.
 
 ## Skin Settings
 
@@ -42,9 +42,9 @@ For other styles: Click `Collapse` button on both sides to hide all skins, and c
 | Shorten ... vertically | Integer | Any non-negative number | 0 | Only available for the style that is as high as the work area. |
 | No Spacing and Rounded Corners | Boolean Value | True or False | False | When enabled, this skin will cover the entire actual area. |
 | Opacity | Floating-Point Number | [0,1] | 1 | - |
-| Show `Collapse` on the left or above | Boolean Value | True or False | True | Only available for the style that is as wide or high as the work area. |
-| Show `Collapse` on the right or below | Boolean Value | True or False | True | Only available for the style that is as wide or high as the work area. |
-| Color of the `Expand` button | String Value | Any RGB color | `255,255,255` | - |
+| Show "Collapse" on the left or above | Boolean Value | True or False | True | Only available for the style that is as wide or high as the work area. |
+| Show "Collapse" on the right or below | Boolean Value | True or False | True | Only available for the style that is as wide or high as the work area. |
+| Color of the "Expand" button | String Value | Any RGB color | `255,255,255` | - |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/c882b25d-7c01-4da4-baa9-db09fa81989d">
@@ -69,7 +69,7 @@ Below is the explanation of buttons.
 | Icons | Description |
 |:-:|-|
 | (Your user image) | Open user's folder |
-| <picture>  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/deeb5899-dda6-4ecc-9b78-341ae7a10272">  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/7dfcd115-a6f4-4e98-8d3f-8f1a2215af3b">  <img alt="Settings" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/deeb5899-dda6-4ecc-9b78-341ae7a10272" width="24" height="24"></picture> | Open `Manage Quanto Flx` |
+| <picture>  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/deeb5899-dda6-4ecc-9b78-341ae7a10272">  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/7dfcd115-a6f4-4e98-8d3f-8f1a2215af3b">  <img alt="Settings" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/deeb5899-dda6-4ecc-9b78-341ae7a10272" width="24" height="24"></picture> | Open "Manage Quanto Flx" |
 | <picture>  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/5c064e82-2bc7-4759-babc-c904a42e86cb">  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/07a12e1a-5ddd-4879-8667-2d99b740c7d5">  <img alt="Visible"  src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/5c064e82-2bc7-4759-babc-c904a42e86cb" width="24" height="24"></picture> | Show or hide skins |
 | <picture>  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/e73d2aa6-1415-4d24-b535-06c021b22ac1">  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/e5c53aaf-8357-4bce-959c-9b6cb732bc1d">  <img alt="Power"    src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/e73d2aa6-1415-4d24-b535-06c021b22ac1" width="24" height="24"></picture> | Power actions |
 | <picture>  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/f989b5ca-ec97-4e55-9bfd-3919212aa752">  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/65999184-83be-477d-83c0-1d00774c6861">  <img alt="Start"    src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/f989b5ca-ec97-4e55-9bfd-3919212aa752" width="24" height="24"></picture> | Open Start Menu |
@@ -79,14 +79,14 @@ Below is the explanation of buttons.
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Scaling | Floating-Point Number | [0.5,16] | 1 | - |
-| Color of Top/Right Part | String Value | Any RGB color | `255,255,255` | The top/right part includes icon of your user image, `Settings` icon and `Show or Hide Skins` icon. |
-| Color of Lower/Left Part | String Value | Any RGB color | `255,255,255` | The lower/left part includes `Power` icon and `Start` icon. |
+| Color of Top/Right Part | String Value | Any RGB color | `255,255,255` | The top/right part includes icon of your user image, "Settings" icon and "Show or Hide Skins" icon. |
+| Color of Lower/Left Part | String Value | Any RGB color | `255,255,255` | The lower/left part includes "Power" icon and "Start" icon. |
 | Opacity | Floating-Point Number | [0,1] | 0.5 | - |
 | Extend to entire screen | Boolean Value | True or False | False | When enabled, this skin will extend in size to the height or width of the screen. |
 | Shorten... | Integer | Any non-negative number | 0 | This option determines how much this skin shortens relative to its maximum height or width. |
-| Hide `User Image` | Boolean Value | True or False | False | - |
-| Hide `Start` | Boolean Value | True or False | False | - |
-| `Start` Icon Style | Selection | `Windows 11` `Windows 8/10` `Windows 7` `Custom Image` | `#Sy.Vr#` | - |
+| Hide "User Image" | Boolean Value | True or False | False | - |
+| Hide "Start" | Boolean Value | True or False | False | - |
+| "Start" Icon Style | Selection | `Windows 11` `Windows 8/10` `Windows 7` `Custom Image` | `#Sy.Vr#` | - |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/1febe89f-78a6-4613-9643-b1907f7467a7">
@@ -114,7 +114,7 @@ Click to open the target you set.
 | Text Tip | String Value | Any text | (Empty) | If this option is filled in, a text prompt will be displayed when the cursor moves to this skin. |
 | Width / Height | Integer | [0,(Width/Height of the screen)] | 256 | - |
 | Maintain the aspect ratio | Boolean Value | True or False | True | - |
-| Enable `Quick Resize` | Boolean Value | True or False | True | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden. |
+| Enable "Quick Resize" | Boolean Value | True or False | True | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden. |
 | Grayscale | Boolean Value | True or False | False | - |
 | Tint | String Value | Any RGB color | `255,255,255` | - |
 | Opacity | Floating-Point Number | [0,1] | 1 | - |
@@ -136,10 +136,6 @@ Click to open the target you set.
 
 You can choose to use a complete digital clock, or build one yourself.
 
-## Usage
-
-There are no operations available.
-
 ## Skin Settings
 
 ### Entirety
@@ -150,7 +146,7 @@ There are no operations available.
 | Color | String Value | Any RGB color | `255,255,255` | - |
 | Opacity | Floating-Point Number | [0,1] | 1 | - |
 | Spcacing between Clock & Date | Integer | Any integer | 0 | - |
-| Put `AM/PM` in front | Boolean Value | True or False | True | - |
+| Put "AM/PM" in front | Boolean Value | True or False | True | - |
 
 ### Components
 
@@ -161,8 +157,8 @@ There are no operations available.
 | Font Weight | Integer | [0,1000] | 500 | - |
 | Color | String Value | Any RGB color | `255,255,255` | - |
 | Opacity | Floating-Point Number | [0,1] | 1 | - |
-| String Align | Selection | `Left` `Center` `Right` | `Left` | This option has no effect when the `Dynamic Width` function is turned on. |
-| Dynamic Width | Boolean Value | True or False | True | If this feature is not enabled, the skin leaves some space for the text to automatically align, but this may lead to incorrect selections, which can be avoided by turning off `Make it easier for skins to be selected` feature in Global Settings. When enabled, the skin will not retain this space but will always be aligned to the left. |
+| String Align | Selection | `Left` `Center` `Right` | `Left` | This option has no effect when the "Dynamic Width" function is turned on. |
+| Dynamic Width | Boolean Value | True or False | True | If this feature is not enabled, the skin leaves some space for the text to automatically align, but this may lead to incorrect selections, which can be avoided by turning off "Make it easier for skins to be selected" feature in Global Settings. When enabled, the skin will not retain this space but will always be aligned to the left. |
 | Format | Selection | (Non-fixed list) | (Non-fixed value) | The availability of this option is skin-specific. |
 | Content | String Value | Any text | `:` | The availability of this option is skin-specific. |
 | Flashing | Boolean Value | True or False | True | The availability of this option is skin-specific. When enabled, the text will flash, but may not synchronize with the time of other skins. |
@@ -187,9 +183,9 @@ A tool to assist the user in placing the skin.
 
 When the cursor is moved over it, the skin's appearance will change and buttons will appear.
 
-Click `Revolve` button to change its orientation.
+Click "Revolve" button to change its orientation.
 
-Click `Collapse` or `Expand` button to change its width.
+Click "Collapse" or "Expand" button to change its width.
 
 Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
@@ -209,21 +205,17 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 
 A wallpaper skeuomorphic clock.
 
-## Usage
-
-There are no operations available.
-
 ## Skin Settings
 
-Except for the following settings, other settings are consistent with [the skin settings of `Clock` in the QF Gadget Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package#skin-settings-2).
+Except for the following settings, other settings are consistent with [the skin settings of "Clock" in the QF Gadget Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package#skin-settings-2).
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Scaling | Floating-Point Number | [1,32] | 4 | - |
 | Color | String Value | Any RGB color | `255,255,255` | - |
 | Opacity | Floating-Point Number | [0,1] | 1 | - |
-| Crystal Effect | Boolean Value | True or False | True | It is only effective when the `Intensity of Crystal Effect` in the [Global Settings](/SteveHsuDrawing/quantoflx/wiki/Manual-of-Global-Settings#appearance) is non-zero. |
-| Aero Effect | Boolean Value | True or False | True | It is only effective when the system you're running is Windows 7 and the `Blur Mode` in the [Global Settings](/SteveHsuDrawing/quantoflx/wiki/Manual-of-Global-Settings#appearance) is `Aero`. |
+| Crystal Effect | Boolean Value | True or False | True | It is only effective when the "Intensity of Crystal Effect" in the Global Settings is non-zero. |
+| Aero Effect | Boolean Value | True or False | True | It is only effective when the system you're running is Windows 7 and the "Blur Mode" in the Global Settings is "Aero". |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/031c3459-a149-4367-b62d-0141a45f9bd9">
@@ -253,7 +245,7 @@ Click an option to open its target you set.
 | Color | String Value | Any RGB color | `255,255,255` | - |
 | Opacity | Floating-Point Number | [0,1] | 1 | The "opacity" here refers to the opacity of the text when the option is not selected. |
 | Spacing | Integer | Any non-negative number | 8 | - |
-| String Align | Selection | `Left` `Center` `Right` | `Left` | The skin leaves some space for the text to automatically align, but this may lead to incorrect selections, which can be avoided by turning off `Make it easier for skins to be selected` feature in Global Settings. |
+| String Align | Selection | `Left` `Center` `Right` | `Left` | The skin leaves some space for the text to automatically align, but this may lead to incorrect selections, which can be avoided by turning off "Make it easier for skins to be selected" feature in Global Settings. |
 | Bold Highlight Effect | Boolean Value | True or False | True | When this feature is turned on, the text of the selected option will become bolder. |
 | Quantity | Integer | [1,4] | 4 | - |
 | Option Name | String Value | Any text | (Non-fixed value) | - |
@@ -276,11 +268,7 @@ Click an option to open its target you set.
 Bring the music to the screen!
 
 > [!WARNING]
-> It can be **performance intensive**, which can cause your device to become sluggish. You can use [the "Game Mode" of Rainmeter](https://docs.rainmeter.net/manual/user-interface/manage/#GameModeTab) to turn it off when appropriate.
-
-## Usage
-
-There are no operations available.
+> It can be *performance intensive*, which can cause your device to become sluggish. You can use [the "Game Mode" of Rainmeter](https://docs.rainmeter.net/manual/user-interface/manage/#GameModeTab) to turn it off when appropriate.
 
 ## Skin Settings
 
