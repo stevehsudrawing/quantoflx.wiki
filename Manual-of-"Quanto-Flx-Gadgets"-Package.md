@@ -93,17 +93,13 @@ For 4x4 style: Move the cursor to the highlighted date to view the holiday (if `
 
 Displays the current time in the form of a digital or skeuomorphic clock.
 
-## Usage
-
-There are no operations available.
-
 ## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | String Align | Selection | `Left` `Center` `Right` | `Center` | It's about the way the text is arranged. Only available in 2x1 and 4x2 styles. |
-| Always Hide `Second` | Boolean Value | True or False | False | If not enabled, seconds will only be hidden when Energy-Saving Mode is on. |
-| Hide `AM/PM` | Boolean Value | True or False | False | Only available in 2x2 and 4x4 styles. |
+| Always Hide "Second" | Boolean Value | True or False | False | If not enabled, seconds will only be hidden when Energy-Saving Mode is on. |
+| Hide "AM/PM" | Boolean Value | True or False | False | Only available in 2x2 and 4x4 styles. |
 | Show Second Hand instead of a Circle | Boolean Value | True or False | False | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/41e26623-bf63-4065-b635-b67e04de31e3). Only available in 2x2 and 4x4 styles. |
 | Show Clock Face | Boolean Value | True or False | True | Only available in 2x2 and 4x4 styles. |
 | Number Type | Selection | `None` `Western Arabic` `Roman` `Chinese Double Hour` | `None` | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/42a0fa69-983a-498e-a21a-f0597de1cbe7). Only available in 4x4 style. |
@@ -130,15 +126,15 @@ Click to show or hide skins on the desktop.
 
 Click to show or hide skins on the desktop.
 
-Only available in `Customizable Size` style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
+Only available in "Customizable Size" style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
 ## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| Width | Integer | [2,16] | 4 | The custom width of this skin in `Customizable Size` style. |
-| Height | Integer | [2,16] | 2 | The custom height of this skin in `Customizable Size` style. |
-| Enable `Quick Resize` | Boolean Value | True or False | True | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden in `Customizable Size` style. |
+| Width | Integer | [2,16] | 4 | The custom width of this skin in "Customizable Size" style. |
+| Height | Integer | [2,16] | 2 | The custom height of this skin in "Customizable Size" style. |
+| Enable "Quick Resize" | Boolean Value | True or False | True | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden in "Customizable Size" style. |
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/ad72d97b-7b63-4fb3-a399-22e5ed81d42c">
@@ -181,9 +177,9 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 | Quantity | Integer | [4,32] | 6 | Defines the capacity of this skin. This will determine the size of it. |
 | Dynamic Quantity | Boolean Value | True or False | False | If enabled, this skin will change its size based on the quantity of files in the folder. |
 | Hide Extensions | Boolean Value | True or False | True | If turned off, files will show their full name. |
-| `Extra Large` Icon Size | Boolean Value | True or False | False | If enabled, the skin will attempt to obtain a higher resolution icon for the file. This will cause icons that only have low resolution to display abnormally. |
-| Show `..` Folder | Boolean Value | True or False | False | The `..` folder represents the previous folder. |
-| Scaling | Floating-Point Number | [1,4] | 2 | It's only available in `Icons` styles. |
+| "Extra Large" Icon Size | Boolean Value | True or False | False | If enabled, the skin will attempt to obtain a higher resolution icon for the file. This will cause icons that only have low resolution to display abnormally. |
+| Show ".." Folder | Boolean Value | True or False | False | The ".." folder represents the previous folder. |
+| Scaling | Floating-Point Number | [1,4] | 2 | It's only available in "Icons" styles. |
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/f5392e35-38ad-4507-94f5-4ee9cd9b846b">
@@ -207,7 +203,7 @@ When the cursor is placed over it, the action bar will appear.
 
 Move the cursor to the file name in the upper left corner to display its path and image size.
 
-Clicking the `Zoom` icon will use the image viewer to open the image. Clicking the `Next Image` icon will randomly switch to a picture. Clicking the `Open this folder` icon will open the folder where the picture is located. Clicking the `Settings` icon will open the skin settings.
+Clicking the "Zoom" icon will use the image viewer to open the image. Clicking the "Next Image" icon will randomly switch to a picture. Clicking the "Open this folder" icon will open the folder where the picture is located. Clicking the "Settings" icon will open the skin settings.
 
 Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
@@ -267,15 +263,15 @@ When the cursor is moved over it, the skin's appearance will change and some but
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| Plugin | Selection | `NowPlaying` `WebNowPlaying` | `NowPlaying` | This relates to how this skin works. See `Recommended Settings` below for details. |
-| Player Name | Selection | `AIMP` `CAD` `iTunes` `Spotify` `Winamp` `WMP` `WLM` | `WMP` | This relates to how this skin works. See `Recommended Settings` below for details. It only works when the `Plugin` is `NowPlaying`. |
+| Plugin | Selection | `NowPlaying` `WebNowPlaying` | `NowPlaying` | This relates to how this skin works. See "Recommended Settings" below for details. |
+| Player Name | Selection | `AIMP` `CAD` `iTunes` `Spotify` `Winamp` `WMP` `WLM` | `WMP` | This relates to how this skin works. See "Recommended Settings" below for details. It only works when the "Plugin" is `NowPlaying`. |
 | Player Path | String Value | A local path | `%ProgramFiles(x86)%\Windows Media Player\wmplayer.exe` | This option determines the executable program that opens when "Open" is clicked. |
 
 ### Recommended Settings
 
-If you are using the following players, please set `Plugin` to `NowPlaying` and follow the following settings:
+If you are using the following players, please set "Plugin" to `NowPlaying` and follow the following settings:
 
-| If you're using ... | Choose `Player Name` as ... | Limitation |
+| If you're using ... | Choose "Player Name" as ... | Limitation |
 |-|-|-|
 | AIMP | `AIMP` | - |
 | foobar2000 | `CAD` | [Plugin required](https://github.com/RangerCD/foo-cad-plus/releases/) |
@@ -284,19 +280,19 @@ If you are using the following players, please set `Plugin` to `NowPlaying` and 
 | Media Jukebox | `CAD` | - |
 | MusicBee | `CAD` | Must be 1.2 or higher version |
 | Winamp | `Winamp` | - |
-| Windows Media Player (Legacy) | `WMP` | Cannot switch the status of `Repeat` and `Shuffle`  |
+| Windows Media Player (Legacy) | `WMP` | Cannot switch the status of "Repeat" and "Shuffle"  |
 
-Although there is a `Spotify` option, using the `NowPlaying` Plugin to control Spotify Client is **not recommended**. You should use `WebNowPlaying` Plugin instead of `NowPlaying` to control it.
+Although there is a `Spotify` option, using the `NowPlaying` Plugin to control Spotify Client is *not recommended*. You should use `WebNowPlaying` Plugin instead of `NowPlaying` to control it.
 
-When you are using Last.fm Client, TTPlayer, OpenPandora or Zune, you can select the `WLM` option. **However, currently both Plugins are not fully adapted to it.**
+When you are using Last.fm Client, TTPlayer, OpenPandora or Zune, you can select the `WLM` option. *However, currently both Plugins are not fully adapted to it.*
 
-The `WebNowPlaying` Plugin is **only available** if you are using **Windows 10/11**.
+The `WebNowPlaying` Plugin is *only available* if you are using *Windows 10/11*.
 
 You can use `WebNowPlaying` Plugin when you are using Windows 10 1507 (Original Release, Build 10240.0) or newer Windows and [a music player that supports System Media Transport Controls (aka SMTC)](https://github.com/ModernFlyouts-Community/ModernFlyouts/blob/main/docs/GSMTC-Support-And-Popular-Apps.md).
 
 If you are using browser-based players, please install [`WebNowPlaying` Extension](https://wnp.keifufu.dev/extension/getting-started) for your browser and use `WebNowPlaying` Plugin. You can view the list of supported sites [here](https://wnp.keifufu.dev/supported-sites).
 
-When using `WebNowPlaying` Plugin, make sure that **only one player is running**, otherwise conflicts may occur.
+When using `WebNowPlaying` Plugin, make sure that *only one player is running*, otherwise conflicts may occur.
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6e62e057-0ad6-452f-b46e-f4ca60e5941c">
@@ -329,7 +325,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 | URL | String Value | A valid RSS feed URL | (Non-fixed value) | This URL must be an RSS feed that complies with RSS standards and displays at least 15 titles at once. |
 | URL Title | String Value | Any text | (Non-fixed value) | You can customize the title of this skin. |
 | Grab more Titles | Boolean Value | True or False | (Non-fixed value) | If this RSS feed can display 30 or more titles at once, you can turn on it. |
-| `Link-at-First` Format | Boolean Value | True or False | (Non-fixed value) | If this RSS feed provides entries in a format with links first and titles last, please turn on it, otherwise an exception will occur. |
+| "Link-at-First" Format | Boolean Value | True or False | (Non-fixed value) | If this RSS feed provides entries in a format with links first and titles last, please turn on it, otherwise an exception will occur. |
 | Code Page | String Value | Any [valid code page identifier](https://learn.microsoft.com/en-us/windows/win32/intl/code-page-identifiers) | Usually `65001` | Normally, you don't need to modify it unless it's garbled. |
 | Proxy Server | String Value | A [valid proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer) | `/auto` | Normally, you don't need to modify it unless you have special needs. |
 | User Agent | String Value | A [valid user agent](https://docs.rainmeter.net/manual/measures/webparser/#UserAgent) | `Rainmeter WebParser plugin` | Normally, you don't need to modify it unless you have special needs. |
@@ -352,7 +348,7 @@ A simple desktop search bar.
 
 ## Usage
 
-Click the skin or press the set shortcut key to activate the text box. Enter what you want to search for and press `Enter` key to view the search results through the browser.
+Click the skin or press the set shortcut key to activate the text box. Enter what you want to search for and press "Enter" key to view the search results through the browser.
 
 Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
@@ -361,7 +357,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Width | Integer | [2,16] | 4 | The custom width of this skin. | 
-| Enable `Quick Resize` | Boolean Value | True or False | True | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden in `Customizable Size` style. |
+| Enable "Quick Resize" | Boolean Value | True or False | True | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden in "Customizable Size" style. |
 | Search Engine | Selection | `Baidu` `Google` `Microsoft Bing` `Wikipedia` `Yahoo!` `Yandex` | `Microsoft Bing` | Choose a search engine that you commonly use. |
 | Hotkey | String Value | A valid key combination | `Crtl /` | Separate the two keys with a space. If you do not need to use it, leave it blank. |
 | Cylindrical | Boolean Value | True or False | False | If enabled, the skin's appearance will become cylindrical. |
@@ -386,18 +382,18 @@ Like the Start button on the taskbar, click to open the Start menu.
 
 Like the Start button on the taskbar, click to open the Start menu. 
 
-Only available in `Customizable Size` style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
+Only available in "Customizable Size" style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
 ## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| Width | Integer | [2,16] | 4 | The custom width of this skin in `Customizable Size` style. |
-| Height | Integer | [2,16] | 2 | The custom height of this skin in `Customizable Size` style. |
-| Enable `Quick Resize` | Boolean Value | True or False | True | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden in `Customizable Size` style. |
-| Icon Style | Selection | `Windows 11` `Windows 8/10` `Windows 7` `Custom Image` | `#Sy.Vr#` | The first three icons will be colored according to the Accent Color. If you select `Custom Image`, you must select a valid image. |
-| Custom Image | String Value | The path of any image | `#@#Image\Null.png` | It only works when the `Icon Style` is `Custom Image`. |
-| Fill entire panel with image | Boolean Value | True or False | False | If enabled, the image fills the entire skin. It only works when the `Icon Style` is `Custom Image`. |
+| Width | Integer | [2,16] | 4 | The custom width of this skin in "Customizable Size" style. |
+| Height | Integer | [2,16] | 2 | The custom height of this skin in "Customizable Size" style. |
+| Enable "Quick Resize" | Boolean Value | True or False | True | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden in "Customizable Size" style. |
+| Icon Style | Selection | `Windows 11` `Windows 8/10` `Windows 7` `Custom Image` | `#Sy.Vr#` | The first three icons will be colored according to the Accent Color. If you select "Custom Image", you must select a valid image. |
+| Custom Image | String Value | The path of any image | `#@#Image\Null.png` | It only works when the "Icon Style" is "Custom Image". |
+| Fill entire panel with image | Boolean Value | True or False | False | If enabled, the image fills the entire skin. It only works when the "Icon Style" is "Custom Image". |
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/452772c8-4a57-466f-8c52-d936efb57445">
@@ -420,13 +416,13 @@ A simple tool for documenting something.
 Double-click its contents to edit it. Since its content is stored in a text file, your text editor will open when you start editing.
 
 > [!IMPORTANT]
-> When you are finished editing, please save it as ***UTF-8 encoding*** and then refresh the skin.
+> When you are finished editing, please save it as *UTF-8 encoding* and then refresh the skin.
 
-Double-click its title to edit it. When you're done editing, press `Enter` to confirm.
+Double-click its title to edit it. When you're done editing, press "Enter" to confirm.
 
-Click the `Add Another` button to add another Sticky Note.
+Click the "Add Another" button to add another Sticky Note.
 
-Click the `Settings` button to open Skin Settings.
+Click the "Settings" button to open Skin Settings.
 
 Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
@@ -437,7 +433,7 @@ Insert the following string into the two ends of the text you want to modify its
 | String | Description |
 |--:|:--|
 | `//` | Italic text. | 
-| `**` | Bold text. |
+| `*` | Bold text. |
 | `__` | Underline text. |
 | `--` | Strikethrough text. |
 | ` `` ` | Monospaced text. |
@@ -482,11 +478,11 @@ A practical tool for recording matters.
 
 ## Usage
 
-Click `Add an event` to add an event.
+Click "Add an event" to add an event.
 
 When the cursor moves over an event, its appearance changes.
 
-Check the checkbox on the left to indicate `Resolved`. Light the star on the left to emphasize the importance of this event. Click the `Delete` button on the right to delete this event.
+Check the checkbox on the left to indicate "Resolved". Light the star on the left to emphasize the importance of this event. Click the "Delete" button on the right to delete this event.
 
 When the quantity of files in the folder exceeds the capacity of this panel, you can use the mouse wheel to browse.
 
@@ -517,20 +513,20 @@ See what the weather looks like around the world.
 
 ## Before you use it
 
-This skin relies on the OpenWeatherMap service to provide weather information. Since this skin does not have a preset API key, you **must subscribe to a valid service and obtain your own API key** to activate it.
+This skin relies on the OpenWeatherMap service to provide weather information. Since this skin does not have a preset API key, you *must subscribe to a valid service and obtain your own API key* to activate it.
 
 > [!IMPORTANT]
-> You **cannot use an API key without a valid subscription**, otherwise a 401 error will occur.
+> You *cannot use an API key without a valid subscription*, otherwise a 401 error will occur.
 
 <details>
 
 <summary>If you have never used the service of OpenWeatherMap (Registration Tutorial)</summary>
 
-Go to [OpenWeatherMap Website](https://openweathermap.org/), then click `Sign in` -> `Create an Account`.
+Go to [OpenWeatherMap Website](https://openweathermap.org/), then click "Sign in" -> "Create an Account".
 
 <div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/99f05390-ed98-4fd5-b64e-b72bd868cebb"></div>
 
-Enter a username, a valid email address, and a valid password. When you're done, click `Create Account`.
+Enter a username, a valid email address, and a valid password. When you're done, click "Create Account".
    
 > Due to space constraints, this image has been simplified. 
 >
@@ -540,11 +536,11 @@ Enter a username, a valid email address, and a valid password. When you're done,
 
 <div align="center"><img width="500" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/c43eee1d-8054-4fe3-9ca4-0ce0e4d0cef0"></div>
 
-And then you will see this pop-up window. Select `Weather widget for web` as your purpose, and then click `Save`.
+And then you will see this pop-up window. Select "Weather widget for web" as your purpose, and then click "Save".
 
 <div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/af154d4d-cb04-4a61-868b-b3884f76fb5d"></div>
 
-At the same time, you will receive an email. Click `Verify your email`, and under normal circumstances, the interface like Image 2 will be displayed.
+At the same time, you will receive an email. Click "Verify your email", and under normal circumstances, the interface like Image 2 will be displayed.
 
 <div align="center"><img height="270" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/65da18d2-948d-4fd9-9cb8-60600f3bed09"> <img height="270" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/7264f729-246d-4f72-8a79-ba4fc9fab71d"></div>
 
@@ -554,13 +550,13 @@ At the same time, you will receive an email. Click `Verify your email`, and unde
 
 <summary>If you have an account, but don't have a valid subscription</summary>
 
-You can subscribe the Base Plan of `One Call API 3.0`, which is free and enough to use.
+You can subscribe the Base Plan of "One Call API 3.0", which is free and enough to use.
 
-Go to [OpenWeatherMap Website](https://openweathermap.org/) and sign in, then click `API` at the top, then click `Subscribe` under the title "One Call API 3.0".
+Go to [OpenWeatherMap Website](https://openweathermap.org/) and sign in, then click "API" at the top, then click "Subscribe" under the title "One Call API 3.0".
 
 <div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/173e6ad2-517a-499b-aa71-1638ce96d7f8"></div>
 
-If you have never filled in your own billing information, this page will pop up. Please fill in the necessary information and click `Continue to payment`.
+If you have never filled in your own billing information, this page will pop up. Please fill in the necessary information and click "Continue to payment".
 
 <div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/61bb40af-fddd-4cc7-b1b0-05aa4d474769"></div>
 
@@ -568,7 +564,7 @@ Enter your card account to complete the transaction. Once completed, you will be
 
 > It takes some time for the subscription plan to take effect.
 
-> In fact, this plan allows you to send 1000 requests in a day, but the excess will be charged at €0.12 per 100. So I personally recommend setting `Calls per day` to 1000.
+> In fact, this plan allows you to send 1000 requests in a day, but the excess will be charged at €0.12 per 100. So I personally recommend setting "Calls per day" to 1000.
 
 <div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/78ccbc3d-1b7b-471c-a2ee-86c6abaf6959"></div>
 
@@ -580,7 +576,7 @@ Enter your card account to complete the transaction. Once completed, you will be
 
 <summary>How to get my API key</summary>
 
-Go to [OpenWeatherMap Website](https://openweathermap.org/) and sign in, then click your username in the upper right corner -> `API keys` to view your API key list. Copy one of them.
+Go to [OpenWeatherMap Website](https://openweathermap.org/) and sign in, then click your username in the upper right corner -> "API keys" to view your API key list. Copy one of them.
 
 <div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/991d1ecf-2b17-45aa-96e7-6254c0275d2a"></div>
 
@@ -590,9 +586,9 @@ Go to [OpenWeatherMap Website](https://openweathermap.org/) and sign in, then cl
 
 <summary>How to apply my API key</summary>
 
-Go to `Manage Quanto Flx` -> `Quanto Flx Gadgets`, then add `Weather` skin to the desktop. You should notice that it will prompt that `you must complete the settings to enable this feature`.
+Go to "Manage Quanto Flx" -> "Quanto Flx Gadgets", then add "Weather" skin to the desktop. You should notice that it will prompt that "you must complete the settings to enable this feature".
 
-Click `OK` to open Skin Settings, then click option `OWM API Key`. Paste your API key here, and then press `Enter` to confirm.
+Click "OK" to open Skin Settings, then click option "OWM API Key". Paste your API key here, and then press "Enter" to confirm.
 
 </details>
 
@@ -600,19 +596,19 @@ Click `OK` to open Skin Settings, then click option `OWM API Key`. Paste your AP
 
 When you're using skins of certain sizes, move the cursor over certain icons to view details.
 
-When it receives a weather alert, move the cursor to `ALERT` in the upper left corner to view details.
+When it receives a weather alert, move the cursor to "ALERT" in the upper left corner to view details.
 
-Click the `Settings` button to open Skin Settings.
+Click the "Settings" button to open Skin Settings.
 
 ## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Location Name | String Value | Any city or region | `#Dv.LocationName#` | When you can use the weather service normally, you can directly enter the location to obtain the latitude and longitude. |
-| Latitude & Longitude | Floating-Point Number | [-90,90] / [-180,180] | `#Dv.Latitude#` `#Dv.Longitude#` | When you **cannot** use the positioning service provided by OWM, you can directly enter the latitude and longitude. [This website](https://www.latlong.net/) may be helpful to you. |
+| Latitude & Longitude | Floating-Point Number | [-90,90] / [-180,180] | `#Dv.Latitude#` `#Dv.Longitude#` | When you *cannot* use the positioning service provided by OWM, you can directly enter the latitude and longitude. [This website](https://www.latlong.net/) may be helpful to you. |
 | Mono Icons | Boolean Value | True or False | False | If enabled, the entire skin will use monochrome icons. |
-| OWM API Key | String Value | A valid API key | (Null Value) | **You must fill in a valid API key to use this feature.** |
-| Update Rate | Integer | [600,86400] | 3600 | This option determines how often the data will be updated. It is **not recommended** to adjust this interval too short. |
+| OWM API Key | String Value | A valid API key | (Null Value) | *You must fill in a valid API key to use this feature.* |
+| Update Rate | Integer | [600,86400] | 3600 | This option determines how often the data will be updated. It is *not recommended* to adjust this interval too short. |
 | Proxy Server | String Value | A [valid proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer) | `/auto` | Normally, you don't need to modify it unless you have special needs. |
 
 <picture>
