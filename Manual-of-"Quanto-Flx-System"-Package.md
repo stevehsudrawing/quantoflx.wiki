@@ -10,8 +10,8 @@
 
 | Item | Item | Item | Item |
 |:-:|:-:|:-:|:-:|
-| [Generic System Monitoring Skins](#Generic-System-Monitoring-Skins) | [CPU Processors](#CPU-Processors) | [Network](#Network) | [Recycle Bin](#Recycle-Bin) |
-| [Screen Brightness](#Screen-Brightness)| [Top Process](#Top-Process) | [Volume](#Volume)| |
+| [Generic System Monitoring Skins](#Generic-System-Monitoring-Skins) | [CPU Processors](#CPU-Processors) | [Recycle Bin](#Recycle-Bin) | [Screen Brightness](#Screen-Brightness) |
+| [Top Process](#Top-Process) | [Volume](#Volume)| | |
 
 # Before you use them
 
@@ -94,11 +94,11 @@ If your device does not have a system monitoring software installed, please clic
 
 5. Enable the [required entries](#Parameters--Variables) in the list. If you need to make an entry available:
  
- 1. Click this entry in the window.
+   1. Click this entry in the window.
  
- 2. Check "Report value in Gadget". 
+   2. Check "Report value in Gadget". 
  
- 3. **Once you've made all the entries you need available, you'll need to look at the list from the beginning and record the index of the enabled entries. This will facilitate subsequent setups.**
+   3. **Once you've made all the entries you need available, you'll need to look at the list from the beginning and record the index of the enabled entries. This will facilitate subsequent setups.**
 
 6. When you're done, click OK and let HWiNFO keep running in the background.
 
@@ -120,7 +120,7 @@ For an entry, there are four variables that can be set:
 |-|-|-|
 | `SMLs.(IN).Show` | It determines whether this entry is displayed in the skin. | 0 - Hide<br>1 - Show |
 | `SMLs.(IN).RSKN` | It determines which value in the registry this entry reads. | **AIDA64** - The full name of the value<br>**HWiNFO** - Index displayed in HWiNFO, just numbers |
-| `SMLs.(IN).Sbtt` | It determines which keywords will be replaced in the displayed text. [Regular expressions](https://perldoc.perl.org/perlre) are supported. | Format: `"pattern1":"replacement1","pattern2":"replacement2"`<br>[Rainmeter Manual](https://docs.rainmeter.net/manual/Measures/general-options/substitute/#Substitute) |
+| `SMLs.(IN).Sbtt` | It determines which keywords will be replaced in the displayed text. [Regular expressions](https://perldoc.perl.org/perlre) are supported. | Format: `"pattern1":"replacement1","pattern2":"replacement2"`<br>[Rainmeter Manual](https://docs.rainmeter.net/manual/measures/general-options/substitute/) |
 | `SMLs.(IN).Sufx` | It determines its suffix and usually its unit. | Its unit |
 
 It can be seen that these skins read the information of system monitoring software through the *Registry*. Once you have followed [the instructions above](#Install--Configure-your-System-Monitoring-Software), you should be able to find the values under the following keys:
@@ -223,7 +223,7 @@ Find these in your system monitoring software:
 | Internal Name | Friendly Name | Possible Unit | Possible Name in AIDA64 | Possible Name in HWiNFO |
 |-|-|-|-|-|
 | `CPUClock` | CPU Clock | `MHz` | CPU Clock `Value.SCPUCLK` | 🕒 Core Clocks [CPU] |
-| `Temperature` | Temperature | `°C` / `°F` | CPU Package `Value.TCPUPKG` | 🌡️ Core Max [CPU: DTS] / 🌡️ CPU(Tdie) [-] / 🌡️ CPU (Tctl/Tdie) [-] |
+| `Temperature` | Temperature | `°C` / `°F` | CPU Package `Value.TCPUPKG` | 🌡️ Core Max [CPU: DTS]<br>🌡️ CPU(Tdie) [-]<br>🌡️ CPU (Tctl/Tdie) [-] |
 | `CoolingFanSpeed` | Cooling Fan Speed | `RPM` | CPU `Value.FCPU` | - |
 | `Voltage` | Voltage | `V` | CPU `Value.VCPU` | ⚡ Core VIDs [CPU] |
 | `Power` | Power | `W` | CPU Package `Value.PCPUPKG` | ⚡ CPU Package Power [CPU: Enhanced] |
@@ -296,7 +296,19 @@ Then, you need to determine how the **total video memory** is calculated using t
 
 </details>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/12aa05df-6368-48a7-aea0-ad55c08b3f5b">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/dd2961e1-d068-476f-bc63-ec524b83e0a2">
+  <img alt="Generic System Monitoring Skins Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/12aa05df-6368-48a7-aea0-ad55c08b3f5b" align="right" width="32" height="48">
+</picture>
+
 # Generic System Monitoring Skins
+
+<picture>
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/3a4c0860-323d-4f47-80f6-f2c2bcb58ed1">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/4d1a8cec-994d-4b90-87aa-3ab475f9be9c">
+ <img alt="Generic System Monitoring Skins Demo" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/3a4c0860-323d-4f47-80f6-f2c2bcb58ed1" align="right" width="256" height="256">
+</picture>
 
 "Generic System Monitoring Skins" is a collective name for the following 11 skins:
 
@@ -309,6 +321,32 @@ Then, you need to determine how the **total video memory** is calculated using t
 ## Usage
 
 Click the icon to perform a specific action, such as opening the Task Manager.
+
+| Skin | Action After Clicking the Icon |
+|-|-|
+| Battery | Open "Power Options" |
+| CPU | Open "Task Manager" |
+| Drives | Open this drive via Explorer |
+| Network | Open "Network and Sharing Center" |
+| System | Open "System" in Settings or Control Panel |
+
+## Skin Settings
+
+### CPU
+
+| Option | Type | Possible Values | Default | Description |
+|-|-|-|-|-|
+| Index of CPU | Integer | [0,7] | 0 | Normally, you *don't need to modify* it unless the skin is abnormal. |
+| Data from Resource Monitor | Boolean Value | True or False | True | For *Windows 8 or newer system users*, enabling this feature can improve the accuracy of this skin for CPU usage. This feature is *not available in Windows 7*. |
+
+### Network
+
+| Option | Type | Possible Values | Default | Description |
+|-|-|-|-|-|
+| ID of Wireless Interface Adapter | Integer | [0,15] | 0 | Normally, you *don't need to modify* it unless the skin is abnormal. |
+| Hide my IP Address | Boolean Value | True or False | True | - |
+| Show "Ping" | Boolean Value | True or False | True | - |
+| Ping to... | String Value | A website | `www.bing.com` | - |
 
 ## "Skin Settings" Configuration File (Advanced)
 
@@ -416,74 +454,138 @@ DynamicVariables=1
 
 </details>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/01bcb1e5-17b6-490a-beb7-29ee80e403c7">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/137a7d2e-3d5c-4f07-8fe3-c009373f3cc0">
+  <img alt="CPU Processors Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/01bcb1e5-17b6-490a-beb7-29ee80e403c7" align="right" width="32" height="48">
+</picture>
+
 # CPU Processors
+
+<picture>
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/4a6a0025-dfcb-49ca-b140-e08a948630b1">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/1668b2c9-6ff7-4998-93dd-ccde46196e49">
+ <img alt="CPU Processors Demo" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/4a6a0025-dfcb-49ca-b140-e08a948630b1" align="right" width="128" height="128">
+</picture>
 
 Displays the current CPU usage for each processor.
 
-## Usage
-
 ## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| A | B | C | D | E |
+| Index of CPU | Integer | [0,7] | 0 | Normally, you *don't need to modify* it unless the skin is abnormal. |
+| Data from Resource Monitor | Boolean Value | True or False | True | For *Windows 8 or newer system users*, enabling this feature can improve the accuracy of this skin for CPU usage. This feature is *not available in Windows 7*. |
+| Show "Temperature" | Boolean Value | True or False | True | - |
+| Show "Clock" | Boolean Value | True or False | True | - |
+| Show Line Charts | Boolean Value | True or False | True | - |
 
-# Network
-
-Displays the traffic and the current network conditions.
-
-## Usage
-
-## Skin Settings
-
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| A | B | C | D | E |
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/1ca0f226-c1ae-42ca-8f6b-692050576bc6">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/977f1a76-ba89-4221-9225-13bbd57501b6">
+  <img alt="Recycle Bin Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/1ca0f226-c1ae-42ca-8f6b-692050576bc6" align="right" width="32" height="48">
+</picture>
 
 # Recycle Bin
+
+<picture>
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/2ca2f552-ccfe-492b-a2fb-5c2fc088fd7b">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/7b24ebcd-03d5-4379-b693-c5db21ed457d">
+ <img alt="Recycle Bin Demo" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/2ca2f552-ccfe-492b-a2fb-5c2fc088fd7b" align="right" width="64" height="64">
+</picture>
 
 Same as the "Recycle Bin" icon on the desktop.
 
 ## Usage
 
+Click to open the Recycle Bin. Drag a file into this skin to move it to the Recycle Bin.
+
+Only available in "Customizable Size" style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
+
+## Extra Context Menu
+
+| Option | Description |
+|-|-|
+| Empty the Recycle Bin | Empty the Recycle Bin. |
+
 ## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| A | B | C | D | E |
+| Width | Integer | [2,16] | 4 | The custom width of this skin in "Customizable Size" style. |
+| Height | Integer | [2,16] | 2 | The custom height of this skin in "Customizable Size" style. |
+| Enable "Quick Resize" | Boolean Value | True or False | True | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden in "Customizable Size" style. |
+| Monochrome Icon | Boolean Value | True or False | False | When this feature is enabled, this skin will use a monochrome icon instead of a colored icon. |
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/1ccddf2f-256a-4bb5-a219-b204bdf73c43">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/586273e9-e3f2-4fa6-839f-581accfa7701">
+  <img alt="Screen Brightness Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/1ccddf2f-256a-4bb5-a219-b204bdf73c43" align="right" width="32" height="48">
+</picture>
 
 # Screen Brightness
+
+<picture>
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/39b0cf2b-4c1f-42ea-832a-789c7a538f80">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/3434247a-fb91-4ea9-b76f-e9b74779d6a0">
+ <img alt="Screen Brightness Demo" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/39b0cf2b-4c1f-42ea-832a-789c7a538f80" align="right" width="128" height="32">
+</picture>
 
 Option to adjust the brightness of the screen.
 
 ## Usage
 
-## Skin Settings
+This skin is *only available* if your screen is able to adjust the brightness through the system.
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| A | B | C | D | E |
+Drag the slider or scroll the mouse wheel to adjust the screen brightness.
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/02bacb0a-2f5d-44ee-92b5-5bb0e5bb88fd">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/f55af5ce-55ce-4d9e-94e8-6fbe693bbee3">
+  <img alt="Top Process Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/02bacb0a-2f5d-44ee-92b5-5bb0e5bb88fd" align="right" width="32" height="48">
+</picture>
 
 # Top Process
 
-Displays the processes that use the highest resources.
+<picture>
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/91bd3f9e-1231-47e3-9735-f3e3156ba89c">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/db15dfd0-537f-4b50-a8a5-1f1705de2d4f">
+ <img alt="Top Process Demo" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/91bd3f9e-1231-47e3-9735-f3e3156ba89c" align="right" width="128" height="128">
+</picture>
 
-## Usage
+Displays the processes that use the highest resources.
 
 ## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| A | B | C | D | E |
+| Quantity | Integer | [1,6] | 6 | Defines the capacity of this skin. This will determine the size of it. |
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/261289b5-a8c0-47fe-a71e-227c073805fd">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/1ea32ff4-e39c-4473-bdf2-4541b4e511ba">
+  <img alt="Volume Icon" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/261289b5-a8c0-47fe-a71e-227c073805fd" align="right" width="32" height="48">
+</picture>
 
 # Volume
+
+<picture>
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/8002e556-e307-4ae5-82d3-00f96fa8a078">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/113a4b4f-daf9-4ffe-8656-dcaff43d1843">
+ <img alt="Volume Demo" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/8002e556-e307-4ae5-82d3-00f96fa8a078" align="right" width="128" height="128">
+</picture>
 
 Options to adjust the global volume or the volume of each app.
 
 ## Usage
 
+Drag the slider or scroll the mouse wheel to adjust the volume.
+
+Only available in "Customizable Size" style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
+
 ## Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| A | B | C | D | E |
+| Quantity | Integer | [0,6] | 6 | Defines the capacity of this skin. This will determine the size of it. |
+| Dynamic Quantity | Boolean Value | True or False | False | If enabled, this skin will change its size based on the quantity of active applications. This feature *will always* override the existing set quantity. |
