@@ -10,7 +10,7 @@
 
 | Item | Item | Item | Item |
 |:-:|:-:|:-:|:-:|
-| [Generic System Monitoring Skins](#Generic-System-Monitoring-Skins) | [CPU Processors](#CPU-Processors) | [Recycle Bin](#Recycle-Bin) | [Screen Brightness](#Screen-Brightness) |
+| [Generic System Monitoring Skins](#Generic-System-Monitoring-Skins) | [CPU Processors](#cpu-processors-1) | [Recycle Bin](#Recycle-Bin) | [Screen Brightness](#Screen-Brightness) |
 | [Top Process](#Top-Process) | [Volume](#Volume)| | |
 
 # Before you use them
@@ -179,11 +179,12 @@ Your device may not have all of the below parameters, or some of the parameters 
 
 For HWiNFO users, please try to find the following entries **ALL AT ONCE**, because in HWiNFO, the index of the sensors may change as the order changes, making the previously set index list unusable.
 
-<details>
-
-<summary>Click to view the list</summary>
-
 > `IN` refers to the internal name. `*` refers to the coatings, which represents any number or letters.
+
+| Item | Item | Item | Item |
+|:-:|:-:|:-:|:-:|
+| [Battery](#battery) | [Cooling Fans](#cooling-fans) | [CPU](#cpu) | [CPU Processors](#cpu-processors) |
+| [GPU](#gpu) | [Physical Drives](#physical-drives) | [RAM](#ram) | [Video Memory](#video-memory) |
 
 #### Battery
 
@@ -294,8 +295,6 @@ Then, you need to determine how the **total video memory** is calculated using t
 | `0` | Total Video Memory is already known |
 | `1` | Free Video Memory + Used Video Memory |
 
-</details>
-
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/12aa05df-6368-48a7-aea0-ad55c08b3f5b">
   <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/dd2961e1-d068-476f-bc63-ec524b83e0a2">
@@ -307,7 +306,7 @@ Then, you need to determine how the **total video memory** is calculated using t
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/3a4c0860-323d-4f47-80f6-f2c2bcb58ed1">
  <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/4d1a8cec-994d-4b90-87aa-3ab475f9be9c">
- <img alt="Generic System Monitoring Skins Demo" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/3a4c0860-323d-4f47-80f6-f2c2bcb58ed1" align="right" width="256" height="256">
+ <img alt="Generic System Monitoring Skins Demo" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/3a4c0860-323d-4f47-80f6-f2c2bcb58ed1" align="right" width="256" height="224">
 </picture>
 
 "Generic System Monitoring Skins" is a collective name for the following 11 skins:
