@@ -12,6 +12,14 @@
 
 3. Run it, and click "Install". Follow the wizard to initialize Quanto Flx.
 
+## If it fails to initialize the default layout
+
+If Rainmeter ***becomes unresponsive for a long time or quits unexpectedly*** when the layout was applied, try *restarting Rainmeter* first.
+
+If you are ***unable to launch Rainmeter*** because the default layout is applied, *hold down Ctrl* while trying to open Rainmeter, which will cause Rainmeter to use the safe layout. Then start Rainmeter Manager, open the "Layouts" page and try to load the `QuantoFlx` layout.
+
+If you really ***can't load the `QuantoFlx` layout***, please launch Rainmeter as above, start Rainmeter Manager, open the "Skin" page, load the `QuantoFlx\Package\~!Settings\Main\Main.ini` skin, and add skins through Quanto Flx Manager. When adding skins, be careful about which skins will cause your Rainmeter to stop working. If you find such a skin, please mention it in [Issues](/SteveHsuDrawing/quantoflx/issues) immediately.
+
 ## If the Rainmeter skins appear blurry on your device
 
 <div align="center"><img width="750" alt="High DPI Sample" src="https://github.com/user-attachments/assets/e96f5d1d-fcd6-490d-8110-ce808c43086e"></div>
