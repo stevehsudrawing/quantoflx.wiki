@@ -6,10 +6,12 @@
 
 # Where do you go?
 
-> [Guides](https://github.com/SteveHsuDrawing/quantoflx/wiki/Guides)
+> [**Home**](/SteveHsuDrawing/quantoflx/wiki)
 
-> [Manuals](https://github.com/SteveHsuDrawing/quantoflx/wiki/Manuals)
+> [**Guides**](/SteveHsuDrawing/quantoflx/wiki/Guides)
 
-> FAQ
+> [**Manuals**](/SteveHsuDrawing/quantoflx/wiki/Manuals)
 
-> Documentation of QFPDS
+> **FAQ**
+
+> **Documentation of QFPDS**
