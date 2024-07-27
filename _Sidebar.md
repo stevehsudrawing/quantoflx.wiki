@@ -1,4 +1,3 @@
-<br>
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/864432b8-441c-4baf-a28c-95719bb69c76">
   <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/user-attachments/assets/144c8ad2-8c8c-4a8f-9934-3ec94411119f">
