@@ -1,8 +1,8 @@
 <br>
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/750f25a0-4686-47eb-af0d-aa707cdaf279">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/user-attachments/assets/485d4860-8653-453f-b4dd-00b6dc412368">
-  <img alt="Quanto Flx Icon" src="https://github.com/user-attachments/assets/750f25a0-4686-47eb-af0d-aa707cdaf279" align="right" width="24" height="36">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/864432b8-441c-4baf-a28c-95719bb69c76">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/user-attachments/assets/144c8ad2-8c8c-4a8f-9934-3ec94411119f">
+  <img alt="Quanto Flx Icon" src="https://github.com/user-attachments/assets/864432b8-441c-4baf-a28c-95719bb69c76" align="right" width="24" height="48">
 </picture>
 
 # Where do you go?
