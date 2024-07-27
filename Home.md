@@ -2,16 +2,18 @@
 
 # Where do you start?
 
-> ### Get Started
+> ### [Guides](https://github.com/SteveHsuDrawing/quantoflx/wiki/Guides)
 > It describes how to install and use Quanto Flx.
+> - [For New Users](/SteveHsuDrawing/quantoflx/wiki/Guide-for-New-Users)
+> - [For Quanto Original Users](/SteveHsuDrawing/quantoflx/wiki/Guide-for-Quanto-Original-Users)
 
-> ### Manuals
+> ### [Manuals](https://github.com/SteveHsuDrawing/quantoflx/wiki/Manuals)
 > These manuals may help you customize Quanto Flx.
 > - [Global Settings and Functions](/SteveHsuDrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions)
-> - [Quanto Flx Gadgets](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package)
-> - [Quanto Flx Miscellaneous](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Miscellaneous%22-Package)
-> - [Quanto Flx Shortcuts](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Shortcuts%22-Package)
-> - Quanto Flx System
+> - ["Quanto Flx Gadgets" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package)
+> - ["Quanto Flx Miscellaneous" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Miscellaneous%22-Package)
+> - ["Quanto Flx Shortcuts" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Shortcuts%22-Package)
+> - ["Quanto Flx System" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-System%22-Package)
 
 > ### Frequently Asked Questions (FAQ)
 > It describes some common issues and how to fix them.
