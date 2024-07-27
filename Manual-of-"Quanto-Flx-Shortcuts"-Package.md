@@ -47,20 +47,21 @@ There are four sizes of shortcut: 1x1, 2x2, 4x1, and 4x2. Click to open its targ
 
 ### Modifiable Internal Variables
 
-The following settings need to be set using the [Shortcut Wizard](#Shortcut-Wizard). The Default Value referred to below refers to the default value of the custom shortcut.
+The following settings need to be set using the [Shortcut Wizard](#Shortcut-Wizard).
 
-| Variable Name | Friendly Name | Type | Possible Values | Default | Description |
-|-|-|-|-|-|-|
-| `StCt.Nm` | Name of the Shortcut | String Value | Any text | `#SrCtNm.9000#` | - |
-| `StCt.Tg` | Target of the Shortcut | String Value | Any path, e.g. local path, Intrnet link | (Empty) | - |
-| `StCt.Im.Cl` | Colored Part of the Icon | String Value | The path of a local image | `#ROOTCONFIGPATH#Package\QuantoFlx.Shortcuts\@\Image\Icons_0\9000.png` | - |
-| `StCt.Im.Mn` | Monochrome Part of the Icon (Advanced) | String Value | The path of a local image | `#@#Image\Null.png` | Monochrome icons are colored with the foreground color, which overlays the colored icon. |
-| `StCt.2x2.UIII` | Show Large Icon instead of Small Icon (2x2) (Advanced) | Boolean Value | True or False | False | - |
-| `StCt.2x2.Im.Cl` | Colored Part of the Large Icon (2x2) (Advanced) | String Value | The path of a local image | `#@#Image\Null.png` | This image will cover the entire skin. |
-| `StCt.2x2.Im.Mn` | Monochrome Part of the Large Icon (2x2) (Advanced) | String Value | The path of a local image | `#@#Image\Null.png` | This image will cover the entire skin. |
-| `StCt.4x2.UIII` | Show Banner instead of Icon (4x2) (Advanced) | Boolean Value | True or False | False | - |
-| `StCt.4x2.Im.Cl` | Colored Part of the Banner (4x2) (Advanced) | String Value | The path of a local image | `#@#Image\Null.png` | This image will cover the entire skin. |
-| `StCt.4x2.Im.Mn` | Monochrome Part of the Banner (4x2) (Advanced) | String Value | The path of a local image | `#@#Image\Null.png` | This image will cover the entire skin. |
+| Variable Name | Friendly Name | Type | Possible Values | Description |
+|-|-|-|-|-|
+| `StCt.Nm` | Name of the Shortcut | String Value | Any text | - |
+| `StCt.Tg` | Target of the Shortcut | String Value | Any path, e.g. local path, Intrnet link | - |
+| `StCt.TgPm` | Parameters | String Value | Any parameters | Some applications may require additional parameters to start properly. |
+| `StCt.Im.Cl` | Colored Part of the Icon | String Value | The path of a local image | - |
+| `StCt.Im.Mn` | Monochrome Part of the Icon (Advanced) | String Value | The path of a local image | Monochrome icons are colored with the foreground color, which overlays the colored icon. |
+| `StCt.2x2.UIII` | Show Large Icon instead of Small Icon (2x2) (Advanced) | Boolean Value | True or False | - |
+| `StCt.2x2.Im.Cl` | Colored Part of the Large Icon (2x2) (Advanced) | String Value | The path of a local image | This image will cover the entire skin. |
+| `StCt.2x2.Im.Mn` | Monochrome Part of the Large Icon (2x2) (Advanced) | String Value | The path of a local image | This image will cover the entire skin. |
+| `StCt.4x2.UIII` | Show Banner instead of Icon (4x2) (Advanced) | Boolean Value | True or False | - |
+| `StCt.4x2.Im.Cl` | Colored Part of the Banner (4x2) (Advanced) | String Value | The path of a local image | This image will cover the entire skin. |
+| `StCt.4x2.Im.Mn` | Monochrome Part of the Banner (4x2) (Advanced) | String Value | The path of a local image | This image will cover the entire skin. |
 
 # Shortcut Wizard
 
