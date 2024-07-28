@@ -7,6 +7,10 @@
 # Content
 
 * [Before you use them](#Before-you-use-them)
+  * [Install & Configure your System Monitoring Software](#install--configure-your-system-monitoring-software)
+  * [Additional Configuration Files](#additional-configuration-files)
+    * [Overview](#overview)
+    * [Parameters & Variables](#parameters--variables)
 
 | Item | Item | Item | Item |
 |:-:|:-:|:-:|:-:|
