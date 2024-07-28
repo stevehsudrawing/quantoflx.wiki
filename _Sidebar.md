@@ -6,12 +6,19 @@
 
 # Where do you go?
 
-> [**Home**](/SteveHsuDrawing/quantoflx/wiki)
+> ### [Home](/SteveHsuDrawing/quantoflx/wiki)
 
-> [**Guides**](/SteveHsuDrawing/quantoflx/wiki/Guides)
+> #### [Guides](/SteveHsuDrawing/quantoflx/wiki/Guides)
+> - [For New Users](/SteveHsuDrawing/quantoflx/wiki/Guide-for-New-Users)
+> - [For Quanto Original Users](/SteveHsuDrawing/quantoflx/wiki/Guide-for-Quanto-Original-Users)
 
-> [**Manuals**](/SteveHsuDrawing/quantoflx/wiki/Manuals)
+> #### [Manuals](/SteveHsuDrawing/quantoflx/wiki/Manuals)
+> - [Global Settings and Functions](/SteveHsuDrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions)
+> - ["Quanto Flx Gadgets" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package)
+> - ["Quanto Flx Miscellaneous" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Miscellaneous%22-Package)
+> - ["Quanto Flx Shortcuts" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Shortcuts%22-Package)
+> - ["Quanto Flx System" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-System%22-Package)
 
-> **FAQ**
+> #### FAQ
 
-> **Documentation of QFPDS**
+> #### Documentation of QFPDS
