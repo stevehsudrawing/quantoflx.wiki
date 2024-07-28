@@ -118,7 +118,7 @@ For an entry, there are four variables that can be set:
 
 | Variable Name | Description | Possible Value |
 |-|-|-|
-| `SMLs.(IN).Show` | It determines whether this entry is displayed in the skin. | 0 - Hide<br>1 - Show |
+| `SMLs.(IN).Show` | It determines whether this entry is displayed in the skin. | `0` - Hide<br>1 - Show |
 | `SMLs.(IN).RSKN` | It determines which value in the registry this entry reads. | **AIDA64** - The full name of the value<br>**HWiNFO** - Index displayed in HWiNFO, just numbers |
 | `SMLs.(IN).Sbtt` | It determines which keywords will be replaced in the displayed text. [Regular expressions](https://perldoc.perl.org/perlre) are supported. | Format: `"pattern1":"replacement1","pattern2":"replacement2"`<br>[Rainmeter Manual](https://docs.rainmeter.net/manual/measures/general-options/substitute/) |
 | `SMLs.(IN).Sufx` | It determines its suffix and usually its unit. | Its unit |
@@ -142,9 +142,9 @@ In AIDA64, an entry in the registry is divided into two values:
 > 
 > | Type | Description | Possible Unit |
 > |-|-|-|
-> | `F` | Fan speed | `RPM` / `%` |
+> | `F` | Fan Speed | `RPM` / `%` |
 > | `P` | Power | `W` |
-> | `S` | Speed, Clock or Description | (Depends on the situation) |
+> | `S` | System | (Depends on the situation) |
 > | `T` | Temperature | `°C` / `°F` |
 > | `V` | Voltage | `V` |
 
@@ -192,11 +192,11 @@ Find these in your system monitoring software:
 
 | Internal Name | Friendly Name | Possible Unit | Possible Name in AIDA64 | Possible Name in HWiNFO |
 |-|-|-|-|-|
-| `CurrentCharge` | Current Charge | `Wh` | - | 🕒 Remaining Capacity [Battery] |
-| `MaxCharge` | Max Charge | `Wh` | - | - |
-| `WearLevel` | Wear Level | `%` | Battery Wear Level `Value.SBATTWEARLVL` | 🕒 Wear Level [Battery] |
-| `Voltage` | Voltage | `V` | Battery `Value.VBATT` | ⚡ Battery Voltage [Battery] |
-| `ChargeRate` | Charge Rate | `W` / `%` | Battery Charge Rate `Value.PBATTCHR` | - |
+| `CurrentCharge` | Current Charge | `Wh` | ??? | 🕒 Remaining Capacity [Battery] |
+| `MaxCharge` | Max Charge | `Wh` | ??? | ??? |
+| `WearLevel` | Wear Level | `%` | 🔋 Battery Wear Level [💻 System] `Value.SBATTWEARLVL` | 🕒 Wear Level [Battery] |
+| `Voltage` | Voltage | `V` | 🔋 Battery [⚡ Voltage Values] `Value.VBATT` | ⚡ Battery Voltage [Battery] |
+| `ChargeRate` | Charge Rate | `W` / `%` | 🔋 Battery Charge Rate [⚡ Power Values] `Value.PBATTCHR` | ??? |
 
 #### Cooling Fans
 
@@ -204,8 +204,8 @@ Find these in your system monitoring software:
 
 | Internal Name | Friendly Name | Possible Unit | Possible Name in AIDA64 | Possible Name in HWiNFO |
 |-|-|-|-|-|
-| `CoolingFanSpeed` | Cooling Fan Speed | `RPM` / `%` | Chassis #\* `Value.FCHA*` | - |
-| `MaxCoolingFanSpeed` | Maximum Cooling Fan Speed | `RPM` | - | - |
+| `CoolingFanSpeed` | Cooling Fan Speed | `RPM` / `%` | 🖥️ Chassis #\* [⚙️ Fan Speed] `Value.FCHA*` | ??? |
+| `MaxCoolingFanSpeed` | Maximum Cooling Fan Speed | `RPM` | ??? | ??? |
 
 Then, you need to pay attention to how this entry expresses the fan speed so you can set the `Expression` variable:
 
@@ -223,11 +223,11 @@ Find these in your system monitoring software:
 
 | Internal Name | Friendly Name | Possible Unit | Possible Name in AIDA64 | Possible Name in HWiNFO |
 |-|-|-|-|-|
-| `CPUClock` | CPU Clock | `MHz` | CPU Clock `Value.SCPUCLK` | 🕒 Core Clocks [CPU] |
-| `Temperature` | Temperature | `°C` / `°F` | CPU Package `Value.TCPUPKG` | 🌡️ Core Max [CPU: DTS]<br>🌡️ CPU(Tdie) [-]<br>🌡️ CPU (Tctl/Tdie) [-] |
-| `CoolingFanSpeed` | Cooling Fan Speed | `RPM` | CPU `Value.FCPU` | - |
-| `Voltage` | Voltage | `V` | CPU `Value.VCPU` | ⚡ Core VIDs [CPU] |
-| `Power` | Power | `W` | CPU Package `Value.PCPUPKG` | ⚡ CPU Package Power [CPU: Enhanced] |
+| `CPUClock` | CPU Clock | `MHz` | ⚙️ CPU Clock [💻 System] `Value.SCPUCLK` | 🕒 Core Clocks [CPU] |
+| `Temperature` | Temperature | `°C` / `°F` | ⚙️ CPU Package [🌡️ Temperatures] `Value.TCPUPKG` | 🌡️ Core Max [CPU: DTS]<br>🌡️ CPU(Tdie) [???]<br>🌡️ CPU (Tctl/Tdie) [???] |
+| `CoolingFanSpeed` | Cooling Fan Speed | `RPM` | ⚙️ CPU [⚙️ Fan Speed] `Value.FCPU` | ??? |
+| `Voltage` | Voltage | `V` | ⚙️ CPU [⚡ Voltage Values] `Value.VCPU` | ⚡ Core VIDs [CPU] |
+| `Power` | Power | `W` | ⚙️ CPU Package [⚡ Power Values] `Value.PCPUPKG` | ⚡ CPU Package Power [CPU: Enhanced] |
 
 #### CPU Processors
 
@@ -235,8 +235,8 @@ Find these in your system monitoring software:
 
 | Internal Name | Friendly Name | Possible Unit | Possible Name in AIDA64 | Possible Name in HWiNFO |
 |-|-|-|-|-|
-| `Temperature` | Temperature | `°C` / `°F` | CPU Core #* `Value.TCC-*-*` | 🌡️ \*-core \* [CPU: DTS] |
-| `CPUClock` | CPU Clock | `MHz` | CPU Core #* Clock `Value.SCC-*-*` | 🕒 \*-core \* Clocks [CPU] |
+| `Temperature` | Temperature | `°C` / `°F` | ⚙️ CPU Core #* [🌡️ Temperatures] `Value.TCC-*-*` | 🌡️ \*-core \* [CPU: DTS] |
+| `CPUClock` | CPU Clock | `MHz` | ⚙️ CPU Core #* Clock [💻 System] `Value.SCC-*-*` | 🕒 \*-core \* Clocks [CPU] |
 
 > These system monitoring software monitors *physical* CPU cores, not *logical* CPU cores. Most computers today are *hyperthreaded*, which means that one *physical* CPU core can run two threads, and therefore, will be seen as two *logical* CPU cores in Windows. Some newer CPUs have hybrid CPU cores, which will be distinguished as hyperthreaded performance cores (P-core) and low-power efficiency cores (E-core) in these system monitoring software. In this skin, one *physical* core is seen as two *logical* cores.
 
@@ -246,12 +246,12 @@ Find these in your system monitoring software:
 
 | Internal Name | Friendly Name | Possible Unit | Possible Name in AIDA64 | Possible Name in HWiNFO |
 |-|-|-|-|-|
-| `Utilization` | Utilization | `%` | GPU\* Utilization `Value.SGPU*UTI` | 🕒 GPU Core Load [GPU] |
-| `Temperature` | Temperature | `°C` / `°F` | GPU\* `Value.TGPU*` | 🌡️ GPU Temperature [GPU] |
-| `Clock` | Clock | `MHz` | GPU\* Clock `Value.SGPU*CLK` | 🕒 GPU Clock [GPU] |
-| `CoolingFanSpeed` | Cooling Fan Speed | `RPM` | GPU\* `Value.FGPU*` | - |
-| `Voltage` | Voltage | `V` | GPU\* `Value.VGPU*` | ⚡ GPU Core Voltage [GPU] |
-| `Power` | Power | `W` | GPU\* `Value.PGPU*` | ⚡ GPU Power [GPU] |
+| `Utilization` | Utilization | `%` | ⌛ GPU\* Utilization [💻 System] `Value.SGPU*UTI` | 🕒 GPU Core Load [GPU] |
+| `Temperature` | Temperature | `°C` / `°F` | 💻 GPU\* [🌡️ Temperatures] `Value.TGPU*` | 🌡️ GPU Temperature [GPU] |
+| `Clock` | Clock | `MHz` | ❎ GPU\* Clock [💻 System] `Value.SGPU*CLK` | 🕒 GPU Clock [GPU] |
+| `CoolingFanSpeed` | Cooling Fan Speed | `RPM` | 💻 GPU\* [⚙️ Fan Speed] `Value.FGPU*` | ??? |
+| `Voltage` | Voltage | `V` | 💻 GPU\* [⚡ Voltage Values] `Value.VGPU*` | ⚡ GPU Core Voltage [GPU] |
+| `Power` | Power | `W` | 💻 GPU\* [⚡ Power Values] `Value.PGPU*` | ⚡ GPU Power [GPU] |
 
 #### Physical Drives
 
@@ -259,10 +259,10 @@ Find these in your system monitoring software:
 
 | Internal Name | Friendly Name | Possible Unit | Possible Name in AIDA64 | Possible Name in HWiNFO |
 |-|-|-|-|-|
-| `Name` | Name | - | (The Hardware Name of Hard Disk) `Label.THDD*` | (Not required) |
-| `Temperature` | Temperature | `°C` / `°F` | (The Hardware Name of Hard Disk) `Value.THDD*` | 🌡️ Drive Temperature [S.M.A.R.T.] |
-| `Voltage` | Voltage | `V` | (The Hardware Name of Hard Disk) `Value.VHDD*` | - |
-| `RemainingLife` | Remaining Life | `%` | - | 🕒 Drive Remaing Life [S.M.A.R.T.] |
+| `Name` | Name | - | 💽 (The Hardware Name of Hard Disk) [🌡️ Temperatures] `Label.THDD*` | (Not required) |
+| `Temperature` | Temperature | `°C` / `°F` | 💽 (The Hardware Name of Hard Disk) [🌡️ Temperatures] `Value.THDD*` | 🌡️ Drive Temperature [S.M.A.R.T.] |
+| `Voltage` | Voltage | `V` | 💽 (The Hardware Name of Hard Disk) [⚡ Voltage Values] `Value.VHDD*` | ??? |
+| `RemainingLife` | Remaining Life | `%` | ??? | 🕒 Drive Remaing Life [S.M.A.R.T.] |
 
 Then, you need to determine which *logical* hard disks this *physical* hard disk corresponds to. Set the `Partition.*` variable to `1` to indicate that this *logical* hard disk belongs to this *physical* hard disk, otherwise set it to `0`.
 
@@ -274,9 +274,9 @@ Find these in your system monitoring software:
 
 | Internal Name | Friendly Name | Possible Unit | Possible Name in AIDA64 | Possible Name in HWiNFO |
 |-|-|-|-|-|
-| `Clock` | Clock | `MHz` | Memory Clock `Value.SMEMCLK` | 🕒 Memory Clock [Memory Timings] |
-| `Speed` | Speed | - | Memory Speed `Value.SMEMSPEED` | - |
-| `Timings` | Timings | - | Memory Timings `Value.SMEMTIM` | - |
+| `Clock` | Clock | `MHz` | ⚙️ Memory Clock [💻 System] `Value.SMEMCLK` | 🕒 Memory Clock [Memory Timings] |
+| `Speed` | Speed | - | ⚙️ Memory Speed [💻 System] `Value.SMEMSPEED` | ??? |
+| `Timings` | Timings | - | ⚙️ Memory Timings [💻 System] `Value.SMEMTIM` | ??? |
 
 #### Video Memory
 
@@ -284,9 +284,9 @@ Find these in your system monitoring software:
 
 | Internal Name | Friendly Name | Possible Unit | Possible Name in AIDA64 | Possible Name in HWiNFO |
 |-|-|-|-|-|
-| `FreeVideoMemory` | Free Video Memory | (Determined by `Unit` variable) | Free Video Memory `Value.SFREEVMEM` | 🕒 GPU Memory Available [GPU] |
-| `UsedVideoMemory` | Used Video Memory | (Determined by `Unit` variable) | Used Video Memory `Value.SUSEDVMEM` | 🕒 GPU Memory Allocated [GPU] |
-| `TotalVideoMemory` | Total Video Memory | (Determined by `Unit` variable) | - | - |
+| `FreeVideoMemory` | Free Video Memory | (Determined by `Unit` variable) | ⚙️ Free Video Memory [💻 System] `Value.SFREEVMEM` | 🕒 GPU Memory Available [GPU] |
+| `UsedVideoMemory` | Used Video Memory | (Determined by `Unit` variable) | ⚙️ Used Video Memory [💻 System] `Value.SUSEDVMEM` | 🕒 GPU Memory Allocated [GPU] |
+| `TotalVideoMemory` | Total Video Memory | (Determined by `Unit` variable) | ??? | ??? |
 
 Then, you need to determine how the **total video memory** is calculated using the `OperationMethod` variable:
 
@@ -361,7 +361,7 @@ Generally, you don't need to understand this section unless you want to create a
 |-|-|-|-|
 | `Pn.Im` | Icon | The path of a local image | This icon must be a square, monochrome icon. |
 | `Pn.Im.Tltt` | "Tool Tip Text" of the icon | Any text | Leave blank if not required. |
-| `Pn.Im.Enab` | Enable actions after clicking the icon | 0 - Disable<br>1- Enable | - |
+| `Pn.Im.Enab` | Enable actions after clicking the icon | `0` - Disable<br>`1` - Enable | - |
 | `Pn.Im.LMUA` | The action that is taken when the icon is clicked | [Rainmeter Bangs Command](https://docs.rainmeter.net/manual/bangs/), enclosed with `[]` | If you want to open a directory or application, you need to fill in: `["(Path)"]`. |
 | `Pn.Tt` | Title | Any text | It *cannot* be blank. |
 | `Pn.PrgBCalc` | The formula for the source of the progress bar | [Formula](https://docs.rainmeter.net/manual/formulas/) | It must have a maximum value of 100 and a minimum value of 0. If not needed, write `0` or `100`. |
@@ -380,7 +380,7 @@ The variable names in this part consist of `Pn.Dsply4x1.(Position).(Suffix)`.
 
 | Suffix | Friendly Name | Possible Values | Description |
 |-|-|-|-|
-| `Sw` | Show up or not | 0 - Hide<br>1- Show | - |
+| `Sw` | Show up or not | `0` - Hide<br>`1` - Show | - |
 | `Tx` | Displayed text content | Any text | `%1` - Display the current value of the Measure defined in `P1`<br>`%2` - Display the current value of the Measure defined in `P2`<br>`#Pn.Tt#` - Title of the skin<br>`#Tm.1_used#` - Equivalent to "`%1` used", `P1` is required to define<br>`#Tm.1_available#` - Equivalent to "`%1` available", `P1` is required to define |
 | `P1` | Measure Name #1 | The name of a valid Measure | When filling in the Measure name, there is no need to enclose it with `[]`. |
 | `P2` | Measure Name #2 | The name of a valid Measure | When filling in the Measure name, there is no need to enclose it with `[]`. |
