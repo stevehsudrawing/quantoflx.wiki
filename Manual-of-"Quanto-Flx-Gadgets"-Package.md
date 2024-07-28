@@ -62,7 +62,7 @@ Shows today's date or the calendar for the month.
 
 For 2x2 styles, there are no operations available.
 
-For 4x4 style: Move the cursor to the highlighted date to view the holiday (if `Show Events` is turned on). Press `<` or slide the wheel up to switch to the previous month, and press `>` or slide the wheel down to switch to the next month. Click the text of year and month above to switch to today's month.
+For 4x4 style: Move the cursor to the highlighted date to view the holiday (if "Show Events" is turned on). Press `<` or slide the wheel up to switch to the previous month, and press `>` or slide the wheel down to switch to the next month. Click the text of year and month above to switch to today's month.
 
 ## Skin Settings
 
@@ -75,7 +75,7 @@ For 4x4 style: Move the cursor to the highlighted date to view the holiday (if `
 
 | Friendly File Name | Located in | Description |
 |-|-|-|
-| List of Events | `QuantoFlx\@Resources\Config\Language\(Language)\CalendarEvents.xml` | You can find the correct way to edit it in the `Using Event Files` entry in [this document](https://smurfier.github.io/LuaCalendar/). |
+| List of Events | `QuantoFlx\@Resources\Config\Language\(Language)\CalendarEvents.xml` | You can find the correct way to edit it in the "Using Event Files" entry in [this document](https://smurfier.github.io/LuaCalendar/). |
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/1916ed5e-ead5-40f5-bcee-b89f6c2bb314">
@@ -269,7 +269,7 @@ When the cursor is moved over it, the skin's appearance will change and some but
 
 ### Recommended Settings
 
-If you are using the following players, please set "Plugin" to `NowPlaying` and follow the following settings:
+If you are using the following players, please set "Plugin" to `NowPlaying` and follow the following settings *first*:
 
 | If you're using ... | Choose "Player Name" as ... | Limitation |
 |-|-|-|
@@ -359,7 +359,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 | Width | Integer | [2,16] | 4 | The custom width of this skin. | 
 | Enable "Quick Resize" | Boolean Value | True or False | True | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> will be hidden in "Customizable Size" style. |
 | Search Engine | Selection | `Baidu` `Google` `Microsoft Bing` `Wikipedia` `Yahoo!` `Yandex` | `Microsoft Bing` | Choose a search engine that you commonly use. |
-| Hotkey | String Value | A valid key combination | `Crtl /` | Separate the two keys with a space. If you do not need to use it, leave it blank. |
+| Hotkey | String Value | A valid key combination | `Crtl Alt /` | Separate the two keys with a space. If you do not need to use it, leave it blank. |
 | Cylindrical | Boolean Value | True or False | False | If enabled, the skin's appearance will become cylindrical. |
 
 <picture>
@@ -433,7 +433,7 @@ Insert the following string into the two ends of the text you want to modify its
 | String | Description |
 |--:|:--|
 | `//` | Italic text. | 
-| `*` | Bold text. |
+| `**` | Bold text. |
 | `__` | Underline text. |
 | `--` | Strikethrough text. |
 | ` `` ` | Monospaced text. |
@@ -510,6 +510,9 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 </picture>
 
 See what the weather looks like around the world.
+
+> [!WARNING]
+> This is **outdated content**. This skin will be reworked soon.
 
 ## Before you use it
 
