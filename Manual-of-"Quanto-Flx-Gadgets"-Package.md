@@ -504,115 +504,40 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 # Weather
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/ea57626c-9b42-42a1-b6d6-de99b4831de1">
- <source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/22c832ca-eae6-4cc8-9fa2-9613d86c802a">
- <img alt="Weather Demo" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/ea57626c-9b42-42a1-b6d6-de99b4831de1" align="right" width="256" height="448">
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/3ff75a95-2472-4434-ae4d-cbda08bfcc56">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/user-attachments/assets/87275674-37aa-468b-9e74-44f33de16bac">
+ <img alt="Weather Demo" src="https://github.com/user-attachments/assets/3ff75a95-2472-4434-ae4d-cbda08bfcc56" align="right" width="384" height="256">
 </picture>
 
 See what the weather looks like around the world.
 
-> [!WARNING]
-> This is **outdated content**. This skin will be reworked soon.
+> Information of weather is provided by [Open-Meteo](https://open-meteo.com/).
 
-## Before you use it
+## Weather - Current/Today
 
-This skin relies on the OpenWeatherMap service to provide weather information. Since this skin does not have a preset API key, you *must subscribe to a valid service and obtain your own API key* to activate it.
+### Usage
+
+Place the cursor over the weather icon to see detailed weather conditions for now and throughout the day.
 
 > [!IMPORTANT]
-> You *cannot use an API key without a valid subscription*, otherwise a 401 error will occur.
+> The "Weather - Current" skin *should not be refreshed too frequently* (such as switching its style, applying global settings, changing its skin settings, etc), as it will likely cause your weather API access limit to be reached, preventing you from getting weather information for that day. Therefore, after loading this skin, it is best not to change the settings frequently or refresh this skin manually. It is also best to unload this skin before modifying the global settings.
 
-<details>
-
-<summary>If you have never used the service of OpenWeatherMap (Registration Tutorial)</summary>
-
-Go to [OpenWeatherMap Website](https://openweathermap.org/), then click "Sign in" -> "Create an Account".
-
-<div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/99f05390-ed98-4fd5-b64e-b72bd868cebb"></div>
-
-Enter a username, a valid email address, and a valid password. When you're done, click "Create Account".
-   
-> Due to space constraints, this image has been simplified. 
->
-> Orange boxes indicate options that must be checked.
-
-> Sometimes you may be asked to pass reCaptcha.
-
-<div align="center"><img width="500" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/c43eee1d-8054-4fe3-9ca4-0ce0e4d0cef0"></div>
-
-And then you will see this pop-up window. Select "Weather widget for web" as your purpose, and then click "Save".
-
-<div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/af154d4d-cb04-4a61-868b-b3884f76fb5d"></div>
-
-At the same time, you will receive an email. Click "Verify your email", and under normal circumstances, the interface like Image 2 will be displayed.
-
-<div align="center"><img height="270" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/65da18d2-948d-4fd9-9cb8-60600f3bed09"> <img height="270" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/7264f729-246d-4f72-8a79-ba4fc9fab71d"></div>
-
-</details>
-
-<details>
-
-<summary>If you have an account, but don't have a valid subscription</summary>
-
-You can subscribe the Base Plan of "One Call API 3.0", which is free and enough to use.
-
-Go to [OpenWeatherMap Website](https://openweathermap.org/) and sign in, then click "API" at the top, then click "Subscribe" under the title "One Call API 3.0".
-
-<div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/173e6ad2-517a-499b-aa71-1638ce96d7f8"></div>
-
-If you have never filled in your own billing information, this page will pop up. Please fill in the necessary information and click "Continue to payment".
-
-<div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/61bb40af-fddd-4cc7-b1b0-05aa4d474769"></div>
-
-Enter your card account to complete the transaction. Once completed, you will be redirected to this page, and if you see such a message, the subscription is successful.
-
-> It takes some time for the subscription plan to take effect.
-
-> In fact, this plan allows you to send 1000 requests in a day, but the excess will be charged at €0.12 per 100. So I personally recommend setting "Calls per day" to 1000.
-
-<div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/78ccbc3d-1b7b-471c-a2ee-86c6abaf6959"></div>
-
-> After that, you can check your subscription here.
-
-</details>
-
-<details>
-
-<summary>How to get my API key</summary>
-
-Go to [OpenWeatherMap Website](https://openweathermap.org/) and sign in, then click your username in the upper right corner -> "API keys" to view your API key list. Copy one of them.
-
-<div align="center"><img width="750" src="https://github.com/SteveHsuDrawing/quanto/assets/122773837/991d1ecf-2b17-45aa-96e7-6254c0275d2a"></div>
-
-</details>
-
-<details>
-
-<summary>How to apply my API key</summary>
-
-Go to "Manage Quanto Flx" -> "Quanto Flx Gadgets", then add "Weather" skin to the desktop. You should notice that it will prompt that "you must complete the settings to enable this feature".
-
-Click "OK" to open Skin Settings, then click option "OWM API Key". Paste your API key here, and then press "Enter" to confirm.
-
-</details>
-
-## Usage
-
-When you're using skins of certain sizes, move the cursor over certain icons to view details.
-
-When it receives a weather alert, move the cursor to "ALERT" in the upper left corner to view details.
-
-Click the "Settings" button to open Skin Settings.
-
-## Skin Settings
+### Skin Settings
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| Location Name | String Value | Any city or region | `#Dv.LocationName#` | When you can use the weather service normally, you can directly enter the location to obtain the latitude and longitude. |
-| Latitude & Longitude | Floating-Point Number | [-90,90] / [-180,180] | `#Dv.Latitude#` `#Dv.Longitude#` | When you *cannot* use the positioning service provided by OWM, you can directly enter the latitude and longitude. [This website](https://www.latlong.net/) may be helpful to you. |
-| Mono Icons | Boolean Value | True or False | False | If enabled, the entire skin will use monochrome icons. |
-| OWM API Key | String Value | A valid API key | (Null Value) | *You must fill in a valid API key to use this feature.* |
-| Update Rate | Integer | [600,86400] | 3600 | This option determines how often the data will be updated. It is *not recommended* to adjust this interval too short. |
+| Location Name | String Value | Any city or region | `#Dv.LocationName#` | When you change the location, you will be prompted whether to automatically obtain the latitude and longitude. |
+| Latitude & Longitude | Floating-Point Number | [-90,90] / [-180,180] | `#Dv.Latitude#` `#Dv.Longitude#` | You can directly enter the latitude and longitude. [This website](https://www.latlong.net/) may be helpful to you. |
+| Update Rate | Integer | [3600,7200] | 3600 | This option determines how often the data will be updated. |
 | Proxy Server | String Value | A [valid proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer) | `/auto` | Normally, you don't need to modify it unless you have special needs. |
+
+## Weather - Current/Today
+
+### Usage
+
+The weather service obtains hourly weather information for a 24-hour period and daily weather information for a 7-day period. Use the mouse wheel to navigate through the weather information.
+
+The 8x4 skin can display line graphs for multiple parameters.
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/53ebbd22-bef2-4d8d-b877-3f39dab376f3">
