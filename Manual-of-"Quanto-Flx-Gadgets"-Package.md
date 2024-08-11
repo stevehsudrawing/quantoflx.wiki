@@ -535,6 +535,9 @@ Place the cursor over the weather icon to see detailed weather conditions for no
 
 ### Usage
 
+> [!IMPORTANT]
+> These skins are not available when the "Weather - Current" skin is not loaded.
+
 The weather service obtains hourly weather information for a 24-hour period and daily weather information for a 7-day period. Use the mouse wheel to navigate through the weather information.
 
 The 8x4 skin can display line graphs for multiple parameters.
