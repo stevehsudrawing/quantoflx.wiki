@@ -531,7 +531,7 @@ Place the cursor over the weather icon to see detailed weather conditions for no
 | Update Rate | Integer | [3600,7200] | 3600 | This option determines how often the data will be updated. |
 | Proxy Server | String Value | A [valid proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer) | `/auto` | Normally, you don't need to modify it unless you have special needs. |
 
-## Weather - Current/Today
+## Weather - Daily/Hourly
 
 ### Usage
 
