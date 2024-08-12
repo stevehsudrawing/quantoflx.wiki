@@ -94,3 +94,9 @@ Open Skin Settings to set various parameters of the skin. There are two common s
 </picture>
 
 You can open the Quanto Flx Manager, which is the control center of Quanto Flx, through the context menu or by clicking the "gear" icon on the "Control Bar". Quanto Flx Manager provides the information of installed Packages, including the skin list and the global settings of the skin in the Package. The left side is the Package list, and the upper is the function entrance.
+
+## Something you should know
+
+Quanto Flx **has always been a desktop customization tool** based on **Rainmeter**, not a Windows Explorer replacement. It does not have the function of managing windows, nor does it change the global visual style of Windows.
+
+It's **supposed to work with Windows Explorer**, and the most you need to do is *hide the desktop icons* (via the context menu that appears when you right-click the empty area of the desktop) instead of closing Explorer.
