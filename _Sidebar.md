@@ -19,6 +19,6 @@
 > - ["Quanto Flx Shortcuts" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Shortcuts%22-Package)
 > - ["Quanto Flx System" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-System%22-Package)
 
-> #### FAQ
+> #### [Frequently Asked Questions (FAQ)](/SteveHsuDrawing/quantoflx/wiki/Frequently-Asked-Questions)
 
 > #### Documentation of QFPDS
