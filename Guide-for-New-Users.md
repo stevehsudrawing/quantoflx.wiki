@@ -1,3 +1,14 @@
+# Content
+
+- [Install Rainmeter & Quanto Flx](#install-rainmeter--quanto-flx)
+  - [If it fails to initialize the default layout](#if-it-fails-to-initialize-the-default-layout)
+  - [If the Rainmeter skins appear blurry on your device](#if-the-rainmeter-skins-appear-blurry-on-your-device)
+- [Use Quanto Flx](#use-quanto-flx)
+  - [Skins](#skins)
+  - [Skin Settings](#skin-settings)
+  - [Quanto Flx Manager](#quanto-flx-manager)
+  - [Something you should know](#something-you-should-know)
+
 # Install Rainmeter & Quanto Flx
 
 <picture>
