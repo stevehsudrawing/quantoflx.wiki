@@ -6,6 +6,9 @@
 > It describes how to install and use Quanto Flx.
 > - [For New Users](/SteveHsuDrawing/quantoflx/wiki/Guide-for-New-Users)
 > - [For Quanto Original Users](/SteveHsuDrawing/quantoflx/wiki/Guide-for-Quanto-Original-Users)
+> - Of Backing up the Skin Settings of Each Packages
+> - Of Updating Quanto Flx
+> - [Of Uninstalling Quanto Flx](/SteveHsuDrawing/quantoflx/wiki/Guide-of-Uninstalling-Quanto-Flx)
 
 > ### [Manuals](https://github.com/SteveHsuDrawing/quantoflx/wiki/Manuals)
 > These manuals may help you customize Quanto Flx.
@@ -14,6 +17,9 @@
 > - ["Quanto Flx Miscellaneous" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Miscellaneous%22-Package)
 > - ["Quanto Flx Shortcuts" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Shortcuts%22-Package)
 > - ["Quanto Flx System" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-System%22-Package)
+
+> ### [Tips and Tricks]()
+> These articles may help you enrich your desktop with Quanto Flx.
 
 > ### [Frequently Asked Questions (FAQ)](/SteveHsuDrawing/quantoflx/wiki/Frequently-Asked-Questions)
 > It describes some common issues and how to fix them.
