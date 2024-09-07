@@ -39,6 +39,12 @@ There are four sizes of shortcut: 1x1, 2x2, 4x1, and 4x2. Click to open its targ
 
 ### Options that can be set in "Skin Settings"
 
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
+
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Scaling | Floating-Point Number | [1,16] | 1 | It only works in 2x2 and 4x2 sizes. |
@@ -87,13 +93,19 @@ When modifying the preset shortcuts, some options are **not allowed to be change
 
 The purpose of the shortcut grouping is to be able to show or hide multiple shortcuts at one time. Its essence is [Skin Group](https://docs.rainmeter.net/manual/groups/), which can be shown or hidden through the Rainmeter Bang command.
 
-## "Shortcut Group" Skins
+## "Shortcut Group Drawer" Skins
 
 ### Usage
 
 Just like the "Folder" icon on the phone, click to show or hide multiple shortcuts in the same group.
 
 ### Skin Settings
+
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -103,13 +115,13 @@ Just like the "Folder" icon on the phone, click to show or hide multiple shortcu
 
 ## Prepare Shortcuts
 
-1. Put multiple shortcuts into a group in the right place. It is best to put them **next to** the "Shortcut Group" skin that belongs to the same group, **but DON'T OVERLAP with it**.
+1. Put multiple shortcuts into a group in the right place. It is best to put them **next to** the Shortcut Group Drawer that belongs to the same group, **but DON'T OVERLAP with it**.
 2. Check the settings of these shortcuts to see if they **belong to ONE GROUP**. At this time, their "Auto-Hide" function can be enabled.
-3. When these shortcuts are hidden, click (once or twice) the "Shortcut Group" skin to observe whether they will be shown or hidden together.
+3. When these shortcuts are hidden, click (once or twice) the Shortcut Group Drawer to observe whether they will be shown or hidden together.
 
 >[!TIP]
 >If a shortcut is always hidden due to the configuration error, you can go to "Quanto Flx Manager", go to "Quanto Flx Shortcut" -> "Settings", and click "Show up all shortcuts immediately".
 
 ### Why "Auto-Hide"?
 
-Enable the "Auto-Hide" function and then match the "Shortcut Group" skin, which can make these shortcuts more like a group of shortcuts in behavior. This makes these shortcuts not appear directly on the desktop when starting Rainmeter, but to be displayed through the corresponding "Shortcut Group" skin.
+Enable the "Auto-Hide" function and then match the Shortcut Group Drawer, which can make these shortcuts more like a group of shortcuts in behavior. This makes these shortcuts not appear directly on the desktop when starting Rainmeter, but to be displayed through the corresponding Shortcut Group Drawer.
