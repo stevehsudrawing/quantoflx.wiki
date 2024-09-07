@@ -38,6 +38,12 @@ Click buttons to enter the formula into the calculator. Click `=` to display the
 
 ## Skin Settings
 
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
+
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Sound | Boolean Value | True or False | True | This option determines whether the button makes a sound when clicked. |
@@ -65,6 +71,12 @@ For 2x2 styles, there are no operations available.
 For 4x4 style: Move the cursor to the highlighted date to view the holiday (if "Show Events" is turned on). Press `<` or slide the wheel up to switch to the previous month, and press `>` or slide the wheel down to switch to the next month. Click the text of year and month above to switch to today's month.
 
 ## Skin Settings
+
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -94,6 +106,12 @@ For 4x4 style: Move the cursor to the highlighted date to view the holiday (if "
 Displays the current time in the form of a digital or skeuomorphic clock.
 
 ## Skin Settings
+
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -129,6 +147,12 @@ Click to show or hide skins on the desktop.
 Only available in "Customizable Size" style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
 ## Skin Settings
+
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -170,6 +194,12 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 
 ## Skin Settings
 
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
+
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Path | String Value | A local path | `%USERPROFILE%\Desktop` | Select a folder you want to display. |
@@ -208,6 +238,12 @@ Clicking the "Zoom" icon will use the image viewer to open the image. Clicking t
 Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
 ## Skin Settings
+
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -261,6 +297,12 @@ When the cursor is moved over it, the skin's appearance will change and some but
 
 ## Skin Settings
 
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
+
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Plugin | Selection | `NowPlaying` `WebNowPlaying` | `NowPlaying` | This relates to how this skin works. See "Recommended Settings" below for details. |
@@ -284,7 +326,7 @@ If you are using the following players, please set "Plugin" to `NowPlaying` and 
 
 Although there is a `Spotify` option, using the `NowPlaying` Plugin to control Spotify Client is *not recommended*. You should use `WebNowPlaying` Plugin instead of `NowPlaying` to control it.
 
-When you are using Last.fm Client, TTPlayer, OpenPandora or Zune, you can select the `WLM` option. *However, currently both Plugins are not fully adapted to it.*
+When you are using Last.fm Client, TTPlayer (千千静听), OpenPandora or Zune, you can select the `WLM` option. *However, currently both Plugins are not fully adapted to it.*
 
 The `WebNowPlaying` Plugin is *only available* if you are using *Windows 10/11*.
 
@@ -293,6 +335,8 @@ You can use `WebNowPlaying` Plugin when you are using Windows 10 1507 (Original 
 If you are using browser-based players, please install [`WebNowPlaying` Extension](https://wnp.keifufu.dev/extension/getting-started) for your browser and use `WebNowPlaying` Plugin. You can view the list of supported sites [here](https://wnp.keifufu.dev/supported-sites).
 
 When using `WebNowPlaying` Plugin, make sure that *only one player is running*, otherwise conflicts may occur.
+
+If your music player is not mentioned here, it is *not supported* by this skin, such as Kugou Music (酷狗音乐), QQ Music (QQ 音乐), etc.
 
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6e62e057-0ad6-452f-b46e-f4ca60e5941c">
@@ -319,6 +363,12 @@ Click a title to open the pointed website. Scroll the wheel to browse the retrie
 Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
 ## Skin Settings
+
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -354,6 +404,12 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 
 ## Skin Settings
 
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
+
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Width | Integer | [2,16] | 4 | The custom width of this skin. | 
@@ -385,6 +441,12 @@ Like the Start button on the taskbar, click to open the Start menu.
 Only available in "Customizable Size" style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
 ## Skin Settings
+
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -445,6 +507,12 @@ Insert the following string into the two ends of the text you want to modify its
 
 ## Skin Settings
 
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
+
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Width | Integer | [2,16] | 4 | The custom width of this skin. |
@@ -490,6 +558,12 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://gith
 
 ## Skin Settings
 
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
+
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Quantity | Integer | [1,8] | 3 | Defines the capacity of this skin. This will determine the size of it. |
@@ -520,9 +594,15 @@ See what the weather looks like around the world.
 Place the cursor over the weather icon to see detailed weather conditions for now and throughout the day.
 
 > [!IMPORTANT]
-> The "Weather - Current" skin *should not be refreshed too frequently* (such as switching its style, applying global settings, changing its skin settings, etc), as it will likely cause your weather API access limit to be reached, preventing you from getting weather information for that day. Therefore, after loading this skin, it is best not to change the settings frequently or refresh this skin manually. It is also best to unload this skin before modifying the global settings.
+> The "Weather - Current" skin *should not be refreshed too frequently* (such as switching its style, applying global settings, changing its skin settings, etc), as it will likely cause your weather API access limit to be reached, preventing you from getting weather information for that day. Therefore, after loading this skin, it is best not to change the settings frequently or refresh this skin manually. It is also best to unload this skin before modifying the global settings.<br>The "Weather - Today" skin is not available when the "Weather - Current" skin is not loaded.
 
 ### Skin Settings
+
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -565,6 +645,12 @@ For 4x2 and 4x4 styles, there are no operations available.
 For 8x4 style: Move the cursor over any anchor point on the map to see its local time.
 
 ## Skin Settings
+
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
