@@ -335,6 +335,12 @@ Click the icon to perform a specific action, such as opening the Task Manager.
 
 ## Skin Settings
 
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
+
 ### CPU
 
 | Option | Type | Possible Values | Default | Description |
@@ -475,6 +481,12 @@ Displays the current CPU usage for each processor.
 
 ## Skin Settings
 
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
+
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Index of CPU | Integer | [0,7] | 0 | Normally, you *don't need to modify* it unless the skin is abnormal. |
@@ -512,6 +524,12 @@ Only available in "Customizable Size" style: Drag <picture><source media="(prefe
 | Empty the Recycle Bin | Empty the Recycle Bin. |
 
 ## Skin Settings
+
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -560,6 +578,12 @@ Displays the processes that use the highest resources.
 
 ## Skin Settings
 
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
+
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Quantity | Integer | [1,6] | 6 | Defines the capacity of this skin. This will determine the size of it. |
@@ -587,6 +611,12 @@ Drag the slider or scroll the mouse wheel to adjust the volume.
 Only available in "Customizable Size" style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
 ## Skin Settings
+
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
