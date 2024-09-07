@@ -32,6 +32,12 @@ For other styles: Click "Collapse" button on both sides to hide all skins, and c
 
 ## Skin Settings
 
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🔴 |
+| Opacity | 🟢 |
+
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Width | Integer | Any positive number | 9 | Only available for styles whose width can be customized. |
@@ -76,6 +82,12 @@ Below is the explanation of buttons.
 
 ## Skin Settings
 
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🔴 |
+| Combination | 🔴 |
+| Opacity | 🟢 |
+
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Scaling | Floating-Point Number | [0.5,16] | 1 | - |
@@ -108,6 +120,12 @@ Customizable shortcuts or superlinks.
 Click to open the target you set.
 
 ## Skin Settings
+
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🔴 |
+| Combination | 🔴 |
+| Opacity | 🟢 |
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -142,6 +160,12 @@ You can choose to use a complete digital clock, or build one yourself.
 
 ### Entirety
 
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🔴 |
+| Combination | 🔴 |
+| Opacity | 🟢 |
+
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
 | Scaling | Floating-Point Number | [1,64] | (Non-fixed value) | - |
@@ -151,6 +175,12 @@ You can choose to use a complete digital clock, or build one yourself.
 | Put "AM/PM" in front | Boolean Value | True or False | True | - |
 
 ### Components
+
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🔴 |
+| Combination | 🔴 |
+| Opacity | 🟢 |
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -209,6 +239,12 @@ A wallpaper skeuomorphic clock.
 
 ## Skin Settings
 
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🔴 |
+| Combination | 🔴 |
+| Opacity | 🟢 |
+
 Except for the following settings, other settings are consistent with [the skin settings of "Clock" in the QF Gadget Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package#skin-settings-2).
 
 | Option | Type | Possible Values | Default | Description |
@@ -240,6 +276,12 @@ Customizable shortcuts or superlinks.
 Click an option to open its target you set.
 
 ## Skin Settings
+
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🔴 |
+| Combination | 🔴 |
+| Opacity | 🟢 |
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
@@ -273,6 +315,12 @@ Bring the music to the screen!
 > It can be *performance intensive*, which can cause your device to become sluggish. You can use [the "Game Mode" of Rainmeter](https://docs.rainmeter.net/manual/user-interface/manage/#GameModeTab) to turn it off when appropriate.
 
 ## Skin Settings
+
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🔴 |
+| Combination | 🔴 |
+| Opacity | 🟢 |
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
