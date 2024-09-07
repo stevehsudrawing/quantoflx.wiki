@@ -587,14 +587,14 @@ See what the weather looks like around the world.
 
 > Information of weather is provided by [Open-Meteo](https://open-meteo.com/).
 
-## Weather - Current/Today
+## Weather - Current
 
 ### Usage
 
 Place the cursor over the weather icon to see detailed weather conditions for now and throughout the day.
 
 > [!IMPORTANT]
-> The "Weather - Current" skin *should not be refreshed too frequently* (such as switching its style, applying global settings, changing its skin settings, etc), as it will likely cause your weather API access limit to be reached, preventing you from getting weather information for that day. Therefore, after loading this skin, it is best not to change the settings frequently or refresh this skin manually. It is also best to unload this skin before modifying the global settings.<br>The "Weather - Today" skin is not available when the "Weather - Current" skin is not loaded.
+> The "Weather - Current" skin *should not be refreshed too frequently* (such as switching its style, applying global settings, changing its skin settings, etc), as it will likely cause your weather API access limit to be reached, preventing you from getting weather information for that day. Therefore, after loading this skin, it is best not to change the settings frequently or refresh this skin manually. It is also best to unload this skin before modifying the global settings.
 
 ### Skin Settings
 
@@ -608,10 +608,11 @@ Place the cursor over the weather icon to see detailed weather conditions for no
 |-|-|-|-|-|
 | Location Name | String Value | Any city or region | `#Dv.LocationName#` | When you change the location, you will be prompted whether to automatically obtain the latitude and longitude. |
 | Latitude & Longitude | Floating-Point Number | [-90,90] / [-180,180] | `#Dv.Latitude#` `#Dv.Longitude#` | You can directly enter the latitude and longitude. [This website](https://www.latlong.net/) may be helpful to you. |
+| Icon Pack | String Value | The local path of a vaild "Weather Icon Pack" | `#Pk@#Image\Weather` | [Read it](#custom-weather-icon-pack) to learn how to make a custom weather icon pack. |
 | Update Rate | Integer | [3600,7200] | 3600 | This option determines how often the data will be updated. |
 | Proxy Server | String Value | A [valid proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer) | `/auto` | Normally, you don't need to modify it unless you have special needs. |
 
-## Weather - Daily/Hourly
+## Weather - Daily/Hourly/Today
 
 ### Usage
 
@@ -621,6 +622,53 @@ Place the cursor over the weather icon to see detailed weather conditions for no
 The weather service obtains hourly weather information for a 24-hour period and daily weather information for a 7-day period. Use the mouse wheel to navigate through the weather information.
 
 The 8x4 skin can display line graphs for multiple parameters.
+
+### Skin Settings
+
+| Common Options | Availability |
+|:--|:-:|
+| Gradient Background | 🟢 |
+| Combination | 🟢 |
+| Opacity | 🟢 |
+
+| Option | Type | Possible Values | Default | Description |
+|-|-|-|-|-|
+| Icon Pack | String Value | The local path of a vaild "Weather Icon Pack" | `#Pk@#Image\Weather` | [Read it](#custom-weather-icon-pack) to learn how to make a custom weather icon pack. |
+
+## Custom Weather Icon Pack
+
+A weather icon pack is a folder that stores icons representing various weather conditions. This folder contains two folders, `0` and `1`, representing "night" and "day" respectively, and both folders need to contain the following images:
+
+| Night | Day | File Name | Description |
+|:-:|:-:|-|-|
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/00.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/00.png"> | `00.png` | Clear sky |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/01.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/01.png"> | `01.png` | Mainly clear |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/02.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/02.png"> | `02.png` | Partly cloudy |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/03.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/03.png"> | `03.png` | Overcast |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/45.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/45.png"> | `45.png` | Fog |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/48.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/48.png"> | `48.png` | Depositing rime fog |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/51.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/51.png"> | `51.png` | Light drizzle |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/53.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/53.png"> | `53.png` | Moderate drizzle |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/55.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/55.png"> | `55.png` | Heavy drizzle |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/56.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/56.png"> | `56.png` | Freezing drizzle |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/57.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/57.png"> | `57.png` | Heavy freezing drizzle |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/61.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/61.png"> | `61.png` | Slight rain |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/63.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/63.png"> | `63.png` | Moderate rain |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/65.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/65.png"> | `65.png` | Heavy rain |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/66.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/66.png"> | `66.png` | Freezing rain |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/67.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/67.png"> | `67.png` | Heavy freezing rain |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/71.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/71.png"> | `71.png` | Slight snow |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/73.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/73.png"> | `73.png` | Moderate snow |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/75.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/75.png"> | `75.png` | Heavy snow |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/77.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/77.png"> | `77.png` | Snow grains |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/80.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/80.png"> | `80.png` | Slight rain showers |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/81.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/81.png"> | `81.png` | Moderate rain showers |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/82.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/82.png"> | `82.png` | Heavy rain showers |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/85.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/85.png"> | `85.png` | Moderate snow showers |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/86.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/86.png"> | `86.png` | Heavy snow showers |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/95.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/95.png"> | `95.png` | Thunderstorm |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/96.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/96.png"> | `96.png` | Thunderstorm with slight hail |
+| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/99.png">| <img height="32" src="https://github.com/SteveHsuDrawing/quantoflx/blob/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/99.png"> | `99.png` | Thunderstorm with heavy hail |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/53ebbd22-bef2-4d8d-b877-3f39dab376f3">
