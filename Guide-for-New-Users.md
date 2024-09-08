@@ -7,6 +7,9 @@
   - [Skins](#skins)
   - [Skin Settings](#skin-settings)
   - [Quanto Flx Manager](#quanto-flx-manager)
+    - [Skin List of Package](#skin-list-of-package)
+    - [Settings](#settings)
+    - [Backup & Restore](#backup--restore)
   - [Something you should know](#something-you-should-know)
 
 # Install Rainmeter & Quanto Flx
@@ -61,7 +64,7 @@ Quanto Flx provides "Scaling" function in the "Appearance - 2" page of "Global S
  <img alt="Demo" src="https://github.com/user-attachments/assets/74436945-249d-4a5f-b527-36966f24f725" align="right" width="304" height="304">
 </picture>
 
-Quanto Flx's "skin" may have many forms, such as panels that follow a certain size and other components without background.
+**Quanto Flx's "skin"** may have many forms, such as panels that follow a certain size and other components without background.
 
 When your cursor is pointing to a skin:
 
@@ -89,12 +92,13 @@ Right-click to display the context menu. The context menu generally complements 
  <img alt="Skin Settings Demo" src="https://github.com/user-attachments/assets/aa42051a-33e4-4142-b589-e698b7901482" align="right" width="128" height="128">
 </picture>
 
-Open Skin Settings to set various parameters of the skin. There are two common setting options:
+Open **Skin Settings** to set various parameters of the skin. There are 3 common setting options:
 
 | Option | Description |
 |-|-|
 | Gradient Background | Enabling this feature will allow you to set the background of this skin to any solid color or gradient. |
 | Combination | Enabling this feature can help keep your layout from looking too loose and more organized. It should be noted that this will *only make visual changes*, it does not actually form a "skin group", and you still need to hold down Ctrl+Alt to move skins in batches. |
+| Opacity | You can adjust the opacity of each skin individually. Adjusting this option may have different effects on different skins, such as changing the opacity of the background for the panel, while adjusting other skins without a background will change the overall opacity. |
 
 ## Quanto Flx Manager
 
@@ -104,7 +108,33 @@ Open Skin Settings to set various parameters of the skin. There are two common s
  <img alt="Quanto Flx Manager Demo" src="https://github.com/user-attachments/assets/823e8d7c-a0dd-4174-ade0-140aef1ec182" align="right" width="288" height="288">
 </picture>
 
-You can open the Quanto Flx Manager, which is the control center of Quanto Flx, through the context menu or by clicking the "gear" icon on the "Control Bar". Quanto Flx Manager provides the information of installed Packages, including the skin list and the global settings of the skin in the Package. The left side is the Package list, and the upper is the function entrance.
+When you need to add skins, modify settings, or enable features, you can open the **Quanto Flx Manager**, which is the control center of Quanto Flx, through the context menu of every skin or by clicking the "gear" icon on the "Control Bar".
+
+The vertically arranged buttons on the left side of the interface are the Package list, and the horizontally arranged buttons above are the function list. Quanto Flx Manager provides the information of installed Packages, including the skin list and the global settings of the skin in the Package, and the global settings of Quanto Flx.
+
+### Skin List of Package
+
+Each Package provides **a skin list** for adding skins to your desktop.
+
+Left-click the candidate box to the right of the option to expand the context menu of all sizes/styles of the selected skin, then make further selections to load it to the desktop; right-click to unload it from the desktop. Can't find the selected skin on the desktop? click "↗" to move it to the upper right corner of the Quanto Flx Manager window.
+
+Some skins have multiple clones, click ">" to view them. The method for adding them is the same as above.
+
+### Settings
+
+Not satisfied with the preset appearance provided? You can adjust them through **[Global Settings](/SteveHsuDrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions)**. Global settings provide you with settings for language, appearance, and some additional features, and **appearance settings** provide you with global color settings as well as pixel-level detail settings. It also provide some **additional automation features** and some **practical features**, such as touch screen mode, style clipboard, etc.
+
+Some packages may also provide **global settings for its skins**.
+
+Don't forget to refresh all skins after adjusting the settings (click the "Refresh" button at the top of the interface)!
+
+### Backup & Restore
+
+Worried about losing your settings due to Quanto Flx updates or other mishaps? **Back them up**!  Most packages provide a **"Backup and Restore" page** to quickly back up or restore your settings. With just a few simple steps, you can back up or restore all skin settings. You may need to set the backup directory in "Global Settings" first.
+
+Please note that not all packages can restore all skin settings from an older backup. But despite it, Quanto Flx will provide you with **the function of "checking" the settings** file for manual comparison settings.
+
+[Learn more about it.](/SteveHsuDrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions#backup--restore-function)
 
 ## Something you should know
 
