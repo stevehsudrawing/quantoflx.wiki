@@ -488,9 +488,11 @@ Click the "Settings" button to open Skin Settings.
 
 Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c"><source media="(prefers-color-scheme: dark)" srcset="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/85c42004-45f3-4a27-9044-b89cc5c9cc0e"><img alt="Resize" src="https://github.com/SteveHsuDrawing/quantoflx/assets/122773837/6a1db6e9-3ab4-4d9a-96d7-1bad7739864c" width="16" height="16"></picture> in the lower right corner to resize.
 
-### Text Style
+### Text Formatting
 
-Insert the following string into the two ends of the text you want to modify its style, you can get the corresponding style. Nested style is supported.
+Sticky Notes support Quanto Flx Common Text Formats.
+
+Insert the following code into the two ends of the text you want to modify its style, you can get the corresponding style. Nested style is supported. Insert a "\\" into the code to escape formatting.
 
 | String | Description |
 |--:|:--|
@@ -500,10 +502,29 @@ Insert the following string into the two ends of the text you want to modify its
 | `--` | Strikethrough text. |
 | ` `` ` | Monospaced text. |
 | `^^` | Uppercased text. |
-| `@@` | Colored text. |
-| `++` | Larger text (14pt). |
-| `++++` | Larger text (18pt). |
-| `++++++` | Larger text (22pt). |
+| `@@` | Tint the text to the accent color. |
+| `@^0` | Tint the text to the color Black `rgb(0,0,0)`.       |
+| `@^1` | Tint the text to the color Red `rgb(170,0,0)`.     |
+| `@^2` | Tint the text to the color Yellow `rgb(170,85,0)`.    |
+| `@^3` | Tint the text to the color Green `rgb(0,170,0)`.     |
+| `@^4` | Tint the text to the color Cyan `rgb(0,170,170)`.   |
+| `@^5` | Tint the text to the color Blue `rgb(0,0,170)`.     |
+| `@^6` | Tint the text to the color Magenta `rgb(170,0,170)`.   |
+| `@^7` | Tint the text to the color Light Gray `rgb(170,170,170)`. |
+| `@^8` | Tint the text to the color Gray `rgb(85,85,85)`.    |
+| `@^9` | Tint the text to the color Bright Red `rgb(255,85,85)`.   |
+| `@^A` | Tint the text to the color Bright Yellow`rgb(255,255,85)`.  |
+| `@^B` | Tint the text to the color Bright Green`rgb(85,255,85)`.   |
+| `@^C` | Tint the text to the color Bright Cyan`rgb(85,255,255)`.  |
+| `@^D` | Tint the text to the color Bright Blue`rgb(85,85,255)`.   |
+| `@^E` | Tint the text to the color Bright Magenta`rgb(255,85,255)`.  |
+| `@^F` | Tint the text to the color White `rgb(255,255,255)`. |
+| `+-3` | Smaller text (6.5pt). |
+| `+-2` | Smaller text (7.6pt). |
+| `+-1` | Smaller text (8.6pt). |
+| `++1` | Larger text (11.85pt). |
+| `++2` | Larger text (13.7pt). |
+| `++3` | Larger text (16pt). |
 
 ## Skin Settings
 
