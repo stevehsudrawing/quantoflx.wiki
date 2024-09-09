@@ -526,6 +526,25 @@ Insert the following code into the two ends of the text you want to modify its s
 | `++2` | Larger text (13.7pt). |
 | `++3` | Larger text (16pt). |
 
+The following is a sample text and its rendering effect:
+
+<picture>
+ <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/a1b7d4ce-ba02-43ba-a255-bb8126abdd6c">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/user-attachments/assets/44da90b7-4b6c-4e46-a39e-406b0c0318ba">
+ <img alt="Quanto Flx Common Text Formats Demo" src="https://github.com/user-attachments/assets/a1b7d4ce-ba02-43ba-a255-bb8126abdd6c" align="right" width="256" height="256">
+</picture>
+
+```
+Noticed? You can __style your text__! **Double-click here** to learn how it works.
+//Italic//    **Bold**
+__Underline__ --Strikethrough--
+``Monospaced``  ^^Uppercased^^
+@@Colored@@   __**@@Nested Style!@@**__
++-3TEX+-3+-2TEX+-2+-1TEX+-1TEX++1TEX++1++2TEX++2++3TEXT++3
+@^F█@^F@^7█@^7@^8█@^8@^0█@^0@^1█@^1@^2█@^2@^3█@^3@^4█@^4@^5█@^5@^6█@^6@^9█@^9@^A█@^A@^B█@^B@^C█@^C@^D█@^D@^E█@^E
+*\*Insert \ to escape formatting*\*
+```
+
 ## Skin Settings
 
 | Common Options | Availability |
