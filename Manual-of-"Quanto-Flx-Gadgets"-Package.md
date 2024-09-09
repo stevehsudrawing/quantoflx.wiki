@@ -531,7 +531,7 @@ The following is a sample text and its rendering effect:
 <picture>
  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/a1b7d4ce-ba02-43ba-a255-bb8126abdd6c">
  <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/user-attachments/assets/44da90b7-4b6c-4e46-a39e-406b0c0318ba">
- <img alt="Quanto Flx Common Text Formats Demo" src="https://github.com/user-attachments/assets/a1b7d4ce-ba02-43ba-a255-bb8126abdd6c" align="right" width="256" height="256">
+ <img alt="Quanto Flx Common Text Formats Demo" src="https://github.com/user-attachments/assets/a1b7d4ce-ba02-43ba-a255-bb8126abdd6c" align="right" width="190" height="190">
 </picture>
 
 ```
