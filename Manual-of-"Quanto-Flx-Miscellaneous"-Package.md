@@ -98,7 +98,7 @@ Below is the explanation of buttons.
 | Shorten... | Integer | Any non-negative number | 0 | This option determines how much this skin shortens relative to its maximum height or width. |
 | Hide "User Image" | Integer | 0/1 | 0 | - |
 | Hide "Start" | Integer | 0/1 | 0 | - |
-| "Start" Icon Style | Selection | `Windows 11` `Windows 8/10` `Windows 7` `Custom Image` | `#Sy.Vr#` | - |
+| "Start" Icon Style | Selection | `11` - Windows 11<br>`8/10` - Windows 8/10<br>`7` - Windows 7<br>`0` - Custom Image | `#Sy.Vr#` | - |
 | Background Color | String | Any RGB color | `255,255,255` | - |
 | Background Opacity | Floating-Point Number | [0,1] | 0 | - |
 
@@ -189,7 +189,7 @@ You can choose to use a complete digital clock, or build one yourself.
 | Font Weight | Integer | [0,1000] | 500 | - |
 | Color | String | Any RGB color | `255,255,255` | - |
 | Opacity | Floating-Point Number | [0,1] | 1 | - |
-| String Align | Selection | `Left` `Center` `Right` | `Left` | This option has no effect when the "Dynamic Width" function is turned on. |
+| String Align | Selection | `Left` - Left<br>`Center` - Center<br>`Right` - Right | `Left` | This option has no effect when the "Dynamic Width" function is turned on. |
 | Dynamic Width | Integer | 0/1 | 1 | If this feature is not enabled, the skin leaves some space for the text to automatically align, but this may lead to incorrect selections, which can be avoided by turning off "Make it easier for skins to be selected" feature in Global Settings. When enabled, the skin will not retain this space but will always be aligned to the left. |
 | Format | Selection | (Non-fixed list) | (Non-fixed value) | The availability of this option is skin-specific. |
 | Content | String | Any text | `:` | The availability of this option is skin-specific. |
@@ -289,7 +289,7 @@ Click an option to open its target you set.
 | Color | String | Any RGB color | `255,255,255` | - |
 | Opacity | Floating-Point Number | [0,1] | 1 | The "opacity" here refers to the opacity of the text when the option is not selected. |
 | Spacing | Integer | Any non-negative number | 8 | - |
-| String Align | Selection | `Left` `Center` `Right` | `Left` | The skin leaves some space for the text to automatically align, but this may lead to incorrect selections, which can be avoided by turning off "Make it easier for skins to be selected" feature in Global Settings. |
+| String Align | Selection | `Left` - Left<br>`Center` - Center<br>`Right` - Right | `Left` | The skin leaves some space for the text to automatically align, but this may lead to incorrect selections, which can be avoided by turning off "Make it easier for skins to be selected" feature in Global Settings. |
 | Bold Highlight Effect | Integer | 0/1 | 1 | When this feature is turned on, the text of the selected option will become bolder. |
 | Quantity | Integer | [1,4] | 4 | - |
 | Option Name | String | Any text | (Non-fixed value) | - |
