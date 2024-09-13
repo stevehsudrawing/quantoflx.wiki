@@ -115,12 +115,12 @@ Displays the current time in the form of a digital or skeuomorphic clock.
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| String Align | Selection | `Left` `Center` `Right` | `Center` | It's about the way the text is arranged. Only available in 2x1 and 4x2 styles. |
+| String Align | Selection | `Left` - Left<br>`Center` - Center<br>`Right` - Right | `Center` | It's about the way the text is arranged. Only available in 2x1 and 4x2 styles. |
 | Always Hide "Second" | Integer | 0/1 | 0 | If not enabled, seconds will only be hidden when Energy-Saving Mode is on. |
 | Hide "AM/PM" | Integer | 0/1 | 0 | Only available in 2x2 and 4x4 styles. |
 | Show Second Hand instead of a Circle | Integer | 0/1 | 0 | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/.github/images/QuantoFlx.Gadgets/Images/Misc/Clock_0001.png). Only available in 2x2 and 4x4 styles. |
 | Show Clock Face | Integer | 0/1 | 1 | Only available in 2x2 and 4x4 styles. |
-| Number Type | Selection | `None` `Western Arabic` `Roman` `Chinese Double Hour` | `None` | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/.github/images/QuantoFlx.Gadgets/Images/Misc/Clock_0002.png). Only available in 4x4 style. |
+| Number Type | Selection | `00` - None<br>`01` - Western Arabic<br>`02` - Roman<br>`03` - Chinese Double Hour | `00` | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/.github/images/QuantoFlx.Gadgets/Images/Misc/Clock_0002.png). Only available in 4x4 style. |
 | Display numbers elsewhere | Integer | 0/1 | 0 | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/.github/images/QuantoFlx.Gadgets/Images/Misc/Clock_0002.png). Only available in 4x4 style. |
 | Text Position Offset (Horizontal/Vertical) | Integer | Any integer | 0 | If the numbers displayed on the skin are in the wrong position, you can try adjusting these values. Only available in 4x4 style. |
 
@@ -207,13 +207,13 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.
 | Quantity | Integer | [4,32] | 6 | Defines the capacity of this skin. This will determine the size of it. |
 | Dynamic Quantity | Integer | 0/1 | 0 | If enabled, this skin will change its size based on the quantity of files in the folder. |
 | Scaling (for "Icons" styles) | Floating-Point Number | [1,4] | 1 | It's only available in "Icons" styles. |
-| Icon resolution | Selection | `Small (16*16)` `Medium (32*32)` `Large (48*48)` `ExtraLarge (256*256)` | `Large (48*48)` | When this option is adjusted to a too high value, some icons with smaller resolutions will display abnormally. |
+| Icon resolution | Selection | `Small` - 16\*16<br>`Medium` - 32\*32<br>`Large` - 48\*48<br>`ExtraLarge`  - 256\*256 | `Large` | When this option is adjusted to a too high value, some icons with smaller resolutions will display abnormally. |
 | Show files | Integer | 0/1 | 1 | - |
 | Show folders | Integer | 0/1 | 1 | - |
 | Show hidden files and folders | Integer | 0/1 | 0 | - |
 | Show system files and folders | Integer | 0/1 | 0 | "System files" are usually protected and you don't want the user to see them. It is recommended to turn this feature off. |
-| Sorted by ... | Selection | `Name` `Size` `Type` `Date` | `Name` | - |
-| Sorted by ... date | Selection | `Modified` `Created` `Accessed` | `Modified` | This option will only take effect when the previous option is set to `Date`. |
+| Sorted by ... | Selection | `Name` - Name<br>`Size` - Size<br>`Type` - Type<br>`Date` - Date | `Name` | - |
+| Sorted by ... date | Selection | `Modified` - Modified<br>`Created` - Created<br>`Accessed` - Accessed | `Modified` | This option will only take effect when the previous option is set to `Date`. |
 | Sort in ascending order | Integer | 0/1 | 1 | - |
 | File suffix filter | String | Blank; One or more suffixes | (Blank) | Leave blank to not filter. If you need to filter, fill in the suffix of the specified file type you want to see (e.g. `jpg;png`). [Learn more about it.](https://docs.rainmeter.net/manual/plugins/fileview/#Extensions) |
 | File name filter | String | Name filter (Required) | `*` | Fill in a `*` to not filter. If you need to filter, fill in the keyword. Wildcards (`*` and `?`) are supported. [Learn more about it.](https://docs.rainmeter.net/manual/plugins/fileview/#WildcardSearch) |
@@ -313,8 +313,8 @@ When the cursor is moved over it, the skin's appearance will change and some but
 
 | Option | Type | Possible Values | Default | Description |
 |-|-|-|-|-|
-| Plugin | Selection | `NowPlaying` `WebNowPlaying` | `NowPlaying` | This relates to how this skin works. See "Recommended Settings" below for details. |
-| Player Name | Selection | `AIMP` `CAD` `iTunes` `Spotify` `Winamp` `WMP` `WLM` | `WMP` | This relates to how this skin works. See "Recommended Settings" below for details. It only works when the "Plugin" is `NowPlaying`. |
+| Plugin | Selection | `NowPlaying`<br>`WebNowPlaying` | `NowPlaying` | This relates to how this skin works. See "Recommended Settings" below for details. |
+| Player Name | Selection | `AIMP`<br>`CAD`<br>`iTunes`<br>`Spotify`<br>`Winamp`<br>`WMP`<br>`WLM` | `WMP` | This relates to how this skin works. See "Recommended Settings" below for details. It only works when the "Plugin" is `NowPlaying`. |
 | Player Path | String | A local path | `%ProgramFiles(x86)%\Windows Media Player\wmplayer.exe` | This option determines the executable program that opens when "Open" is clicked. |
 
 ### Recommended Settings
@@ -422,7 +422,7 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.
 |-|-|-|-|-|
 | Width | Integer | [2,16] | 4 | The custom width of this skin. | 
 | Enable "Quick Resize" | Integer | 0/1 | 1 | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style. |
-| Search Engine | Selection | `Baidu` `Google` `Microsoft Bing` `Wikipedia` `Yahoo!` `Yandex` | `Microsoft Bing` | Choose a search engine that you commonly use. |
+| Search Engine | Selection | `0` - Baidu<br>`1` - Google<br>`2` - Microsoft Bing<br>`3` - Wikipedia<br>`4` - Yahoo!<br>`5` - Yandex | `1` | Choose a search engine that you commonly use. |
 | Hotkey | String | A valid key combination | `Crtl Alt /` | Separate the two keys with a space. If you do not need to use it, leave it blank. |
 | Cylindrical | Integer | 0/1 | 0 | If enabled, the skin's appearance will become cylindrical. |
 
@@ -461,7 +461,7 @@ Only available in "Customizable Size" style: Drag <picture><source media="(prefe
 | Width | Integer | [2,16] | 4 | The custom width of this skin in "Customizable Size" style. |
 | Height | Integer | [2,16] | 2 | The custom height of this skin in "Customizable Size" style. |
 | Enable "Quick Resize" | Integer | 0/1 | 1 | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style. |
-| Icon Style | Selection | `Windows 11` `Windows 8/10` `Windows 7` `Custom Image` | `#Sy.Vr#` | The first three icons will be colored according to the Accent Color. If you select "Custom Image", you must select a valid image. |
+| Icon Style | Selection | `11` - Windows 11<br>`8/10` - Windows 8/10<br>`7` - Windows 7<br>`0` - Custom Image | `#Sy.Vr#` | The first three icons will be colored according to the Accent Color. If you select "Custom Image", you must select a valid image. |
 | Custom Image | String | The path of any image | `#@#Image\Null.png` | It only works when the "Icon Style" is "Custom Image". |
 | Fill entire panel with image | Integer | 0/1 | 0 | If enabled, the image fills the entire skin. It only works when the "Icon Style" is "Custom Image". |
 
@@ -595,9 +595,9 @@ Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, ad
 |-|-|-|-|-|
 | Width | Integer | [2,16] | 4 | The custom width of this skin. |
 | Height | Integer | [2,16] | 4 | The custom height of this skin. |
-| Color | Selection | `Default` `Yellow` `Green` `Pink` `Purple` `Blue` `Gray` `Charcoal` | `Default` | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/.github/images/QuantoFlx.Gadgets/Images/Misc/StickyNotes_0001.png). |
+| Color | Selection | `0` - Default<br>`1` - Yellow<br>`2` - Green<br>`3` - Pink<br>`4` - Purple<br>`5` - Blue<br>`6` - Gray<br>`7` - Charcoal | `0` | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/.github/images/QuantoFlx.Gadgets/Images/Misc/StickyNotes_0001.png). |
 | Font | String | Any font installed in your device | `#Ft.Fc.Gn#` | The set font only affects its content. |
-| String Align | Selection | `LeftTop` `LeftCenter` `LeftBottom` `CenterTop` `CenterCenter` `CenterBottom` `RightTop` `RightCenter` `RightBottom` | `LeftTop` | It's about the way the text is arranged. |
+| String Align | Selection | `Left` - Left<br>`Center` - Center<br>`Right` - Right | `Left` | It's about the way the text is arranged. |
 | Hide Title | Integer | 0/1 | 0 | If enabled, its content will fill the entire skin. |
 
 ## Other Related Configuration Files
