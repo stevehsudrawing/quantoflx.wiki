@@ -117,7 +117,7 @@ Displays the current time in the form of a digital or skeuomorphic clock.
 |-|-|-|-|-|-|
 | `Align` | String Align | Selection | `Left` - Left<br>`Center` - Center<br>`Right` - Right | `Center` | It's about the way the text is arranged. Only available in 2x1 and 4x2 styles. |
 | `AHS` | Always Hide "Second" | Integer | 0/1 | 0 | If not enabled, seconds will only be hidden when Energy-Saving Mode is on. |
-| `AHT` | Integer | Hide "AM/PM" | Integer | 0/1 | 0 | Only available in 2x2 and 4x4 styles. |
+| `AHT`  | Hide "AM/PM" | Integer | 0/1 | 0 | Only available in 2x2 and 4x4 styles. |
 | `ScndHnd` | Show Second Hand instead of a Circle | Integer | 0/1 | 0 | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/.github/images/QuantoFlx.Gadgets/Images/Misc/Clock_0001.png). Only available in 2x2 and 4x4 styles. |
 | `ShowFace` | Show Clock Face | Integer | 0/1 | 1 | Only available in 2x2 and 4x4 styles. |
 | `MainNm` | Number Type | Selection | `00` - None<br>`01` - Western Arabic<br>`02` - Roman<br>`03` - Chinese Double Hour | `00` | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/.github/images/QuantoFlx.Gadgets/Images/Misc/Clock_0002.png). Only available in 4x4 style. |
