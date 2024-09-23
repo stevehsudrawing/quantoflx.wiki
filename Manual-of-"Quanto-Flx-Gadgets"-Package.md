@@ -44,9 +44,9 @@ Click buttons to enter the formula into the calculator. Click `=` to display the
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Sound | Integer | 0/1 | 1 | This option determines whether the button makes a sound when clicked. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `Sound` | Sound | Integer | 0/1 | 1 | This option determines whether the button makes a sound when clicked. |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calendar_0.png">
@@ -78,10 +78,10 @@ For 4x4 style: Move the cursor to the highlighted date to view the holiday (if "
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Start on Monday | Integer | 0/1 | 0 | Use Monday as the first day of the week. |
-| Show Events | Integer | 0/1 | 1 | If turned off, holidays will not be displayed in the monthly calendar. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `StartOnMonday` | Start on Monday | Integer | 0/1 | 0 | Use Monday as the first day of the week. |
+| `ShowEvents` | Show Events | Integer | 0/1 | 1 | If turned off, holidays will not be displayed in the monthly calendar. |
 
 ## Other Related Configuration Files
 
@@ -113,16 +113,16 @@ Displays the current time in the form of a digital or skeuomorphic clock.
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| String Align | Selection | `Left` - Left<br>`Center` - Center<br>`Right` - Right | `Center` | It's about the way the text is arranged. Only available in 2x1 and 4x2 styles. |
-| Always Hide "Second" | Integer | 0/1 | 0 | If not enabled, seconds will only be hidden when Energy-Saving Mode is on. |
-| Hide "AM/PM" | Integer | 0/1 | 0 | Only available in 2x2 and 4x4 styles. |
-| Show Second Hand instead of a Circle | Integer | 0/1 | 0 | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/.github/images/QuantoFlx.Gadgets/Images/Misc/Clock_0001.png). Only available in 2x2 and 4x4 styles. |
-| Show Clock Face | Integer | 0/1 | 1 | Only available in 2x2 and 4x4 styles. |
-| Number Type | Selection | `00` - None<br>`01` - Western Arabic<br>`02` - Roman<br>`03` - Chinese Double Hour | `00` | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/.github/images/QuantoFlx.Gadgets/Images/Misc/Clock_0002.png). Only available in 4x4 style. |
-| Display numbers elsewhere | Integer | 0/1 | 0 | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/.github/images/QuantoFlx.Gadgets/Images/Misc/Clock_0002.png). Only available in 4x4 style. |
-| Text Position Offset (Horizontal/Vertical) | Integer | Any integer | 0 | If the numbers displayed on the skin are in the wrong position, you can try adjusting these values. Only available in 4x4 style. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `Align` | String Align | Selection | `Left` - Left<br>`Center` - Center<br>`Right` - Right | `Center` | It's about the way the text is arranged. Only available in 2x1 and 4x2 styles. |
+| `AHS` | Always Hide "Second" | Integer | 0/1 | 0 | If not enabled, seconds will only be hidden when Energy-Saving Mode is on. |
+| `AHT` | Integer | Hide "AM/PM" | Integer | 0/1 | 0 | Only available in 2x2 and 4x4 styles. |
+| `ScndHnd` | Show Second Hand instead of a Circle | Integer | 0/1 | 0 | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/.github/images/QuantoFlx.Gadgets/Images/Misc/Clock_0001.png). Only available in 2x2 and 4x4 styles. |
+| `ShowFace` | Show Clock Face | Integer | 0/1 | 1 | Only available in 2x2 and 4x4 styles. |
+| `MainNm` | Number Type | Selection | `00` - None<br>`01` - Western Arabic<br>`02` - Roman<br>`03` - Chinese Double Hour | `00` | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/.github/images/QuantoFlx.Gadgets/Images/Misc/Clock_0002.png). Only available in 4x4 style. |
+| `OthrNm` | Display numbers elsewhere | Integer | 0/1 | 0 | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/.github/images/QuantoFlx.Gadgets/Images/Misc/Clock_0002.png). Only available in 4x4 style. |
+| `Ppos.X.Nm`<br>`Ppos.Y.Nm` | Text Position Offset (Horizontal/Vertical) | Integer | Any integer | 0 | If the numbers displayed on the skin are in the wrong position, you can try adjusting these values. Only available in 4x4 style. |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Desktop_0.png">
@@ -154,11 +154,13 @@ Only available in "Customizable Size" style: Drag <picture><source media="(prefe
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Width | Integer | [2,16] | 4 | The custom width of this skin in "Customizable Size" style. |
-| Height | Integer | [2,16] | 2 | The custom height of this skin in "Customizable Size" style. |
-| Enable "Quick Resize" | Integer | 0/1 | 1 | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `SPW` | Width | Integer | [2,16] | 4 | The custom width of this skin in "Customizable Size" style. |
+| `SPH` | Height | Integer | [2,16] | 2 | The custom height of this skin in "Customizable Size" style. |
+| `QuickResize` | Enable "Quick Resizing" | Integer | 0/1 | 1 | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style. |
+| `Cstm.Im` | Custom icon | String | The path of a local image | `#Pk@#Image\Desktop` | - |
+| `ASIIOW` | Always show icon instead of wallpaper | Integer | 0/1 | 0 | - |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/FolderViewer_0.png">
@@ -200,24 +202,24 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Path | String | A local path | `%USERPROFILE%\Desktop` | Select a folder you want to display. |
-| Title | String | Any text | `[Ms.DftTte]` | You can customize the title of this skin. |
-| Quantity | Integer | [4,32] | 6 | Defines the capacity of this skin. This will determine the size of it. |
-| Dynamic Quantity | Integer | 0/1 | 0 | If enabled, this skin will change its size based on the quantity of files in the folder. |
-| Scaling (for "Icons" styles) | Floating-Point Number | [1,4] | 1 | It's only available in "Icons" styles. |
-| Icon resolution | Selection | `Small` - 16\*16<br>`Medium` - 32\*32<br>`Large` - 48\*48<br>`ExtraLarge`  - 256\*256 | `Large` | When this option is adjusted to a too high value, some icons with smaller resolutions will display abnormally. |
-| Show files | Integer | 0/1 | 1 | - |
-| Show folders | Integer | 0/1 | 1 | - |
-| Show hidden files and folders | Integer | 0/1 | 0 | - |
-| Show system files and folders | Integer | 0/1 | 0 | "System files" are usually protected and you don't want the user to see them. It is recommended to turn this feature off. |
-| Sorted by ... | Selection | `Name` - Name<br>`Size` - Size<br>`Type` - Type<br>`Date` - Date | `Name` | - |
-| Sorted by ... date | Selection | `Modified` - Modified<br>`Created` - Created<br>`Accessed` - Accessed | `Modified` | This option will only take effect when the previous option is set to `Date`. |
-| Sort in ascending order | Integer | 0/1 | 1 | - |
-| File suffix filter | String | Blank; One or more suffixes | (Blank) | Leave blank to not filter. If you need to filter, fill in the suffix of the specified file type you want to see (e.g. `jpg;png`). [Learn more about it.](https://docs.rainmeter.net/manual/plugins/fileview/#Extensions) |
-| File name filter | String | Name filter (Required) | `*` | Fill in a `*` to not filter. If you need to filter, fill in the keyword. Wildcards (`*` and `?`) are supported. [Learn more about it.](https://docs.rainmeter.net/manual/plugins/fileview/#WildcardSearch) |
-| Hide extensions on display | Integer | 0/1 | 1 | If turned off, files will show their full name. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `Path` | Path | String | A local path | `%USERPROFILE%\Desktop` | Select a folder you want to display. |
+| `Title` | Title | String | Any text | `[Ms.DftTte]` | You can customize the title of this skin. |
+| `Quantity` | Quantity | Integer | [4,32] | 6 | Defines the capacity of this skin. This will determine the size of it. |
+| `AutoQ` | Dynamic Quantity | Integer | 0/1 | 0 | If enabled, this skin will change its size based on the quantity of files in the folder. |
+| `Sc.Cstm` | Scaling (for "Icons" styles) | Floating-Point Number | [1,4] | 1 | It's only available in "Icons" styles. |
+| `IconSize` | Icon resolution | Selection | `Small` - 16\*16<br>`Medium` - 32\*32<br>`Large` - 48\*48<br>`ExtraLarge`  - 256\*256 | `Large` | When this option is adjusted to a too high value, some icons with smaller resolutions will display abnormally. |
+| `ShowFile` | Show files | Integer | 0/1 | 1 | - |
+| `ShowFolder` | Show folders | Integer | 0/1 | 1 | - |
+| `ShowHidden` | Show hidden files and folders | Integer | 0/1 | 0 | - |
+| `ShowSystem` | Show system files and folders | Integer | 0/1 | 0 | "System files" are usually protected and you don't want the user to see them. It is recommended to turn this feature off. |
+| `SortType` | Sorted by ... | Selection | `Name` - Name<br>`Size` - Size<br>`Type` - Type<br>`Date` - Date | `Name` | - |
+| `SortDateType` | Sorted by ... date | Selection | `Modified` - Modified<br>`Created` - Created<br>`Accessed` - Accessed | `Modified` | This option will only take effect when the previous option is set to `Date`. |
+| `SortAscending` | Sort in ascending order | Integer | 0/1 | 1 | - |
+| `Extensions` | File suffix filter | String | Blank; One or more suffixes | (Blank) | Leave blank to not filter. If you need to filter, fill in the suffix of the specified file type you want to see (e.g. `jpg;png`). [Learn more about it.](https://docs.rainmeter.net/manual/plugins/fileview/#Extensions) |
+| `WildcardSearch` | File name filter | String | Name filter (Required) | `*` | Fill in a `*` to not filter. If you need to filter, fill in the keyword. Wildcards (`*` and `?`) are supported. [Learn more about it.](https://docs.rainmeter.net/manual/plugins/fileview/#WildcardSearch) |
+| `HideExtensions` | Hide extensions on display | Integer | 0/1 | 1 | If turned off, files will show their full name. |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Gallery_0.png">
@@ -253,13 +255,13 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Width | Integer | [2,16] | 4 | The custom width of this skin. |
-| Height | Integer | [2,16] | 4 | The custom height of this skin. |
-| Referenced Folder | String | A local path | `%SYSTEMROOT%\Web\Wallpaper` | Select a folder you want to display. |
-| Including Subfolder(s) | Integer | 0/1 | 1 | If turned off, pictures in its subfolders will not be read. |
-| Update Interval | Integer | [10,86400] | 30 | This option determines how often the image will be changed. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `PW` | Width | Integer | [2,16] | 4 | The custom width of this skin. |
+| `PH` | Height | Integer | [2,16] | 4 | The custom height of this skin. |
+| `PathName` | Referenced Folder | String | A local path | `%SYSTEMROOT%\Web\Wallpaper` | Select a folder you want to display. |
+| `Subfolders` | Including Subfolder(s) | Integer | 0/1 | 1 | If turned off, pictures in its subfolders will not be read. |
+| `UpdateDivider` | Update Interval | Integer | [10,86400] | 30 | This option determines how often the image will be changed. |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/MediaControl_0.png">
@@ -311,11 +313,11 @@ When the cursor is moved over it, the skin's appearance will change and some but
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Plugin | Selection | `NowPlaying`<br>`WebNowPlaying` | `NowPlaying` | This relates to how this skin works. See "Recommended Settings" below for details. |
-| Player Name | Selection | `AIMP`<br>`CAD`<br>`iTunes`<br>`Spotify`<br>`Winamp`<br>`WMP`<br>`WLM` | `WMP` | This relates to how this skin works. See "Recommended Settings" below for details. It only works when the "Plugin" is `NowPlaying`. |
-| Player Path | String | A local path | `%ProgramFiles(x86)%\Windows Media Player\wmplayer.exe` | This option determines the executable program that opens when "Open" is clicked. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `Plugin` | Plugin | Selection | `NowPlaying`<br>`WebNowPlaying` | `NowPlaying` | This relates to how this skin works. See "Recommended Settings" below for details. |
+| `PlayerName` | Player Name | Selection | `AIMP`<br>`CAD`<br>`iTunes`<br>`Spotify`<br>`Winamp`<br>`WMP`<br>`WLM` | `WMP` | This relates to how this skin works. See "Recommended Settings" below for details. It only works when the "Plugin" is `NowPlaying`. |
+| `PlayerPath` | Player Path | String | A local path | `%ProgramFiles(x86)%\Windows Media Player\wmplayer.exe` | This option determines the executable program that opens when "Open" is clicked. |
 
 ### Recommended Settings
 
@@ -378,15 +380,15 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| URL | String | A valid RSS feed URL | (Non-fixed value) | This URL must be an RSS feed that complies with RSS standards and displays at least 15 titles at once. |
-| URL Title | String | Any text | (Non-fixed value) | You can customize the title of this skin. |
-| Grab more Titles | Integer | 0/1 | (Non-fixed value) | If this RSS feed can display 30 or more titles at once, you can turn on it. |
-| "Link-at-First" Format | Integer | 0/1 | (Non-fixed value) | If this RSS feed provides entries in a format with links first and titles last, please turn on it, otherwise an exception will occur. |
-| Code Page | String | Any [valid code page identifier](https://learn.microsoft.com/en-us/windows/win32/intl/code-page-identifiers) | Usually `65001` | Normally, you don't need to modify it unless it's garbled. |
-| Proxy Server | String | A [valid proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer) | `/auto` | Normally, you don't need to modify it unless you have special needs. |
-| User Agent | String | A [valid user agent](https://docs.rainmeter.net/manual/measures/webparser/#UserAgent) | `Rainmeter WebParser plugin` | Normally, you don't need to modify it unless you have special needs. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `URL` | URL | String | A valid RSS feed URL | (Non-fixed value) | This URL must be an RSS feed that complies with RSS standards and displays at least 15 titles at once. |
+| `Title` | URL Title | String | Any text | (Non-fixed value) | You can customize the title of this skin. |
+| `MoreHeaders` | Grab more Titles | Integer | 0/1 | (Non-fixed value) | If this RSS feed can display 30 or more titles at once, you can turn on it. |
+| `Format` | "Link-at-First" Format | Integer | 0/1 | (Non-fixed value) | If this RSS feed provides entries in a format with links first and titles last, please turn on it, otherwise an exception will occur. |
+| `CodePage` | Code Page | String | Any [valid code page identifier](https://learn.microsoft.com/en-us/windows/win32/intl/code-page-identifiers) | Usually `65001` | Normally, you don't need to modify it unless it's garbled. |
+| `ProxyServer` | Proxy Server | String | A [valid proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer) | `/auto` | Normally, you don't need to modify it unless you have special needs. |
+| `UserAgent` | User Agent | String | A [valid user agent](https://docs.rainmeter.net/manual/measures/webparser/#UserAgent) | `Rainmeter WebParser plugin` | Normally, you don't need to modify it unless you have special needs. |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Search_0.png">
@@ -418,13 +420,13 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Width | Integer | [2,16] | 4 | The custom width of this skin. | 
-| Enable "Quick Resize" | Integer | 0/1 | 1 | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style. |
-| Search Engine | Selection | `0` - Baidu<br>`1` - Google<br>`2` - Microsoft Bing<br>`3` - Wikipedia<br>`4` - Yahoo!<br>`5` - Yandex | `1` | Choose a search engine that you commonly use. |
-| Hotkey | String | A valid key combination | `Crtl Alt /` | Separate the two keys with a space. If you do not need to use it, leave it blank. |
-| Cylindrical | Integer | 0/1 | 0 | If enabled, the skin's appearance will become cylindrical. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `PW` | Width | Integer | [2,16] | 4 | The custom width of this skin. | 
+| `QuickResize` | Enable "Quick Resizing" | Integer | 0/1 | 1 | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style. |
+| `ScEg` | Search Engine | Selection | `0` - Baidu<br>`1` - Google<br>`2` - Microsoft Bing<br>`3` - Wikipedia<br>`4` - Yahoo!<br>`5` - Yandex | `1` | Choose a search engine that you commonly use. |
+| `HotKey` | Hotkey | String | A valid key combination | `Crtl Alt /` | Separate the two keys with a space. If you do not need to use it, leave it blank. |
+| `Cylindrical` | Cylindrical | Integer | 0/1 | 0 | If enabled, the skin's appearance will become cylindrical. |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Start_0.png">
@@ -456,14 +458,14 @@ Only available in "Customizable Size" style: Drag <picture><source media="(prefe
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Width | Integer | [2,16] | 4 | The custom width of this skin in "Customizable Size" style. |
-| Height | Integer | [2,16] | 2 | The custom height of this skin in "Customizable Size" style. |
-| Enable "Quick Resize" | Integer | 0/1 | 1 | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style. |
-| Icon Style | Selection | `11` - Windows 11<br>`8/10` - Windows 8/10<br>`7` - Windows 7<br>`0` - Custom Image | `#Sy.Vr#` | The first three icons will be colored according to the Accent Color. If you select "Custom Image", you must select a valid image. |
-| Custom Image | String | The path of any image | `#@#Image\Null.png` | It only works when the "Icon Style" is "Custom Image". |
-| Fill entire panel with image | Integer | 0/1 | 0 | If enabled, the image fills the entire skin. It only works when the "Icon Style" is "Custom Image". |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `SPW` | Width | Integer | [2,16] | 4 | The custom width of this skin in "Customizable Size" style. |
+| `SPH` | Height | Integer | [2,16] | 2 | The custom height of this skin in "Customizable Size" style. |
+| `QuickResize` | Enable "Quick Resizing" | Integer | 0/1 | 1 | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style. |
+| `IconStyle` | Icon Style | Selection | `11` - Windows 11<br>`8/10` - Windows 8/10<br>`7` - Windows 7<br>`0` - Custom Image | `#Sy.Vr#` | The first three icons will be colored according to the Accent Color. If you select "Custom Image", you must select a valid image. |
+| `CstmIm` | Custom Image | String | The path of any image | `#@#Image\Null.png` | It only works when the "Icon Style" is "Custom Image". |
+| `FEPWI` | Fill entire panel with image | Integer | 0/1 | 0 | If enabled, the image fills the entire skin. It only works when the "Icon Style" is "Custom Image". |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/StickyNotes_0.png">
@@ -591,14 +593,14 @@ Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, ad
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Width | Integer | [2,16] | 4 | The custom width of this skin. |
-| Height | Integer | [2,16] | 4 | The custom height of this skin. |
-| Color | Selection | `0` - Default<br>`1` - Yellow<br>`2` - Green<br>`3` - Pink<br>`4` - Purple<br>`5` - Blue<br>`6` - Gray<br>`7` - Charcoal | `0` | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/.github/images/QuantoFlx.Gadgets/Images/Misc/StickyNotes_0001.png). |
-| Font | String | Any font installed in your device | `#Ft.Fc.Gn#` | The set font only affects its content. |
-| String Align | Selection | `Left` - Left<br>`Center` - Center<br>`Right` - Right | `Left` | It's about the way the text is arranged. |
-| Hide Title | Integer | 0/1 | 0 | If enabled, its content will fill the entire skin. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `PW` | Width | Integer | [2,16] | 4 | The custom width of this skin. |
+| `PH` | Height | Integer | [2,16] | 4 | The custom height of this skin. |
+| `Color` | Color | Selection | `0` - Default<br>`1` - Yellow<br>`2` - Green<br>`3` - Pink<br>`4` - Purple<br>`5` - Blue<br>`6` - Gray<br>`7` - Charcoal | `0` | Comparison chart [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/.github/images/QuantoFlx.Gadgets/Images/Misc/StickyNotes_0001.png). |
+| `Ft.Fc.Cstm_Gn` | Font | String | Any font installed in your device | `#Ft.Fc.Gn#` | The set font only affects its content. |
+| `SrAl.Gn` | String Align | Selection | `Left` - Left<br>`Center` - Center<br>`Right` - Right | `Left` | It's about the way the text is arranged. |
+| `HideTitle` | Hide Title | Integer | 0/1 | 0 | If enabled, its content will fill the entire skin. |
 
 ## Other Related Configuration Files
 
@@ -642,10 +644,10 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Quantity | Integer | [1,8] | 3 | Defines the capacity of this skin. This will determine the size of it. |
-| Title | String | Any text | `#Tm.To_Do_List#` | You can customize the title of this skin. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `Quantity` | Quantity | Integer | [1,8] | 3 | Defines the capacity of this skin. This will determine the size of it. |
+| `Title` | Title | String | Any text | `#Tm.To_Do_List#` | You can customize the title of this skin. |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Weather_0.png">
@@ -682,13 +684,13 @@ Place the cursor over the weather icon to see detailed weather conditions for no
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Location Name | String | Any city or region | `#Dv.LocationName#` | When you change the location, you will be prompted whether to automatically obtain the latitude and longitude. |
-| Latitude & Longitude | Floating-Point Number | [-90,90] / [-180,180] | `#Dv.Latitude#` `#Dv.Longitude#` | You can directly enter the latitude and longitude. [This website](https://www.latlong.net/) may be helpful to you. |
-| Icon Pack | String | The local path of a vaild "Weather Icon Pack" | `#Pk@#Image\Weather` | [Read it](#custom-weather-icon-pack) to learn how to make a custom weather icon pack. |
-| Update Rate | Integer | [3600,7200] | 3600 | This option determines how often the data will be updated. |
-| Proxy Server | String | A [valid proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer) | `/auto` | Normally, you don't need to modify it unless you have special needs. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `LocationName` | Location Name | String | Any city or region | `#Dv.LocationName#` | When you change the location, you will be prompted whether to automatically obtain the latitude and longitude. |
+| `Latitude`<br>`Longitude` | Latitude & Longitude | Floating-Point Number | [-90,90] / [-180,180] | `#Dv.Latitude#` `#Dv.Longitude#` | You can directly enter the latitude and longitude. [This website](https://www.latlong.net/) may be helpful to you. |
+| `IconPack` | Icon Pack | String | The local path of a vaild "Weather Icon Pack" | `#Pk@#Image\Weather` | [Read it](#custom-weather-icon-pack) to learn how to make a custom weather icon pack. |
+| `UpdateRate` | Update Rate | Integer | [3600,7200] | 3600 | This option determines how often the data will be updated. |
+| `ProxyServer` | Proxy Server | String | A [valid proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer) | `/auto` | Normally, you don't need to modify it unless you have special needs. |
 
 ## Weather - Daily/Hourly/Today
 
@@ -709,9 +711,9 @@ The 8x4 skin can display line graphs for multiple parameters.
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Icon Pack | String | The local path of a vaild "Weather Icon Pack" | `#Pk@#Image\Weather` | [Read it](#custom-weather-icon-pack) to learn how to make a custom weather icon pack. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `IconPack` | Icon Pack | String | The local path of a vaild "Weather Icon Pack" | `#Pk@#Image\Weather` | [Read it](#custom-weather-icon-pack) to learn how to make a custom weather icon pack. |
 
 ## Custom Weather Icon Pack
 
@@ -778,7 +780,7 @@ For 8x4 style: Move the cursor over any anchor point on the map to see its local
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Location Name | String | Any city or region | `#Tm.US.New_York#` `#Tm.GB.London#` `#Tm.JP.Tokyo#` | You can customize these location names. |
-| Time Zone | Integer | [-12,14] | -4, 1, 9 | This skin uses GMT to measure time. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `TmZn_0*.Nme` | Location Name | String | Any city or region | `#Tm.US.New_York#` `#Tm.GB.London#` `#Tm.JP.Tokyo#` | You can customize these location names. |
+| `TmZn_0*.Zne` | Time Zone | Integer | [-12,14] | -4, 1, 9 | This skin uses GMT to measure time. |
