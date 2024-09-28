@@ -45,11 +45,11 @@ There are four sizes of shortcut: 1x1, 2x2, 4x1, and 4x2. Click to open its targ
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Scaling | Floating-Point Number | [1,16] | 1 | It only works in 2x2 and 4x2 sizes. |
-| Belongs to Group... | Selection | `00` `01` `02` `03` `04` `05` `06` `07` `08` `09` `10` `11` `12` `13` `14` `15` `16` | `00` | See [this](#Shortcut-Group-and-Auto-Hide-Function) for the purpose of this option. When the setting value is `00`, this shortcut does not belong to any group. |
-| Auto-Hide | Integer | 0/1 | 0 | See [this](#Shortcut-Group-and-Auto-Hide-Function) for the purpose of this option. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `Sz` | Scaling | Floating-Point Number | [1,16] | 1 | It only works in 2x2 and 4x2 sizes. |
+| `StctGp` | Belongs to Group... | Selection | `00` `01` `02` `03` `04` `05` `06` `07` `08` `09` `10` `11` `12` `13` `14` `15` `16` | `00` | See [this](#Shortcut-Group-and-Auto-Hide-Function) for the purpose of this option. When the setting value is `00`, this shortcut does not belong to any group. |
+| `AutoHide` | Auto-Hide | Integer | 0/1 | 0 | See [this](#Shortcut-Group-and-Auto-Hide-Function) for the purpose of this option. |
 
 ### Modifiable Internal Variables
 
@@ -107,11 +107,11 @@ Just like the "Folder" icon on the phone, click to show or hide multiple shortcu
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Choose an icon | Action | - | - | This will **only** affect the appearance of this skin **without** affecting the selected shortcut. |
-| Width & Height | Integer | [2,16] | 2, 2 | The custom width and height of this skin in "Customizable Size" style. |
-| Enable "Quick Resize" | Integer | 0/1 | 1 | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `Im.**_Cl`<br>`Im.**_Mn` | Choose an icon | Action | - | - | This will **only** affect the appearance of this skin **without** affecting the selected shortcut. |
+| `CW`<br>`CH` | Width & Height | Integer | [2,16] | 2, 2 | The custom width and height of this skin in "Customizable Size" style. |
+| `QuickResize` | Enable "Quick Resizing" | Integer | 0/1 | 1 | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style. |
 
 ## Prepare Shortcuts
 
