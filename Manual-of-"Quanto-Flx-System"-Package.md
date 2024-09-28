@@ -343,19 +343,19 @@ Click the icon to perform a specific action, such as opening the Task Manager.
 
 ### CPU
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Index of CPU | Integer | [0,7] | 0 | Normally, you *don't need to modify* it unless the skin is abnormal. |
-| Data from Resource Monitor | Integer | 0/1 | 1 | For *Windows 8 or newer system users*, enabling this feature can improve the accuracy of this skin for CPU usage. This feature is *not available in Windows 7*. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `SkinIndex` | Index of CPU | Integer | [0,7] | 0 | Normally, you *don't need to modify* it unless the skin is abnormal. |
+| `UsageMon` | Data from Resource Monitor | Integer | 0/1 | 1 | For *Windows 8 or newer system users*, enabling this feature can improve the accuracy of this skin for CPU usage. This feature is *not available in Windows 7*. |
 
 ### Network
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| ID of Wireless Interface Adapter | Integer | [0,15] | 0 | Normally, you *don't need to modify* it unless the skin is abnormal. |
-| Hide my IP Address | Integer | 0/1 | 1 | - |
-| Show "Ping" | Integer | 0/1 | 1 | - |
-| Ping to... | String | A website | `www.bing.com` | - |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `WiFiIntfID` | ID of Wireless Interface Adapter | Integer | [0,15] | 0 | Normally, you *don't need to modify* it unless the skin is abnormal. |
+| `HideIP` | Hide my IP Address | Integer | 0/1 | 1 | - |
+| `ShowPing` | Show "Ping" | Integer | 0/1 | 1 | - |
+| `PingAddress` | Ping to... | String | A website | `www.bing.com` | - |
 
 ## "Skin Settings" Configuration File (Advanced)
 
@@ -487,13 +487,13 @@ Displays the current CPU usage for each processor.
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Index of CPU | Integer | [0,7] | 0 | Normally, you *don't need to modify* it unless the skin is abnormal. |
-| Data from Resource Monitor | Integer | 0/1 | 1 | For *Windows 8 or newer system users*, enabling this feature can improve the accuracy of this skin for CPU usage. This feature is *not available in Windows 7*. |
-| Show "Temperature" | Integer | 0/1 | 1 | - |
-| Show "Clock" | Integer | 0/1 | 1 | - |
-| Show Line Charts | Integer | 0/1 | 1 | - |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `SkinIndex` | Index of CPU | Integer | [0,7] | 0 | Normally, you *don't need to modify* it unless the skin is abnormal. |
+| `UsageMon` | Data from Resource Monitor | Integer | 0/1 | 1 | For *Windows 8 or newer system users*, enabling this feature can improve the accuracy of this skin for CPU usage. This feature is *not available in Windows 7*. |
+| `Temp.Show` | Show "Temperature" | Integer | 0/1 | 1 | - |
+| `Clock.Show` | Show "Clock" | Integer | 0/1 | 1 | - |
+| `Histo.Show` | Show Line Charts | Integer | 0/1 | 1 | - |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/RecycleBin_0.png">
@@ -531,14 +531,13 @@ Only available in "Customizable Size" style: Drag <picture><source media="(prefe
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Width | Integer | [2,16] | 4 | The custom width of this skin in "Customizable Size" style. |
-| Height | Integer | [2,16] | 2 | The custom height of this skin in "Customizable Size" style. |
-| Enable "Quick Resize" | Integer | 0/1 | 1 | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style. |
-| Icon Style | Selection | `0` - Default<br>`1` - Monochrome<br>`2` - Custom  | `0` | - |
-| Custom Icon (Empty) | String | The path of a local image | `#Pk@#Image\RecycleBin_0.png` | This option is only effective when "Icon style" is "Custom". |
-| Custom Icon (Full) | String | The path of a local image | `#Pk@#Image\RecycleBin_1.png` | This option is only effective when "Icon style" is "Custom". |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `SPW` | Width | Integer | [2,16] | 4 | The custom width of this skin in "Customizable Size" style. |
+| `SPH` | Height | Integer | [2,16] | 2 | The custom height of this skin in "Customizable Size" style. |
+| `QuickResize` | Enable "Quick Resizing" | Integer | 0/1 | 1 | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style. |
+| `CstmIm_0` | Custom Icon (Empty) | String | The path of a local image | `#Pk@#Image\RecycleBin_0.png` | This option is only effective when "Icon style" is "Custom". |
+| `CstmIm_1` | Custom Icon (Full) | String | The path of a local image | `#Pk@#Image\RecycleBin_1.png` | This option is only effective when "Icon style" is "Custom". |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/ScreenBrightness_0.png">
@@ -586,9 +585,9 @@ Displays the processes that use the highest resources.
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Quantity | Integer | [1,6] | 6 | Defines the capacity of this skin. This will determine the size of it. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `Quantity` | Quantity | Integer | [1,6] | 6 | Defines the capacity of this skin. This will determine the size of it. |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/Volume_0.png">
@@ -620,7 +619,7 @@ Only available in "Customizable Size" style: Drag <picture><source media="(prefe
 | Combination | 🟢 |
 | Opacity | 🟢 |
 
-| Option | Type | Possible Values | Default | Description |
-|-|-|-|-|-|
-| Quantity | Integer | [0,6] | 6 | Defines the capacity of this skin. This will determine the size of it. |
-| Dynamic Quantity | Integer | 0/1 | 0 | If enabled, this skin will change its size based on the quantity of active applications. This feature *will always* override the existing set quantity. |
+| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
+|-|-|-|-|-|-|
+| `Quantity` | Quantity | Integer | [0,6] | 6 | Defines the capacity of this skin. This will determine the size of it. |
+| `AutoQ` | Dynamic Quantity | Integer | 0/1 | 0 | If enabled, this skin will change its size based on the quantity of active applications. This feature *will always* override the existing set quantity. |
