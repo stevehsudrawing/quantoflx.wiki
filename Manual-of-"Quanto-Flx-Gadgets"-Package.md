@@ -318,6 +318,8 @@ When the cursor is moved over it, the skin's appearance will change and some but
 | `Plugin` | Plugin | Selection | `NowPlaying`<br>`WebNowPlaying` | `NowPlaying` | This relates to how this skin works. See "Recommended Settings" below for details. |
 | `PlayerName` | Player Name | Selection | `AIMP`<br>`CAD`<br>`iTunes`<br>`Spotify`<br>`Winamp`<br>`WMP`<br>`WLM` | `WMP` | This relates to how this skin works. See "Recommended Settings" below for details. It only works when the "Plugin" is `NowPlaying`. |
 | `PlayerPath` | Player Path | String | A local path | `%ProgramFiles(x86)%\Windows Media Player\wmplayer.exe` | This option determines the executable program that opens when "Open" is clicked. |
+| `AutoGdnt` | Auto gradient background | Integer | 0/1 | 0 | When this feature is enabled, when a cover is read, the color scheme of this skin will be overwritten based on the color of the cover. |
+| `AutoGdntTme` | Preferred color | Selection | `0` - Light<br>`1` - Dark<br>`2` - Simple Light<br>`3` - Simple Dark | `1` | When the previous option is enabled, this option determines the color scheme used by this skin. |
 
 ### Recommended Settings
 
@@ -529,12 +531,12 @@ Insert the following code into the two ends of the text you want to modify its s
 | `@^D` | Tint the text to the color Bright Blue`rgb(85,85,255)`.   |
 | `@^E` | Tint the text to the color Bright Magenta`rgb(255,85,255)`.  |
 | `@^F` | Tint the text to the color White `rgb(255,255,255)`. |
-| `+-3` | Smaller text (6.5pt). |
-| `+-2` | Smaller text (7.6pt). |
-| `+-1` | Smaller text (8.6pt). |
-| `++1` | Larger text (11.85pt). |
-| `++2` | Larger text (13.7pt). |
-| `++3` | Larger text (16pt). |
+| `+-3` | Smaller text (6.2 pt). |
+| `+-2` | Smaller text (7.29 pt). |
+| `+-1` | Smaller text (8.55 pt). |
+| `++1` | Larger text (11.73 pt). |
+| `++2` | Larger text (13.7 pt). |
+| `++3` | Larger text (16 pt). |
 
 The following is a sample text and its rendering effect:
 
