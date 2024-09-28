@@ -80,6 +80,10 @@ Besides that, you can write custom Meters/Measures in the "Skin Settings" file.
 > These skins already include the following configuration files:
 >
 > - `#@#Config\Global.inc`
+>   - `#@#Config\Settings.inc`
+>   - `#@#Config\Language\en-us\Terms.inc`
+>   - `#@#Config\Language\#Lg#\Terms.inc`
+>   - `#@#Config\ColorScheme\#Cl.Sh#\Panel.inc`
 > - `#@#Config\GlobalConfig.inc`
 >   - `#CURRENTPATH#ContextMenu.inc`
 >   - `#@#Config\Style\Panel.inc`
@@ -99,6 +103,8 @@ Besides that, you can write custom Meters/Measures in the "Skin Settings" file.
 > | `#ROOTCONFIGPATH#` | Rainmeter Built-In Variable | Path to [Root config](https://docs.rainmeter.net/manual/skins/#Root). Here, it refers to the root directory of Quanto Flx. | `%USERPROFILE%\Documents\Rainmeter\Skins\QuantoFlx\` |
 > | `#@#` | Rainmeter Built-In Variable | Path to [`@Resources` folder](https://docs.rainmeter.net/manual/skins/resources-folder/). Here, it refers to the `@Resources` folder of Quanto Flx. | `#ROOTCONFIGPATH#@Resources` |
 > | `#Pk@#` | Quanto Flx Variable | Path to the `@` folder of the package. Here, it refers to the `@` folder of "Quanto Flx Miscellaneous". | `#ROOTCONFIGPATH#Package\QuantoFlx.Misc\@\` |
+> | `#Lg#` | Quanto Flx Variable | The language of Quanto Flx. | `en-us` |
+> | `#Cl.Sh#` | Quanto Flx Variable | The index of color scheme. | `0` |
 > | `#Lg.Pk#` | Quanto Flx Variable | The language of the package. | `en-us` |
 > | `#Sk.Nm#` | Quanto Flx Variable | Internel name of the skin. | `BlankPanel\01` |
 
@@ -324,11 +330,10 @@ Except for the following settings, other settings are consistent with [the skin 
 
 | Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
 |-|-|-|-|-|-|
-| `xxx` | Scaling | Floating-Point Number | [1,32] | 4 | - |
-| `xxx` | Color | String | Any RGB color | `255,255,255` | - |
-| `xxx` | Opacity | Floating-Point Number | [0,1] | 1 | - |
-| `xxx` | Crystal Effect | Integer | 0/1 | 1 | It is only effective when the "Intensity of Crystal Effect" in the Global Settings is non-zero. |
-| `xxx` | Aero Effect | Integer | 0/1 | 1 | It is only effective when the system you're running is Windows 7 and the "Blur Mode" in the Global Settings is "Aero". |
+| `Sc.Cstm` | Scaling | Floating-Point Number | [1,32] | 4 | - |
+| `Cl.Cstm` | Color | String | Any RGB color | `255,255,255` | - |
+| `CsEf` | Crystal Effect | Integer | 0/1 | 1 | It is only effective when the "Intensity of Crystal Effect" in the Global Settings is non-zero. |
+| `AeroEf` | Aero Effect | Integer | 0/1 | 1 | It is only effective when the system you're running is Windows 7 and the "Blur Mode" in the Global Settings is "Aero". |
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/TextOptions_0.png">
