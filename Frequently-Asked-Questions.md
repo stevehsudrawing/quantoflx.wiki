@@ -1,13 +1,47 @@
 # Content
-- [It fails to initialize Quanto Flx, and I can't even launch Rainmeter any more.](https://github.com/SteveHsuDrawing/quantoflx/wiki/Guide-for-New-Users#if-it-fails-to-initialize-the-default-layout)
-- [Skins appeared blurry on my computer screen.](https://github.com/SteveHsuDrawing/quantoflx/wiki/Guide-for-New-Users#if-the-rainmeter-skins-appear-blurry-on-your-device)
+
+## In this page
+
+- [It fails to initialize Quanto Flx, and I can't even launch Rainmeter any more.](#it-fails-to-initialize-quanto-flx-and-i-can-t-even-launch-rainmeter-any-more)
+- [Skins appeared blurry on my computer screen.](#skins-appeared-blurry-on-my-computer-screen)
 - [It seems that skins always flicker when Quanto Flx Manager is changing pages or when the skin is refreshed?](#it-seems-that-skins-always-flicker-when-quanto-flx-manager-is-changing-pages-or-when-the-skin-is-refreshed)
 - [Rainmeter crashed along with Quanto Flx after I did certain things.](#rainmeter-crashed-along-with-quanto-flx-after-i-did-certain-things)
 - [Quanto Flx slowed down my computer.](#quanto-flx-slowed-down-my-computer)
 - [I accidentally set a skin to be "click through", now I can't access it.](#i-accidentally-set-a-skin-to-be-click-through-now-i-cant-access-it)
-- [I can't control my music player with the "Media Control" skin.](https://github.com/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package#recommended-settings)
+- [I would like to report a problem to you.](#i-would-like-to-report-a-problem-to-you)
+
+## External
+
 - [Most of the skins of Quanto Flx System show abnormal parameters, they show 0 or just blank.](https://github.com/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-System%22-Package#before-you-use-them)
-- [I would like to report a problem to you.](https://github.com/SteveHsuDrawing/quantoflx/issues)
+- [I can't control my music player with the "Media Control" skin.](https://github.com/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package#recommended-settings)
+
+# It fails to initialize Quanto Flx, and I can't even launch Rainmeter any more.
+
+If Rainmeter ***becomes unresponsive for a long time or quits unexpectedly*** when the layout was applied, try *restarting Rainmeter* first.
+
+If you are ***unable to launch Rainmeter*** because the default layout is applied, *hold down Ctrl* while trying to open Rainmeter, which will cause Rainmeter to use the safe layout. Then start Rainmeter Manager, open the "Layouts" page and try to load the `QuantoFlx` layout.
+
+If you really ***can't load the `QuantoFlx` layout***, please launch Rainmeter as above, start Rainmeter Manager, open the "Skin" page, load the `QuantoFlx\Package\~!Settings\Main\Main.ini` skin, and add skins through Quanto Flx Manager. When adding skins, be careful about which skins will cause your Rainmeter to stop working. If you find such a skin, please mention it in [Issues](https://github.com/SteveHsuDrawing/quantoflx/issues) immediately.
+
+# Skins appeared blurry on my computer screen.
+
+<div align="center"><img width="750" alt="High DPI Sample" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Wiki/Frequently-Asked-Questions/0000.png"></div>
+
+This is because Rainmeter will be forcibly enlarged on high DPI screens. Please follow the steps below to turn off the forced enlargement feature:
+
+1. Find the executable program/shortcut of Rainmeter.
+
+2. Right-click it, and select "Properties".
+
+3. Select "Compatibility" page.
+
+4.1. For Windows 10/11 users: click "Change High DPI Settings", check "Override high DPI scaling behavior", and change "Scaling performed by" to "Application".
+
+4.2. For Windows 7/8/8.1 users: check "Disable display scaling on high DPI settings".
+
+4. Confirm all and restart Rainmeter process.
+
+Quanto Flx provides "Scaling" function in the "Appearance - 2" page of "Global Settings", where you can set it to an appropriate size.
 
 # It seems that skins always flicker when Quanto Flx Manager is changing pages or when the skin is refreshed?
 
@@ -47,3 +81,9 @@ Some skins take up a lot of system resources, such as "visualizer" and some syst
 # I accidentally set a skin to be "click through", now I can't access it.
 
 Press and hold Ctrl and right-click it, then uncheck that option (Settings -> Click Through).
+
+# I would like to report a problem to you.
+
+Got a question that's not covered in this wiki? Feel free to ask in [Issues](https://github.com/SteveHsuDrawing/quantoflx/issues) or send your question to [the email address of Quanto Series](mailto://quantoseries@outlook.com).
+
+Please note that your questions may not be responded to in a timely manner, so please be patient.
