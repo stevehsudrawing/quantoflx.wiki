@@ -1,8 +1,6 @@
 # Content
 
 - [Install Rainmeter & Quanto Flx](#install-rainmeter--quanto-flx)
-  - [If it fails to initialize the default layout](#if-it-fails-to-initialize-the-default-layout)
-  - [If the Rainmeter skins appear blurry on your device](#if-the-rainmeter-skins-appear-blurry-on-your-device)
 - [Use Quanto Flx](#use-quanto-flx)
   - [Skins](#skins)
   - [Skin Settings](#skin-settings)
@@ -15,53 +13,32 @@
 # Install Rainmeter & Quanto Flx
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/f6ba712f-def5-4076-a59b-11e565165581">
- <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/user-attachments/assets/f6ba712f-def5-4076-a59b-11e565165581">
- <img alt="Rainmeter Icon" src="https://github.com/user-attachments/assets/f6ba712f-def5-4076-a59b-11e565165581" align="right" width="64" height="64">
+ <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0000.png">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0000.png">
+ <img alt="Rainmeter Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0000.png" align="right" width="64">
 </picture>
 
 1. Go to [Rainmeter Offcial Website](https://rainmeter.net), then click "Download". Follow the instructions to install.
 
-2. Back here and [download the latest release](/SteveHsuDrawing/quantoflx/releases).
+2. Back here and [download the latest release](https://github.com/SteveHsuDrawing/quantoflx/releases).
 
 3. Run it, and click "Install". Follow the wizard to initialize Quanto Flx.
 
-## If it fails to initialize the default layout
-
-If Rainmeter ***becomes unresponsive for a long time or quits unexpectedly*** when the layout was applied, try *restarting Rainmeter* first.
-
-If you are ***unable to launch Rainmeter*** because the default layout is applied, *hold down Ctrl* while trying to open Rainmeter, which will cause Rainmeter to use the safe layout. Then start Rainmeter Manager, open the "Layouts" page and try to load the `QuantoFlx` layout.
-
-If you really ***can't load the `QuantoFlx` layout***, please launch Rainmeter as above, start Rainmeter Manager, open the "Skin" page, load the `QuantoFlx\Package\~!Settings\Main\Main.ini` skin, and add skins through Quanto Flx Manager. When adding skins, be careful about which skins will cause your Rainmeter to stop working. If you find such a skin, please mention it in [Issues](/SteveHsuDrawing/quantoflx/issues) immediately.
-
-## If the Rainmeter skins appear blurry on your device
-
-<div align="center"><img width="750" alt="High DPI Sample" src="https://github.com/user-attachments/assets/e96f5d1d-fcd6-490d-8110-ce808c43086e"></div>
-
-This is because Rainmeter will be forcibly enlarged on high DPI screens. Please follow the steps below to turn off the forced enlargement feature:
-
-1. Find the executable program/shortcut of Rainmeter.
-
-2. Right-click it, and select "Properties".
-
-3. Select "Compatibility" page.
-
-4.1. For Windows 10/11 users: click "Change High DPI Settings", check "Override high DPI scaling behavior", and change "Scaling performed by" to "Application".
-
-4.2. For Windows 7/8/8.1 users: check "Disable display scaling on high DPI settings".
-
-4. Confirm all and restart Rainmeter process.
-
-Quanto Flx provides "Scaling" function in the "Appearance - 2" page of "Global Settings", where you can set it to an appropriate size.
+> During the installation process, you may encounter the following problems:
+>
+> - [It fails to initialize Quanto Flx, and I can't even launch Rainmeter any more.](https://github.com/SteveHsuDrawing/quantoflx/wiki/Frequently-Asked-Questions#it-fails-to-initialize-quanto-flx-and-i-cant-even-launch-rainmeter-any-more)
+> - [Skins appeared blurry on my computer screen.](https://github.com/SteveHsuDrawing/quantoflx/wiki/Frequently-Asked-Questions#skins-appeared-blurry-on-my-computer-screen)
+>
+> Click on the hyperlink above to view the solution.
 
 # Use Quanto Flx
 
 ## Skins
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/74436945-249d-4a5f-b527-36966f24f725">
- <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/user-attachments/assets/999c1e17-153a-4945-9290-918231389517">
- <img alt="Demo" src="https://github.com/user-attachments/assets/74436945-249d-4a5f-b527-36966f24f725" align="right" width="304" height="304">
+ <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Sample_0.png">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Sample_1.png">
+ <img alt="Demo" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Sample_0.png" align="right" width="304">
 </picture>
 
 **Quanto Flx's "skin"** may have many forms, such as panels that follow a certain size and other components without background.
@@ -69,6 +46,8 @@ Quanto Flx provides "Scaling" function in the "Appearance - 2" page of "Global S
 When your cursor is pointing to a skin:
 
 Hold down the left button and drag to move it. To batch move skins, hold Ctrl+Alt to select skins on screen and drag.
+
+When the scroll bar appears, it means you can scroll through the content by scrolling the mouse wheel, either vertically or horizontally.
 
 Middle-click to switch its scale/style (if available). Many skins have alternative scales/styles.
 
@@ -87,9 +66,9 @@ Right-click to display the context menu. The context menu generally complements 
 ## Skin Settings
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/aa42051a-33e4-4142-b589-e698b7901482">
- <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/user-attachments/assets/e1184af0-af17-4645-9a03-c4601285cb00">
- <img alt="Skin Settings Demo" src="https://github.com/user-attachments/assets/aa42051a-33e4-4142-b589-e698b7901482" align="right" width="128" height="128">
+ <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/SkinSettings_0.png">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/SkinSettings_1.png">
+ <img alt="SkinSettings Demo" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/SkinSettings_0.png" align="right" width="128">
 </picture>
 
 Open **Skin Settings** to set various parameters of the skin. There are 3 common setting options:
@@ -103,9 +82,9 @@ Open **Skin Settings** to set various parameters of the skin. There are 3 common
 ## Quanto Flx Manager
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/823e8d7c-a0dd-4174-ade0-140aef1ec182">
- <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/user-attachments/assets/b7d58bfb-aad6-43cc-9b2b-29cac28e1750">
- <img alt="Quanto Flx Manager Demo" src="https://github.com/user-attachments/assets/823e8d7c-a0dd-4174-ade0-140aef1ec182" align="right" width="288" height="288">
+ <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/~!Settings/Images/Main_0.png">
+ <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/~!Settings/Images/Main_1.png">
+ <img alt="Quanto Flx Manager Demo" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/~!Settings/Images/Main_0.png" align="right" width="288">
 </picture>
 
 When you need to add skins, modify settings, or enable features, you can open the **Quanto Flx Manager**, which is the control center of Quanto Flx, through the context menu of every skin or by clicking the "gear" icon on the "Control Bar".
@@ -122,7 +101,7 @@ Some skins have multiple clones, click ">" to view them. The method for adding t
 
 ### Settings
 
-Not satisfied with the preset appearance provided? You can adjust them through **[Global Settings](/SteveHsuDrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions)**. Global settings provide you with settings for language, appearance, and some additional features, and **appearance settings** provide you with global color settings as well as pixel-level detail settings. It also provide some **additional automation features** and some **practical features**, such as touch screen mode, style clipboard, etc.
+Not satisfied with the preset appearance provided? You can adjust them through **[Global Settings](https://github.com/SteveHsuDrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions)**. Global settings provide you with settings for language, appearance, and some additional features, and **appearance settings** provide you with global color settings as well as pixel-level detail settings. It also provide some **additional automation features** and some **practical features**, such as touch screen mode, style clipboard, etc.
 
 Some packages may also provide **global settings for its skins**.
 
@@ -134,7 +113,7 @@ Worried about losing your settings due to Quanto Flx updates or other mishaps? *
 
 Please note that not all packages can restore all skin settings from an older backup. But despite it, Quanto Flx will provide you with **the function of "checking" the settings** file for manual comparison settings.
 
-[Learn more about it.](/SteveHsuDrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions#backup--restore-function)
+[Learn more about it.](https://github.com/SteveHsuDrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions#backup--restore-function)
 
 ## Something you should know
 
