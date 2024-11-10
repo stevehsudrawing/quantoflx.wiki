@@ -8,19 +8,22 @@
 
 # Where do you go?
 
-> ### [Home](https://github.com/stevehsudrawing/quantoflx/wiki)
+> ### [Home](/stevehsudrawing/quantoflx/wiki)
 
-> #### [Guides](https://github.com/stevehsudrawing/quantoflx/wiki/Guides)
-> - [For New Users](https://github.com/stevehsudrawing/quantoflx/wiki/Guide-for-New-Users)
-> - [For Quanto Original Users](https://github.com/stevehsudrawing/quantoflx/wiki/Guide-for-Quanto-Original-Users)
+> #### [Guides](/stevehsudrawing/quantoflx/wiki/Guides)
+> - [For New Users](/stevehsudrawing/quantoflx/wiki/Guide-for-New-Users)
+> - [For Quanto Original Users](/stevehsudrawing/quantoflx/wiki/Guide-for-Quanto-Original-Users)
+> - [Of Uninstalling Quanto Flx](/stevehsudrawing/quantoflx/wiki/Guide-of-Uninstalling-Quanto-Flx)
 
-> #### [Manuals](https://github.com/stevehsudrawing/quantoflx/wiki/Manuals)
-> - [Global Settings and Functions](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions)
-> - ["Quanto Flx Gadgets" Package](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package)
-> - ["Quanto Flx Miscellaneous" Package](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Miscellaneous%22-Package)
-> - ["Quanto Flx Shortcuts" Package](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Shortcuts%22-Package)
-> - ["Quanto Flx System" Package](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-System%22-Package)
+> #### [Manuals](/stevehsudrawing/quantoflx/wiki/Manuals)
+> - [Global Settings and Functions](/stevehsudrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions)
+> - ["Quanto Flx Gadgets" Package](/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package)
+> - ["Quanto Flx Miscellaneous" Package](/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Miscellaneous%22-Package)
+> - ["Quanto Flx Shortcuts" Package](/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Shortcuts%22-Package)
+> - ["Quanto Flx System" Package](/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-System%22-Package)
 
-> #### [Frequently Asked Questions (FAQ)](https://github.com/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions)
+> #### [Tips and Tricks](/stevehsudrawing/quantoflx/wiki/Tips-and-Tricks)
+
+> #### [Frequently Asked Questions (FAQ)](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions)
 
 > #### Documentation of QFPDS
