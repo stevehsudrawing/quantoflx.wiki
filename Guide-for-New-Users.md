@@ -34,9 +34,15 @@
 4. Follow the wizard to initialize Quanto Flx. Normally, you should see these:
 
 <div align="center">
-  <img width="400" alt="Quanto Flx Setup #1" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0002.png"> <img width="400" alt="Quanto Flx Setup #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0003.png"> <img width="400" alt="Quanto Flx Setup #3" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0004.png"> <img width="400" alt="Quanto Flx Setup #4" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0005.png"> <img width="400" alt="Quanto Flx Setup #5" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0006.png">
+  <img width="400" alt="Quanto Flx Setup #1" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0007.png">
+  <img width="400" alt="Quanto Flx Setup #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0002.png">
+  <img width="400" alt="Quanto Flx Setup #3" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0003.png">
+  <img width="400" alt="Quanto Flx Setup #4" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0004.png">
+  <img width="400" alt="Quanto Flx Setup #5" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0005.png">
+  <img width="400" alt="Quanto Flx Setup #6" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0006.png">
 </div>
 
+> [!TIP]
 > During the installation process, you may encounter the following problems:
 >
 > - [It fails to initialize Quanto Flx, and I can't even launch Rainmeter any more.](https://github.com/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#it-fails-to-initialize-quanto-flx-and-i-cant-even-launch-rainmeter-any-more)
