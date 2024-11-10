@@ -1,8 +1,11 @@
 # Content
 
+- Overview
+- Use "Combination" function to organize your layout
 - [Create a special shortcut](#create-a-special-shortcut)
   - [Create a shortcut to a website](#create-a-shortcut-to-a-website)
   - [Create a shortcut to a Modern/UWP/Windows 11 program](#create-a-shortcut-to-a-modernuwpwindows-11-program)
+- Use "Shortcut Group" function to conformity your shortcuts
 
 # Create a special shortcut
 
@@ -26,7 +29,7 @@ You can also click "Show advanced settings" to make further settings of this sho
 
 > It is recommended to install [Everything](https://www.voidtools.com/) before doing the following. This will help find the required files or folders faster.
 
-First, you need to be clear about which app you want to add a shortcut. This tutorial uses "Microsoft Copilot" as an example.
+First, you need to be clear about which app you want to add a shortcut. This tutorial uses "Microsoft Copilot" as an example. The necessary information for a shortcut is a name, a target, and an icon. This tutorial will explain how to find the latter two.
 
 Then, use File Explorer to one of the following folders:
 
@@ -40,11 +43,15 @@ You need to know how to open it via a Shell command. The command format to open 
 
 - `Shell:AppsFolder\(App internal name)!App`
 
-This will serve as the target of the shortcut. At this time, you can open Notepad and jot it down.
+Now that we know the internal name of this application, we can write a Shell command as follows:
+
+- `Shell:AppsFolder\Microsoft.Copilot_8wekyb3d8bbwe!App`
+
+This will serve as **the target** of the shortcut. At this time, you can open Notepad and jot it down.
 
 With [Everything](https://www.voidtools.com/), you can quickly find the app's icon from your device instead of having to look for it online. Open Everything and then select "Search" menu -> check "Match Path" and "Enable Regex" -> search `Microsoft.Copilot.*_8wekyb3d8bbwe` (Note `.*` in the middle of the search keyword), and you should be able to see the app's icon image from it.
 
-In general, images with a file name with `targetsize-256` are best used as shortcut icons. Right-click the icon image -> click "Open Path" -> copy the path. At this time, you can jot it down to the Notepad too.
+In general, images with a file name with `targetsize-256` are best used as shortcut icons. Right-click the **icon image** -> click "Open Path" -> copy the path. At this time, you can jot it down to the Notepad too.
 
 Now we've got everything in place. Go to Quanto Flx Manager -> "Quanto Flx Shortcuts" package -> "Customization" page, and click "+" button in the page -> choose "I want to completely customize a shortcut" in the Shortcut Wizard. Then: 
 
@@ -58,6 +65,6 @@ Now we've got everything in place. Go to Quanto Flx Manager -> "Quanto Flx Short
 
   - In a new window, go to the directory where the icon image just mentioned is located.
 
-  - Select the biggest image in the folder. In general, images with a file name with `targetsize-256` are best used as shortcut icons.
+  - Select the biggest icon image in the folder. In general, images with a file name with `targetsize-256` are best used as shortcut icons.
 
 You can also click "Show advanced settings" to make further settings of this shortcut. When you're done, click "Next" -> "Apply" to make a shortcut.
