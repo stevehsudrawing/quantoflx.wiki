@@ -1,5 +1,5 @@
 > [!NOTE]
-> This manual still has some imperfections (in ["Parameters & Variables" section](#Parameters--Variables)). If you have suggestions, you can [create an issue](https://github.com/SteveHsuDrawing/quantoflx/issues).
+> This manual still has some imperfections (in ["Parameters & Variables" section](#Parameters--Variables)). If you have suggestions, you can [create an issue](https://github.com/stevehsudrawing/quantoflx/issues).
 
 > [!TIP]
 > Use a widescreen device such as a computer or tablet for better readability.
@@ -49,13 +49,13 @@ If your device does not have a system monitoring software installed, please clic
 1. Open AIDA64, cilck "File" at menu and select "Preferences".
 
 <div align="center">
-	<img width="500" alt="Configuring AIDA64 #1" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Quanto-Flx-System-Package/0000.png">
+	<img width="500" alt="Configuring AIDA64 #1" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Quanto-Flx-System-Package/0000.png">
 </div>
 
 2. Down "Hardware Monitoring" category at the left menu, select "External Applications" page, check "Enable writing sensor values to Registry" at right. Check the [required entries](#Parameters--Variables) in the list.
 
 <div align="center">
-  <img width="500" alt="Configuring AIDA64 #2" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Quanto-Flx-System-Package/0001.png">
+  <img width="500" alt="Configuring AIDA64 #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Quanto-Flx-System-Package/0001.png">
 </div>
 
 3. Confirm all the dialog, and refresh these skins. Ensure that AIDA64 is running in the background.
@@ -71,29 +71,29 @@ If your device does not have a system monitoring software installed, please clic
 1. When you launch it for the first time, check "Sensors-only", then click "Start".
 
 <div align="center">
-  <img width="500" alt="Configuring HWiNFO #1" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Quanto-Flx-System-Package/0002.png">
+  <img width="500" alt="Configuring HWiNFO #1" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Quanto-Flx-System-Package/0002.png">
 </div>
 
 2. You will open Sensors Status. Click "Configure Sensors" below.
 
 <div align="center">
-  <img width="500" alt="Configuring HWiNFO #2" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Quanto-Flx-System-Package/0003.png">
+  <img width="500" alt="Configuring HWiNFO #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Quanto-Flx-System-Package/0003.png">
 </div>
 
 3. Click "Main Settings", and set up as shown below.
 
 <div align="center">
-  <img width="500" alt="Configuring HWiNFO #3" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Quanto-Flx-System-Package/0004.png">
+  <img width="500" alt="Configuring HWiNFO #3" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Quanto-Flx-System-Package/0004.png">
 </div>
 
 <div align="center">
-  <img width="500" alt="Configuring HWiNFO #4" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Quanto-Flx-System-Package/0005.png">
+  <img width="500" alt="Configuring HWiNFO #4" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Quanto-Flx-System-Package/0005.png">
 </div>
 
 4. Click "OK" to go back to Sensor Settings, then select "HWiNFO Gadget" at the top, and check "Enable reporting to Gadget" below.
 
 <div align="center">
-  <img width="500" alt="Configuring HWiNFO #5" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Quanto-Flx-System-Package/0006.png">
+  <img width="500" alt="Configuring HWiNFO #5" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Quanto-Flx-System-Package/0006.png">
 </div>
 
 5. Enable the [required entries](#Parameters--Variables) in the list. If you need to make an entry available:
@@ -221,6 +221,8 @@ Then, you need to pay attention to how this entry expresses the fan speed so you
 
 If you set `Expression` to `1`, you also need to set `MaxValue` (in `RPM`).
 
+You can customize the title of this skin by modifying `CustomName` variable.
+
 #### CPU
 
 Find these in your system monitoring software:
@@ -300,17 +302,17 @@ Then, you need to determine how the **total video memory** is calculated using t
 | `1` | Free Video Memory + Used Video Memory |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/SysMon_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/SysMon_1.png">
-  <img alt="SysMon Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/SysMon_0.png" align="right" width="32">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/SysMon_0.png">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/SysMon_1.png">
+  <img alt="SysMon Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/SysMon_0.png" align="right" width="32">
 </picture>
 
 # Generic System Monitoring Skins
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/SysMon_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/SysMon_1.png">
-  <img alt="SysMon Demo" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/SysMon_0.png" align="right" width="256">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/SysMon_0.png">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/SysMon_1.png">
+  <img alt="SysMon Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/SysMon_0.png" align="right" width="256">
 </picture>
 
 "Generic System Monitoring Skins" is a collective name for the following 11 skins:
@@ -464,17 +466,17 @@ DynamicVariables=1
 </details>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/CPUProcessors_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/CPUProcessors_1.png">
-  <img alt="CPUProcessors Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/CPUProcessors_0.png" align="right" width="32">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/CPUProcessors_0.png">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/CPUProcessors_1.png">
+  <img alt="CPUProcessors Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/CPUProcessors_0.png" align="right" width="32">
 </picture>
 
 # CPU Processors
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/CPUProcessors_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/CPUProcessors_1.png">
-  <img alt="CPUProcessors Demo" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/CPUProcessors_0.png" align="right" width="128">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/CPUProcessors_0.png">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/CPUProcessors_1.png">
+  <img alt="CPUProcessors Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/CPUProcessors_0.png" align="right" width="128">
 </picture>
 
 Displays the current CPU usage for each processor.
@@ -496,17 +498,17 @@ Displays the current CPU usage for each processor.
 | `Histo.Show` | Show Line Charts | Integer | 0/1 | 1 | - |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/RecycleBin_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/RecycleBin_1.png">
-  <img alt="RecycleBin Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/RecycleBin_0.png" align="right" width="32">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/RecycleBin_0.png">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/RecycleBin_1.png">
+  <img alt="RecycleBin Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/RecycleBin_0.png" align="right" width="32">
 </picture>
 
 # Recycle Bin
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/RecycleBin_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/RecycleBin_1.png">
-  <img alt="RecycleBin Demo" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/RecycleBin_0.png" align="right" width="64">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/RecycleBin_0.png">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/RecycleBin_1.png">
+  <img alt="RecycleBin Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/RecycleBin_0.png" align="right" width="64">
 </picture>
 
 Same as the "Recycle Bin" icon on the desktop.
@@ -515,7 +517,7 @@ Same as the "Recycle Bin" icon on the desktop.
 
 Click to open the Recycle Bin. Drag a file into this skin to move it to the Recycle Bin.
 
-Only available in "Customizable Size" style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
+Only available in "Customizable Size" style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
 
 ## Extra Context Menu
 
@@ -535,22 +537,22 @@ Only available in "Customizable Size" style: Drag <picture><source media="(prefe
 |-|-|-|-|-|-|
 | `SPW` | Width | Integer | [2,16] | 4 | The custom width of this skin in "Customizable Size" style. |
 | `SPH` | Height | Integer | [2,16] | 2 | The custom height of this skin in "Customizable Size" style. |
-| `QuickResize` | Enable "Quick Resizing" | Integer | 0/1 | 1 | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style. |
+| `QuickResize` | Enable "Quick Resizing" | Integer | 0/1 | 1 | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style. |
 | `CstmIm_0` | Custom Icon (Empty) | String | The path of a local image | `#Pk@#Image\RecycleBin_0.png` | This option is only effective when "Icon style" is "Custom". |
 | `CstmIm_1` | Custom Icon (Full) | String | The path of a local image | `#Pk@#Image\RecycleBin_1.png` | This option is only effective when "Icon style" is "Custom". |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/ScreenBrightness_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/ScreenBrightness_1.png">
-  <img alt="ScreenBrightness Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/ScreenBrightness_0.png" align="right" width="32">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/ScreenBrightness_0.png">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/ScreenBrightness_1.png">
+  <img alt="ScreenBrightness Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/ScreenBrightness_0.png" align="right" width="32">
 </picture>
 
 # Screen Brightness
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/ScreenBrightness_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/ScreenBrightness_1.png">
-  <img alt="ScreenBrightness Demo" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/ScreenBrightness_0.png" align="right" width="128">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/ScreenBrightness_0.png">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/ScreenBrightness_1.png">
+  <img alt="ScreenBrightness Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/ScreenBrightness_0.png" align="right" width="128">
 </picture>
 
 Option to adjust the brightness of the screen.
@@ -562,17 +564,17 @@ This skin is *only available* if your screen is able to adjust the brightness th
 Drag the slider or scroll the mouse wheel to adjust the screen brightness.
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/TopProcess_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/TopProcess_1.png">
-  <img alt="TopProcess Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/TopProcess_0.png" align="right" width="32">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/TopProcess_0.png">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/TopProcess_1.png">
+  <img alt="TopProcess Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/TopProcess_0.png" align="right" width="32">
 </picture>
 
 # Top Process
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/TopProcess_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/TopProcess_1.png">
-  <img alt="TopProcess Demo" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/TopProcess_0.png" align="right" width="128">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/TopProcess_0.png">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/TopProcess_1.png">
+  <img alt="TopProcess Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/TopProcess_0.png" align="right" width="128">
 </picture>
 
 Displays the processes that use the highest resources.
@@ -590,17 +592,17 @@ Displays the processes that use the highest resources.
 | `Quantity` | Quantity | Integer | [1,6] | 6 | Defines the capacity of this skin. This will determine the size of it. |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/Volume_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/Volume_1.png">
-  <img alt="Volume Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/Volume_0.png" align="right" width="32">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/Volume_0.png">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/Volume_1.png">
+  <img alt="Volume Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Icons/Volume_0.png" align="right" width="32">
 </picture>
 
 # Volume
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/Volume_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/Volume_1.png">
-  <img alt="Volume Demo" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/Volume_0.png" align="right" width="128">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/Volume_0.png">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/Volume_1.png">
+  <img alt="Volume Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.System/Images/Volume_0.png" align="right" width="128">
 </picture>
 
 Options to adjust the global volume or the volume of each app.
@@ -609,7 +611,7 @@ Options to adjust the global volume or the volume of each app.
 
 Drag the slider or scroll the mouse wheel to adjust the volume.
 
-Only available in "Customizable Size" style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
+Only available in "Customizable Size" style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
 
 ## Skin Settings
 
