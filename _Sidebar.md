@@ -1,24 +1,26 @@
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/user-attachments/assets/864432b8-441c-4baf-a28c-95719bb69c76">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://github.com/user-attachments/assets/144c8ad2-8c8c-4a8f-9934-3ec94411119f">
-  <img alt="Quanto Flx Icon" src="https://github.com/user-attachments/assets/864432b8-441c-4baf-a28c-95719bb69c76" align="right" width="24" height="48">
-</picture>
+<a href="https://github.com/stevehsudrawing/quantoflx/wiki">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QuantoFlx_0.png">
+    <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QuantoFlx_1.png">
+    <img alt="Quanto Flx Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QuantoFlx_0.png" align="right" width="24">
+  </picture>
+</a>
 
 # Where do you go?
 
-> ### [Home](/SteveHsuDrawing/quantoflx/wiki)
+> ### [Home](https://github.com/stevehsudrawing/quantoflx/wiki)
 
-> #### [Guides](/SteveHsuDrawing/quantoflx/wiki/Guides)
-> - [For New Users](/SteveHsuDrawing/quantoflx/wiki/Guide-for-New-Users)
-> - [For Quanto Original Users](/SteveHsuDrawing/quantoflx/wiki/Guide-for-Quanto-Original-Users)
+> #### [Guides](https://github.com/stevehsudrawing/quantoflx/wiki/Guides)
+> - [For New Users](https://github.com/stevehsudrawing/quantoflx/wiki/Guide-for-New-Users)
+> - [For Quanto Original Users](https://github.com/stevehsudrawing/quantoflx/wiki/Guide-for-Quanto-Original-Users)
 
-> #### [Manuals](/SteveHsuDrawing/quantoflx/wiki/Manuals)
-> - [Global Settings and Functions](/SteveHsuDrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions)
-> - ["Quanto Flx Gadgets" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package)
-> - ["Quanto Flx Miscellaneous" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Miscellaneous%22-Package)
-> - ["Quanto Flx Shortcuts" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Shortcuts%22-Package)
-> - ["Quanto Flx System" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-System%22-Package)
+> #### [Manuals](https://github.com/stevehsudrawing/quantoflx/wiki/Manuals)
+> - [Global Settings and Functions](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions)
+> - ["Quanto Flx Gadgets" Package](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package)
+> - ["Quanto Flx Miscellaneous" Package](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Miscellaneous%22-Package)
+> - ["Quanto Flx Shortcuts" Package](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Shortcuts%22-Package)
+> - ["Quanto Flx System" Package](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-System%22-Package)
 
-> #### [Frequently Asked Questions (FAQ)](/SteveHsuDrawing/quantoflx/wiki/Frequently-Asked-Questions)
+> #### [Frequently Asked Questions (FAQ)](https://github.com/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions)
 
 > #### Documentation of QFPDS
