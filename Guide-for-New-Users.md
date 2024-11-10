@@ -25,13 +25,16 @@
 3. Run it, and click "Install". Normally, you should see this:
 
 <div align="center">
-  <img width="500" alt="Install Package Setup" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0001.png">
+  <img width="400" alt="Install Package Setup" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0001.png">
 </div>
+
+> [!IMPORTANT]
+> Whether you want to do a fresh installation or upgrade from an older version, **"Apply included layout" must be checked** to enter the installation process without most exceptions.
 
 4. Follow the wizard to initialize Quanto Flx. Normally, you should see these:
 
 <div align="center">
-  <img width="300" alt="Quanto Flx Setup #1" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0002.png"> <img width="300" alt="Quanto Flx Setup #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0003.png"> <img width="300" alt="Quanto Flx Setup #3" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0004.png"> <img width="300" alt="Quanto Flx Setup #4" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0005.png"> <img width="300" alt="Quanto Flx Setup #5" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0006.png">
+  <img width="400" alt="Quanto Flx Setup #1" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0002.png"> <img width="400" alt="Quanto Flx Setup #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0003.png"> <img width="400" alt="Quanto Flx Setup #3" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0004.png"> <img width="400" alt="Quanto Flx Setup #4" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0005.png"> <img width="400" alt="Quanto Flx Setup #5" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0006.png">
 </div>
 
 > During the installation process, you may encounter the following problems:
