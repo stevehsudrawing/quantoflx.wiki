@@ -29,7 +29,9 @@
 </div>
 
 > [!IMPORTANT]
-> Whether you want to do a fresh installation or upgrade from an older version, **"Apply included layout" must be checked** to enter the installation process without most exceptions.
+> Quanto Flx needs to be adapted and optimized to your device, so system settings need to be calibrated at the beginning of the installation wizard. Therefore, whether you are installing Quanto Flx for the first time or upgrading from an older version, **"Apply included layouts" must be checked at this time**. If you skip it, the following problems may occur:
+>
+> - [The text in many input boxes in Quanto Flx is too small/large.](https://github.com/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#the-text-in-many-input-boxes-in-quanto-flx-is-too-smalllarge)
 
 4. Follow the wizard to initialize Quanto Flx. Normally, you should see these:
 
