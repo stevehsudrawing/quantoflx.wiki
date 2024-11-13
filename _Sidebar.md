@@ -13,6 +13,7 @@
 > #### [Guides](/stevehsudrawing/quantoflx/wiki/Guides)
 > - [For New Users](/stevehsudrawing/quantoflx/wiki/Guide-for-New-Users)
 > - [For Quanto Original Users](/stevehsudrawing/quantoflx/wiki/Guide-for-Quanto-Original-Users)
+> - [Of Upgrading Quanto Flx](/stevehsudrawing/quantoflx/wiki/Guide-of-Upgrading-Quanto-Flx)
 > - [Of Uninstalling Quanto Flx](/stevehsudrawing/quantoflx/wiki/Guide-of-Uninstalling-Quanto-Flx)
 
 > #### [Manuals](/stevehsudrawing/quantoflx/wiki/Manuals)
