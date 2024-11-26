@@ -6,7 +6,7 @@
 
 - **Unable to apply default layout after initializing Quanto Flx, or even launch Rainmeter**
 
-  In this case, what you need to do is to launch Rainmeter's Safe Layout (by holding down the "Crtl" key and opening Rainmeter) without having to uninstall Quanto Flx. Click [here](/SteveHsuDrawing/quantoflx/wiki/Guide-for-New-Users#if-it-fails-to-initialize-the-default-layout) to learn more.
+  In this case, what you need to do is to launch Rainmeter's Safe Layout (by holding down the "Crtl" key and opening Rainmeter) without having to uninstall Quanto Flx. Click [here](https://github.com/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#it-fails-to-initialize-quanto-flx-and-i-cant-even-launch-rainmeter-any-more) to learn more.
 
 # Before uninstalling
 
