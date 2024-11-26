@@ -2,12 +2,13 @@
 
 ## In this page
 
-- [It fails to initialize Quanto Flx, and I can't even launch Rainmeter any more.](#it-fails-to-initialize-quanto-flx-and-i-can-t-even-launch-rainmeter-any-more)
+- [It fails to initialize Quanto Flx, and I can't even launch Rainmeter any more.](#it-fails-to-initialize-quanto-flx-and-i-cant-even-launch-rainmeter-any-more)
 - [Skins appeared blurry on my computer screen.](#skins-appeared-blurry-on-my-computer-screen)
 - [It seems that skins always flicker when Quanto Flx Manager is changing pages or when the skin is refreshed?](#it-seems-that-skins-always-flicker-when-quanto-flx-manager-is-changing-pages-or-when-the-skin-is-refreshed)
-- [The text in many input boxes in Quanto Flx is too small/large.](#the-text-in-many-input-boxes-in-quanto-flx-is-too-small-large)
-- [When I use the Volume/Screen Brightness skin to adjust the volume/screen brightness of my device, the adjusted values are always inaccurate.](#when-i-use-the-volume-screen-brightness-skin-to-adjust-the-volume-screen-brightness-of-my-device-the-adjusted-values-are-always-inaccurate)
+- [The text in many input boxes in Quanto Flx is too small/large.](#the-text-in-many-input-boxes-in-quanto-flx-is-too-smalllarge)
+- [When I use the Volume/Screen Brightness skin to adjust the volume/screen brightness of my device, the adjusted values are always inaccurate.](#when-i-use-the-volumescreen-brightness-skin-to-adjust-the-volumescreen-brightness-of-my-device-the-adjusted-values-are-always-inaccurate)
 - [Rainmeter crashed along with Quanto Flx after I did certain things.](#rainmeter-crashed-along-with-quanto-flx-after-i-did-certain-things)
+- [Can I mix Quanto Flx with other Rainmeter skins or other desktop tools?](#can-i-mix-quanto-flx-with-other-rainmeter-skins-or-other-desktop-tools)
 - [Quanto Flx slowed down my computer.](#quanto-flx-slowed-down-my-computer)
 - [I accidentally set a skin to be "click through", now I can't access it.](#i-accidentally-set-a-skin-to-be-click-through-now-i-cant-access-it)
 - [I would like to report a problem to you.](#i-would-like-to-report-a-problem-to-you)
@@ -86,6 +87,10 @@ If you can't load the `@Backup` layout, please go to `%AppData%\Rainmeter\Layout
 In addition, you can also restore the skin settings manually. Go to `%UserProfile%\Documents\Rainmeter\Skins\QuantoFlx\Package\(The package to which the skin belongs)\@\Config`, copy the default settings (`INC` flie) of the problematic skin in `Default` folder, then paste and overwrite it to `SkinSettings` folder. Then you can try to restart Rainmeter.
 
 Afterwards, please mention the problem in [Issues](https://github.com/stevehsudrawing/quantoflx/issues) and describe what you did to make it stop working properly. This may be due to incorrect operation or defects in the skin itself.
+
+# Can I mix Quanto Flx with other Rainmeter skins or other desktop tools?
+
+Of course you can! We encourage free customization of the desktop.
 
 # Quanto Flx slowed down my computer.
 
