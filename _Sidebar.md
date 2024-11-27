@@ -27,4 +27,4 @@
 
 > #### [Frequently Asked Questions (FAQ)](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions)
 
-> #### Documentation of QFPDS
+> #### [Documentation of QFS](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-Home)
