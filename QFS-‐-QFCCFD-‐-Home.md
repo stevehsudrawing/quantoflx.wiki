@@ -24,7 +24,7 @@ The role of the **core configuration file of Quanto Flx** is to provide the nece
 			- 📝 [`SkinSettings.inc`]()
 			- 📝 [`Window.inc`]()
 			- 📝 [`Wizard.inc`]()
-		- 📝 [`Global.inc`]()
+		- 📝 [`Global.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Global.inc)
 		- 📝 [`GlobalConfig.inc`]()
 		- 📝 `Meta.inc`
 		- 📝 [`Settings.inc`]()
