@@ -1,3 +1,7 @@
+# Navigation
+
+[QFS](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-Home) ‐ QFCCFD ‐ Home
+
 # About Quanto Flx Core Configuration File Description (aka QFCCFD)
 
 The role of the **core configuration file of Quanto Flx** is to provide the necessary Styles and global variables for all skins in Quanto Flx so that their design remains consistent. These configurations are placed in the `@Resources` folder, and the correct skin writing method is required to successfully call them.
