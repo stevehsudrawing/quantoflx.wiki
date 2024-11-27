@@ -32,5 +32,5 @@
 > - [I can't control my music player with the "Media Control" skin.](/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package#recommended-settings)
 > - [Most of the skins of Quanto Flx System show abnormal parameters, they show 0 or just blank.](/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-System%22-Package#before-you-use-them)
 
-> ### Documentation of Quanto Flx Package Design Specifications (QFPDS)
+> ### [Documentation of Quanto Flx Specifications (QFS)](https://github.com/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-Home)
 > Learn about how to make a skin under Quanto Flx.
