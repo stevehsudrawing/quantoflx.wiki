@@ -6,6 +6,15 @@
 
 > This article only introduces what you might need when writing skins.
 
+- [Included Files](#included-files)
+- [Meter Styles](#meter-styles)
+	- [General](#general)
+		- [Usage](#usage)
+	- [Styles related to "Scrolling Content" function](#styles-related-to-scrolling-content-function)
+		- [Usage](#usage-1)
+	- [Styles related to "Quick Resize" function](#styles-related-to-quick-resize-function)
+		- [Usage](#usage-2)
+
 # Included Files
 
 - `#@#Config\BlurMode\#Bl.Gl.Md#\Panel.inc`
@@ -131,6 +140,9 @@ Op.Bg_Cstm=1
 | 🟩	| `St.Im.MvNxtPg.Hor.02`	| Image Style of Horizontal "Scroll to the Next Page" Button (2)	| 		| `Image`		| `St.Gp.MvBts \| St.Mi \| St.Bt.MvBts`		| -																		| `Mt.Bt.MvNxtPg.00`	| -			|
 
 ### Usage
+
+> [!CAUTION]
+> `St.PnSr` is not compatible with `St.PnQRsz_1`.
 
 If you want the content in the skin to be scrollable, you should first add the following variables to the current config:
 
@@ -339,7 +351,7 @@ MouseActionCursorName=SIZE_NS
 
 When the `AutoQ` variable is set to `1`, this *does not necessarily* mean that the quantity of displayed items will be consistent with the total quantity of items, and it may also indicate that this configuration does not require the "Quick Resizing" feature.
 
-If you really want the displayed item quantity to be consistent with the total quantity of items, then you should put the `DisQ` variable in the appropriate place (such as `#Pk@#Config\SkinSettings\#Sk.Nm#.inc`, so it can be set in the [skin settings](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Style-%5C-SkinSettings.inc)) and then add the following measure:
+If you really want the displayed item quantity to be consistent with the total quantity of items, then you should put the `DisQ` variable in the appropriate place (such as `#Pk@#Config\SkinSettings\SampleSkin.inc`, so it can be set in the [skin settings](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Style-%5C-SkinSettings.inc)) and then add the following measure:
 
 ```INI
 [Ms.AutoQ]
@@ -356,3 +368,32 @@ Disabled=1
 | 	| Style Name	| Friendly Name						| Description	| Suitable Meter Types	| Must be applied with ... Style before it	| Required Variables 	| Required Meters	| Required Measures	|
 |-------|---------------|-------------------------------------------------------|---------------|-----------------------|-----------------------------------------------|-----------------------|-----------------------|-----------------------|
 | 🟩	| `St.PnQRsz_1`	| "Panel adapted with 'Quick Resize' function" Style 	| 		| `Shape`		| `St.Pn` 					| -			| -			| -			|
+
+### Usage
+
+> [!CAUTION]
+> `St.PnQRsz_1` is not compatible with `St.PnSr`.
+
+First, add the following variable to `#Pk@#Config\SkinSettings\SampleSkin.inc`:
+
+```INI
+; Enable "Quick Resizing" function or not
+QRsz=1
+```
+
+Then add `St.PnQRsz_#QRsz#` to the end of the `Style` key of the `Mt.Pn` Meter, like this:
+
+```INI
+[Mt.Pn]
+Meter=Shape
+MeterStyle=St.Pn|St.PnQRsz_#QRsz#
+```
+
+Finally, add the following meter at the end of the config:
+
+```INI
+; "Quick Resizing" Function Entry
+[Mt.Rsz]
+Meter=Image
+MeterStyle=St.ZnCt|St.Mi|St.Rsz
+```
