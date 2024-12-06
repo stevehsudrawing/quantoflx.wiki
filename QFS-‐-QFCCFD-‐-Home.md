@@ -9,7 +9,7 @@ The role of the **core configuration file of Quanto Flx** is to provide the nece
 The different colored blocks represent:
 
 | 	| Description										|
-|-------|---------------------------------------------------------------------------------------|
+|-------|:--------------------------------------------------------------------------------------|
 | 🟨	| This is important and will be used frequently.					|
 | 🟩	| This item is optional.								|
 | 🟥	| This item needs to be used with caution, improper use may cause serious consequences.	|
