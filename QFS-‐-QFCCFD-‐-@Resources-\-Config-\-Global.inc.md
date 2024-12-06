@@ -4,6 +4,17 @@
 
 > This article only introduces what you might need when writing skins.
 
+- [Included Files](#included-files)
+- [Variables](#variables)
+	- [Constant Variables](#constant-variables)
+	- [Variables](#variables-1)
+- [Meter Styles](#meter-styles)
+	- [More details of `St.Ft.CmTxFm`: Quanto Flx Common Text Formats](#more-details-of-stftcmtxfm-quanto-flx-common-text-formats)
+	- [More details of `St.Bt.Gn`: Button Style, in response to one Hover Meter](#more-details-of-stbtgn-button-style-in-response-to-one-hover-meter)
+	- [More details of `St.Bt.Mt`: Button Style, in response to multiple Hover Meters in a Group](#more-details-of-stbtmt-button-style-in-response-to-multiple-hover-meters-in-a-group)
+	- [More details of `St.Bt.Sp`: Button Style for Shape Meters](#more-details-of-stbtsp-button-style-for-shape-meters)
+	- [More details of `St.Rsz`: The entry of "Quick Resizing"](#more-details-of-strsz-the-entry-of-quick-resizing)
+
 # Included Files
 
 - `#@#Config\Settings.inc`
@@ -28,9 +39,9 @@
 | 🟩	| `Tf_*_AMPM`		| AM/PM indicator used when `Tf` is `*`												| Typically, use nested variables (`[#Tf_[#Tf]_AMPM]`) to use it.													|
 | 🟩	| `Da.Sk`		| Disable stroke in `Shape` Meters												| This segment can be inserted in any `Shape` key in the `Shape` Meter to disable the default border of a shape.							|
 | 🟩	| `Da.Bg`		| Disable background in `Shape` Meters to make a blank shape									| It's usually used in restricted zone.																	|
-| 🟩	| `Fl.Cl.Bd`		| Fill in the color of borders, use for `Shape` Meters 										| -																					|
-| 🟩	| `Fl.Cl.Ob`		| Fill in the color of option background, use for `Shape` Meters 								| -																					|
-| 🟩	| `Fl.Cl.Hv`		| Fill in the color of hover background, use for `Shape` Meters 								| -																					|
+| 🟩	| `Fl.Cl.Bd`		| Shape Modifier: Fill in the color of borders			 								| -																					|
+| 🟩	| `Fl.Cl.Ob`		| Shape Modifier: Fill in the color of option background			 						| -																					|
+| 🟩	| `Fl.Cl.Hv`		| Shape Modifier: Fill in the color of hover background			 							| -																					|
 | 🟩	| `Cl.Cb.*`		| The color of the check box when the value is `*` 										| Typically, use nested variables (`[#Cl.Cb.[#AnyVariable]]`) to use it. The value of `AnyVariable` must be `-1`, `0`, or `1`.						|
 
 ## Variables
@@ -41,27 +52,27 @@
 
 # Meter Styles
 
-| 	| Style Name		| Friendly Name							| Suitable Meter Types	| Apply with ... Style	| Description																							|
-|-------|-------		|-------							|-------		|-------		|-------																							|
-| 🟨	| `St.ZnCt`		| Set `Mt.Zn` as a container					| (All Meter Type)	| - 			| In a `Panel` or `Window` type skin, all Meters except the Meters necessary for the panel appearance must have this Style applied.								|
-| 🟨	| `St.Ft`		| Global Font Style						| `String`		| -			| All `String` Meters need to apply this Style, otherwise the text will be displayed abnormally.												|
-| 🟨	| `St.Mi`		| Monochrome Icon Style						| `Image`		| -			| When using a monochrome icon, you must apply this Style so that the icon is tinted with the foreground color.											|
-| 🟩	| `St.ZnCt2`		| Set `Mt.Zn2` as a container					| (All Meter Type)	| - 			| -																								|
-| 🟩	| `St.ZnCt3`		| Set `Mt.Zn3` as a container					| (All Meter Type)	| - 			| -																								|
-| 🟩	| `St.ZnCt4`		| Set `Mt.Zn4` as a container					| (All Meter Type)	| - 			| -																								|
-| 🟩	| `St.Hv`		| Hover Style 							| (All Meter Type)	| - 			| Applying this Style makes the Meter hidden by default.																	|
-| 🟩	| `St.Rz`		| Restricted Zone Style						| (All Meter Type) 	| -	 		| Applying this Style will make it impossible for the skin to be dragged from this Meter.													|
-| 🟩	| `St.Sl`		| Protect text (Global Font) or Monochrome Icons from `Op.Fg`	| `String` and `Image`	| `St.Ft` or `St.Mi`	| -																								|
-| 🟩	| `St.Ft.Bd`		| Make the text (Global Font) Bolder				| `String`		| `St.Ft`		| -																								|
-| 🟩	| `St.Ft.Ww`		| Word warp							| `String` 		| `St.Ft` 		| -																								|
-| 🟩	| `St.Ft.Splk`		| Superlink Style						| `String` 		| `St.Ft` 		| -																								|
-| 🟩	| `St.Ft.Splk.Sl`	| Superlink Style, protecting text from `Op.Fg`			| `String` 		| `St.Ft` 		| -																								|
-| 🟩	| `St.Ft.CmTxFm`	| Quanto Flx Common Text Formats (QFCTF)			| `String` 		| `St.Ft` 		| Apply this Style to enable QFCTF. [Learn more about it](#more-details-of-stftcmtxfm-quanto-flx-common-text-formats).										|
-| 🟩	| `St.Bt.Gn`		| Button Style, in response to one Hover Meter 			| (All Meter Type)	| - 			| Apply this Style in response to a single hover Meter named `H#CURRENTSECTION#`. [Learn more about it](#more-details-of-stbtgn-button-style-in-response-to-one-hover-meter).			|
-| 🟩	| `St.Bt.Mt`		| Button Style, in response to multiple Hover Meters in a Group	| (All Meter Type)	| - 			| Apply this Style in response to a hover Meter group named `H#CURRENTSECTION#`. [Learn more about it](#more-details-of-stbtmt-button-style-in-response-to-multiple-hover-meters-in-a-group).	|
-| 🟩	| `St.Bt.Sp`		| Button Style for `Shape` Meters 				| `Shape`		| - 			| Apply this Style in response to a hover Shape in this section. [Learn more about it](#more-details-of-stbtsp-button-style-for-shape-meters).							|
-| 🟩	| `St.MOAHdCs`		| Makes the cursor conform to the style of the button logic	| (All Meter Type)	| - 			| Change the shape of the mouse to a hand shape when it passes over the Meter.															|
-| 🟩	| `St.Rsz`		| The entry of "Quick Resizing"					| `Image`		| `St.Mi`		| Change the properties of the `Image` Meter so that it becomes a Quick Resize portal. [Learn more about it](#more-details-of-strsz-the-entry-of-quick-resizing).				|
+| 	| Style Name		| Friendly Name							| Description																							| Suitable Meter Types	| Apply with ... Style	|
+|-------|-----------------------|---------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|-----------------------|
+| 🟨	| `St.ZnCt`		| Set `Mt.Zn` as `Container`					| In a `Panel` or `Window` type skin, all Meters except the Meters necessary for the panel appearance must have this Style applied.								| (All Meter Type)	| - 			|
+| 🟨	| `St.Ft`		| Global Font Style						| All `String` Meters need to apply this Style, otherwise the text will be displayed abnormally.												| `String`		| -			|
+| 🟨	| `St.Mi`		| Monochrome Icon Style						| When using a monochrome icon, you must apply this Style so that the icon is tinted with the foreground color.											| `Image`		| -			|
+| 🟩	| `St.ZnCt2`		| Set `Mt.Zn2` as `Container`					| -																								| (All Meter Type)	| - 			|
+| 🟩	| `St.ZnCt3`		| Set `Mt.Zn3` as `Container`					| -																								| (All Meter Type)	| - 			|
+| 🟩	| `St.ZnCt4`		| Set `Mt.Zn4` as `Container`					| -																								| (All Meter Type)	| - 			|
+| 🟩	| `St.Hv`		| Hover Style 							| Applying this Style makes the Meter hidden by default.																	| (All Meter Type)	| - 			|
+| 🟩	| `St.Rz`		| Restricted Zone Style						| Applying this Style will make it impossible for the skin to be dragged from this Meter.													| (All Meter Type) 	| -	 		|
+| 🟩	| `St.Sl`		| Protect text (Global Font) or Monochrome Icons from `Op.Fg`	| -																								| `String` and `Image`	| `St.Ft` or `St.Mi`	|
+| 🟩	| `St.Ft.Bd`		| Make the text (Global Font) Bolder				| -																								| `String`		| `St.Ft`		|
+| 🟩	| `St.Ft.Ww`		| Word warp							| -																								| `String` 		| `St.Ft` 		|
+| 🟩	| `St.Ft.Splk`		| Superlink Style						| -																								| `String` 		| `St.Ft` 		|
+| 🟩	| `St.Ft.Splk.Sl`	| Superlink Style, protecting text from `Op.Fg`			| -																								| `String` 		| `St.Ft` 		|
+| 🟩	| `St.Ft.CmTxFm`	| Quanto Flx Common Text Formats (QFCTF)			| Apply this Style to enable QFCTF. [Learn more about it](#more-details-of-stftcmtxfm-quanto-flx-common-text-formats).										| `String` 		| `St.Ft` 		|
+| 🟩	| `St.Bt.Gn`		| Button Style, in response to one Hover Meter 			| Apply this Style in response to a single hover Meter named `H#CURRENTSECTION#`. [Learn more about it](#more-details-of-stbtgn-button-style-in-response-to-one-hover-meter).			| (All Meter Type)	| - 			|
+| 🟩	| `St.Bt.Mt`		| Button Style, in response to multiple Hover Meters in a Group	| Apply this Style in response to a hover Meter group named `H#CURRENTSECTION#`. [Learn more about it](#more-details-of-stbtmt-button-style-in-response-to-multiple-hover-meters-in-a-group).	| (All Meter Type)	| - 			|
+| 🟩	| `St.Bt.Sp`		| Button Style for `Shape` Meters 				| Apply this Style in response to a hover Shape in this section. [Learn more about it](#more-details-of-stbtsp-button-style-for-shape-meters).							| `Shape`		| - 			|
+| 🟩	| `St.MOAHdCs`		| Makes the cursor conform to the style of the button logic	| Change the shape of the mouse to a hand shape when it passes over the Meter.															| (All Meter Type)	| - 			|
+| 🟩	| `St.Rsz`		| The entry of "Quick Resizing"					| Change the properties of the `Image` Meter so that it becomes a Quick Resize portal. [Learn more about it](#more-details-of-strsz-the-entry-of-quick-resizing).				| `Image`		| `St.Mi`		|
 
 ## More details of `St.Ft.CmTxFm`: Quanto Flx Common Text Formats
 
@@ -78,22 +89,22 @@ Insert the following code into the two ends of the text you want to modify its s
 | ` `` `	| Monospaced text.						|
 | `^^`		| Uppercased text.						|
 | `@@`		| Tint the text to the accent color.				|
-| `@^0`		| Tint the text to the color Black `rgb(0,0,0)`.      		|
-| `@^1`		| Tint the text to the color Red `rgb(170,0,0)`.    		|
-| `@^2`		| Tint the text to the color Yellow `rgb(170,85,0)`.   		|
-| `@^3`		| Tint the text to the color Green `rgb(0,170,0)`.    		|
-| `@^4`		| Tint the text to the color Cyan `rgb(0,170,170)`.  		|
-| `@^5`		| Tint the text to the color Blue `rgb(0,0,170)`.    		|
-| `@^6`		| Tint the text to the color Magenta `rgb(170,0,170)`.  	|
-| `@^7`		| Tint the text to the color Light Gray `rgb(170,170,170)`.	|
-| `@^8`		| Tint the text to the color Gray `rgb(85,85,85)`.   		|
-| `@^9`		| Tint the text to the color Bright Red `rgb(255,85,85)`.  	|
-| `@^A`		| Tint the text to the color Bright Yellow`rgb(255,255,85)`. 	|
-| `@^B`		| Tint the text to the color Bright Green`rgb(85,255,85)`.  	|
-| `@^C`		| Tint the text to the color Bright Cyan`rgb(85,255,255)`. 	|
-| `@^D`		| Tint the text to the color Bright Blue`rgb(85,85,255)`.  	|
-| `@^E`		| Tint the text to the color Bright Magenta`rgb(255,85,255)`. 	|
-| `@^F`		| Tint the text to the color White `rgb(255,255,255)`.		|
+| `@^0`		| Tint the text to the color Black `rgb(0, 0, 0)`.      	|
+| `@^1`		| Tint the text to the color Red `rgb(170, 0, 0)`.    		|
+| `@^2`		| Tint the text to the color Yellow `rgb(170, 85, 0)`.   	|
+| `@^3`		| Tint the text to the color Green `rgb(0, 170, 0)`.    	|
+| `@^4`		| Tint the text to the color Cyan `rgb(0, 170, 170)`.  		|
+| `@^5`		| Tint the text to the color Blue `rgb(0, 0, 170)`.    		|
+| `@^6`		| Tint the text to the color Magenta `rgb(170, 0, 170)`.  	|
+| `@^7`		| Tint the text to the color Light Gray `rgb(170, 170, 170)`.	|
+| `@^8`		| Tint the text to the color Gray `rgb(85, 85, 85)`.   		|
+| `@^9`		| Tint the text to the color Bright Red `rgb(255, 85, 85)`.  	|
+| `@^A`		| Tint the text to the color Bright Yellow`rgb(255, 255, 85)`. 	|
+| `@^B`		| Tint the text to the color Bright Green`rgb(85, 255, 85)`.  	|
+| `@^C`		| Tint the text to the color Bright Cyan`rgb(85, 255, 255)`. 	|
+| `@^D`		| Tint the text to the color Bright Blue`rgb(85, 85, 255)`.  	|
+| `@^E`		| Tint the text to the color Bright Magenta`rgb(255, 85, 255)`. |
+| `@^F`		| Tint the text to the color White `rgb(255, 255, 255)`.	|
 | `+-3`		| Smaller text (6.2 pt).					|
 | `+-2`		| Smaller text (7.29 pt).					|
 | `+-1`		| Smaller text (8.55 pt).					|
