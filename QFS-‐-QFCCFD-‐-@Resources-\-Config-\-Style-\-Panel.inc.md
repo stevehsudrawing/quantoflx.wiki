@@ -143,7 +143,7 @@ Index=0
 ; This variable determines the index that will be added or subtracted by scrolling the mouse wheel once
 IdxSpLt=1
 
-; The quantity of scroll items
+; The total quantity of items
 ; It can be the total quantity of items, or the height of one or more Meters (use section variable, such as `([Mt.Sample1:H]+[Mt.Sample2:H])`)
 MaxQ=16
 
@@ -320,6 +320,35 @@ MeterStyle=St.ZnCt|St.Gp.MvBts|St.Mi|St.Sl|St.Im.MvBts|St.Im.MvPre.Ver
 [Mt.Bt.MvNxt.01]
 Meter=Image
 MeterStyle=St.ZnCt|St.Gp.MvBts|St.Mi|St.Sl|St.Im.MvBts|St.Im.MvNxt.Ver
+```
+
+When the `AutoQ` variable is set to `0`, you also need to add the following meter at the end of the config, and create a new [`Resizing.ini`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Style-%5C-Resizing.inc) in the current directory.
+
+```INI
+; "Quick Resizing" Function Entry
+[Mt.Rsz]
+Meter=Image
+MeterStyle=St.ZnCt|St.Mi|St.Rsz
+
+; Items are vertically arranged, so the following key should be added for a better guidance
+MouseActionCursorName=SIZE_NS
+
+; If it is necessary to distinguish the direction, then this key can be added to modify the config to be switched
+; LeftMouseDownAction=[!ActivateConfig "#CURRENTCONFIG#" "Resizing_Ver.ini"]
+```
+
+When the `AutoQ` variable is set to `1`, this *does not necessarily* mean that the quantity of displayed items will be consistent with the total quantity of items, and it may also indicate that this configuration does not require the "Quick Resizing" feature.
+
+If you really want the displayed item quantity to be consistent with the total quantity of items, then you should put the `DisQ` variable in the appropriate place (such as `#Pk@#Config\SkinSettings\#Sk.Nm#.inc`, so it can be set in the [skin settings](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Style-%5C-SkinSettings.inc)) and then add the following measure:
+
+```INI
+[Ms.AutoQ]
+Measure=Calc
+Formula=((Clamp(([&Ms.ActualQuantity]),4,32))<>#Quantity#)
+IfCondition=([Ms.AutoQ]=1)
+IfTrueAction=[!WriteKeyValue "Variables" "Quantity" "(Clamp(([&Ms.ActualQuantity]),4,32))" "#Pk@#Config\SkinSettings\#Sk.Nm#.inc"][!Refresh]
+DynamicVariables=1
+Disabled=1
 ```
 
 ## Styles related to "Quick Resize" function
