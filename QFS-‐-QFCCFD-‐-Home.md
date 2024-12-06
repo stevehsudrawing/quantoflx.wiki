@@ -6,6 +6,14 @@
 
 The role of the **core configuration file of Quanto Flx** is to provide the necessary Styles and global variables for all skins in Quanto Flx so that their design remains consistent. These configurations are placed in the `@Resources` folder, and the correct skin writing method is required to successfully call them.
 
+The different colored blocks represent:
+
+| 	| Description										|
+|-------|---------------------------------------------------------------------------------------|
+| 🟨	| This is important and will be used frequently.					|
+| 🟩	| This item is optional.								|
+| 🟥	| This item needs to be used with caution, improper use may cause serious consequences.	|
+
 # Contents of `@Resources` Folder
 
 > [!TIP]
