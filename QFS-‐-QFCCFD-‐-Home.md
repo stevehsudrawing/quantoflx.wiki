@@ -16,20 +16,44 @@ The role of the **core configuration file of Quanto Flx** is to provide the nece
 	- 📁 `Cache`
 	- 📁 `Config`
 		- 📁 `BlurMode`
-		- 📁 [`ColorScheme`]()
-		- 📁 [`Language`]()
+		- 📁 [`ColorScheme`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-ColorScheme)
+			- 📁 `0`
+				- 📝 `Background.inc`
+				- 📝 `None.inc`
+				- 📝 `OptionWindow.inc`
+				- 📝 `Panel.inc`
+				- 📝 `Resizing.inc`
+				- 📝 `SkinSettings.inc`
+				- 📝 `Window.inc`
+				- 📝 `Wizard.inc`
+			- 📁 `1`
+			- 📁 `2`
+			- 📁 `3`
+			- 📁 `4`
+		- 📁 `Language`
+			- 📁 `en-us`
+				- 📝 `CalendarEvents.xml`
+				- 📝 `Colors.inc`
+				- 🖼️ `Colors.png`
+				- 📝 `LanguageCode.inc`
+				- 📝 [`SkinSettingsTerms.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Language-en%E2%80%90us-SkinSettingsTerms.inc)
+				- 📝 [`Terms.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C--Config-%5C-Language-en%E2%80%90us-Terms.inc)
+				- 📝 [`TimeDatePlacematic.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Language-en%E2%80%90us-TimeDatePlacematic.inc)
+				- 📝 `TimeZoneName.inc`
+				- 📝 `Web.inc`
+			- 📁 ...
 		- 📁 `Parameter`
 		- 📁 `Style`
 			- 📝 `Background.inc`
 			- 📝 `None.inc`
 			- 📝 `OptionWindow.inc`
-			- 📝 [`Panel.inc`]()
-			- 📝 [`Resizing.inc`]()
-			- 📝 [`SkinSettings.inc`]()
-			- 📝 [`Window.inc`]()
-			- 📝 [`Wizard.inc`]()
+			- 📝 [`Panel.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Style-%5C-Panel.inc)
+			- 📝 [`Resizing.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Style-%5C-Resizing.inc)
+			- 📝 [`SkinSettings.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Style-%5C-SkinSettings.inc)
+			- 📝 [`Window.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Style-%5C-Window.inc)
+			- 📝 [`Wizard.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Style-%5C-Wizard.inc)
 		- 📝 [`Global.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Global.inc)
-		- 📝 [`GlobalConfig.inc`]()
+		- 📝 [`GlobalConfig.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-GlobalConfig.inc)
 		- 📝 `Meta.inc`
-		- 📝 [`Settings.inc`]()
+		- 📝 [`Settings.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Settings.inc)
 	- 📁 `Image`
