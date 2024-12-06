@@ -148,7 +148,7 @@ IdxSpLt=1
 MaxQ=16
 
 ; The quantity of items on display
-DisQ=#Quantity#
+DisQ=6
 
 ; Additional command executed when "Scroll previously or to the next" is executed
 PMSUA=[]
@@ -195,6 +195,14 @@ This is a demonstration of how items can be written to scroll in a vertical arra
 ```INI
 ; Vertically arranged items
 
+; Custom display zone
+[Mt.Zn2]
+Meter=Shape
+MeterStyle=St.Zn
+Shape2=Rectangle 0,0,(64*#PW#*#sc#),(48*#sc#)
+Shape3=Rectangle 0,(#CURRENTCONFIGHEIGHT#-16*#sc#),(64*#PW#*#sc#),(16*#sc#)
+Shape4=Combine Shape | Exclude Shape2 | Exclude Shape3
+
 ; Item (text) Style
 [St.Cstm.Tx.01]
 Text=Lorem Ipsum dolor sit amet
@@ -207,34 +215,35 @@ Y=(32*#sc#)r
 ; Items
 [Mt.Item.00]
 Meter=String
-MeterStyle=St.ZnCt_Cstm|St.Ft|St.Cstm.Tx.01|St.Bt.Gn|St.Cstm.Ps.YNx.01
+MeterStyle=St.ZnCt2|St.Ft|St.Cstm.Tx.01|St.Bt.Gn|St.Cstm.Ps.YNx.01
 X=(16*#sc#)
 Y=((64-32*#Index#)*#sc#)
 [Mt.Item.01]
 Meter=String
-MeterStyle=St.ZnCt_Cstm|St.Ft|St.Cstm.Tx.01|St.Bt.Gn|St.Cstm.Ps.YNx.01
+MeterStyle=St.ZnCt2|St.Ft|St.Cstm.Tx.01|St.Bt.Gn|St.Cstm.Ps.YNx.01
 [Mt.Item.02]
 Meter=String
-MeterStyle=St.ZnCt_Cstm|St.Ft|St.Cstm.Tx.01|St.Bt.Gn|St.Cstm.Ps.YNx.01
+MeterStyle=St.ZnCt2|St.Ft|St.Cstm.Tx.01|St.Bt.Gn|St.Cstm.Ps.YNx.01
 [Mt.Item.03]
 Meter=String
-MeterStyle=St.ZnCt_Cstm|St.Ft|St.Cstm.Tx.01|St.Bt.Gn|St.Cstm.Ps.YNx.01
+MeterStyle=St.ZnCt2|St.Ft|St.Cstm.Tx.01|St.Bt.Gn|St.Cstm.Ps.YNx.01
 ; ......
 
 ; Item Hovers
 [HMt.Item.00]
 Meter=Shape
-MeterStyle=St.ZnCt_Cstm|St.Cstm.Hv.01
+MeterStyle=St.ZnCt2|St.Cstm.Hv.01
 Y=((48-32*#Index#)*#sc#)
 [HMt.Item.01]
 Meter=Shape
-MeterStyle=St.ZnCt_Cstm|St.Cstm.Hv.01|St.Cstm.Ps.YNx.01
+MeterStyle=St.ZnCt2|St.Cstm.Hv.01|St.Cstm.Ps.YNx.01
 [HMt.Item.02]
 Meter=Shape
-MeterStyle=St.ZnCt_Cstm|St.Cstm.Hv.01|St.Cstm.Ps.YNx.01
+MeterStyle=St.ZnCt2|St.Cstm.Hv.01|St.Cstm.Ps.YNx.01
 [HMt.Item.03]
 Meter=Shape
-MeterStyle=St.ZnCt_Cstm|St.Cstm.Hv.01|St.Cstm.Ps.YNx.01
+MeterStyle=St.ZnCt2|St.Cstm.Hv.01|St.Cstm.Ps.YNx.01
+; ......
 ```
 
 Add these meters to the end of this config. 
