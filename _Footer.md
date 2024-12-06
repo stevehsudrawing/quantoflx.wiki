@@ -1,5 +1,14 @@
-<div align="center">
-  <a href="https://github.com/SteveHsuDrawing/quantoflx/wiki">
-    <img title="Click to back Home" alt="Quanto Flx Wiki" width="200" src="https://github.com/user-attachments/assets/778b2e6e-8710-4f47-83ed-e4df790bd66d">
-  </a>
-</div>
+<a href="">
+	<picture>
+		<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/_Footer/BackToTheTop_0.png">
+		<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/_Footer/BackToTheTop_1.png">
+		<img alt="Click to back to the top" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/_Footer/BackToTheTop_0.png" align="right" width="64">
+	</picture>
+</a>
+<a href="https://github.com/stevehsudrawing/quantoflx/wiki">
+	<picture>
+		<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/_Footer/Main_0.png">
+		<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/_Footer/Main_1.png">
+		<img alt="Quanto Flx Wiki (Click to back Home)" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/_Footer/Main_0.png" align="left" width="300">
+	</picture>
+</a>
