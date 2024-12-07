@@ -1,6 +1,6 @@
 ﻿# Navigation
 
-[QFS](/stevehsudrawing/quantoflx/wiki/QFS-‐-Home) ‐ [QFCCFD](/stevehsudrawing/quantoflx/wiki/QFS-‐-QFCCFD-‐-Home) ‐ @Resources - Config - Global.inc
+[QFS](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-Home) ‐ [QFCCFD](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-Home) ‐ @Resources - Config - Global.inc
 
 > This article only introduces what you might need when writing skins.
 
@@ -27,7 +27,7 @@
 ## Constant Variables
 
 |	| Variable Name		| Friendly Name															| Description																				|
-|-------|-----------------------|-------------------------------------------------------------------------------------------------------------------------------|-------	----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|-------|-----------------------|-------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 🟨	| `Pk@`			| The location of the package's `@` folder											| Use this variable to access the contents of the `@` folder in your package. You will see this variable in many places.						|
 | 🟨	| `Ac.Variants`		| A group of commands that are executed when the "Variants..." option is selected in the skin's context menu or elsewhere	| Executing this command group will change the context menu used by the skin to the "Variants" list menu, changing back to the normal context menu when deselected.	|
 | 🟨	| `Ac.Skin_Settings`	| A group of commands that are executed when the "Skin Settings" option is selected in the skin's context menu or elsewhere	| Executing this command group can switch the skin to `SkinSettings.ini` to provide a graphical interface so that users can easily set skin parameters.			|
@@ -67,9 +67,9 @@
 | 🟩	| `St.Ft.Ww`		| Word warp							| -																													| `String` 		| `St.Ft` 		|
 | 🟩	| `St.Ft.Splk`		| Superlink Style						| -																													| `String` 		| `St.Ft` 		|
 | 🟩	| `St.Ft.Splk.Sl`	| Superlink Style, protecting text from `Op.Fg`			| -																													| `String` 		| `St.Ft` 		|
-| 🟩	| `St.Ft.CmTxFm`	| Quanto Flx Common Text Formats (QFCTF)			| Apply this Style to enable QFCTF. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-‐-QFSDI-‐-for-all-skin-types#with-quanto-flx-common-text-formats-support).								| `String` 		| `St.Ft` 		|
-| 🟩	| `St.Bt.Gn`		| Button Style, in response to one Hover Meter 			| Apply this Style in response to a single hover Meter named `H#CURRENTSECTION#`. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-‐-QFSDI-‐-for-all-skin-types#with-st-bt-gn-in-response-to-one-hover-meter).			| (All Meter Type)	| - 			|
-| 🟩	| `St.Bt.Mt`		| Button Style, in response to multiple Hover Meters in a Group	| Apply this Style in response to a hover Meter group named `H#CURRENTSECTION#`. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-‐-QFSDI-‐-for-all-skin-types#with-st-bt-mt-in-response-to-multiple-hover-meters-in-a-group).	| (All Meter Type)	| - 			|
-| 🟩	| `St.Bt.Sp`		| Button Style for `Shape` Meters 				| Apply this Style in response to a hover Shape in this section. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-‐-QFSDI-‐-for-all-skin-types#with-st-bt-gn-for-shape-meters).						| `Shape`		| - 			|
+| 🟩	| `St.Ft.CmTxFm`	| Quanto Flx Common Text Formats (QFCTF)			| Apply this Style to enable QFCTF. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-for-all-skin-types#with-quanto-flx-common-text-formats-support).								| `String` 		| `St.Ft` 		|
+| 🟩	| `St.Bt.Gn`		| Button Style, in response to one Hover Meter 			| Apply this Style in response to a single hover Meter named `H#CURRENTSECTION#`. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-for-all-skin-types#with-st-bt-gn-in-response-to-one-hover-meter).			| (All Meter Type)	| - 			|
+| 🟩	| `St.Bt.Mt`		| Button Style, in response to multiple Hover Meters in a Group	| Apply this Style in response to a hover Meter group named `H#CURRENTSECTION#`. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-for-all-skin-types#with-st-bt-mt-in-response-to-multiple-hover-meters-in-a-group).	| (All Meter Type)	| - 			|
+| 🟩	| `St.Bt.Sp`		| Button Style for `Shape` Meters 				| Apply this Style in response to a hover Shape in this section. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-for-all-skin-types#with-st-bt-gn-for-shape-meters).						| `Shape`		| - 			|
 | 🟩	| `St.MOAHdCs`		| Makes the cursor conform to the style of the button logic	| Change the shape of the mouse to a hand shape when it passes over the Meter.																				| (All Meter Type)	| - 			|
-| 🟩	| `St.Rsz`		| The entry of "Quick Resizing"					| Change the properties of the `Image` Meter so that it becomes a Quick Resize portal. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-‐-QFSDI-‐-for-all-skin-types#create-the-entry-of-quick-resizing).			| `Image`		| `St.Mi`		|
+| 🟩	| `St.Rsz`		| The entry of "Quick Resizing"					| Change the properties of the `Image` Meter so that it becomes a Quick Resize portal. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-for-all-skin-types#create-the-entry-of-quick-resizing).			| `Image`		| `St.Mi`		|

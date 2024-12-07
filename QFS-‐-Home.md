@@ -8,8 +8,8 @@ The reader will be assumed to be able to write Rainmeter skins.
 
 This specification is divided into 3 parts:
 
-- [Quanto Flx Core Configuration File Description](/stevehsudrawing/quantoflx/wiki/QFS-‐-QFCCFD-‐-Home)
+- [Quanto Flx Core Configuration File Description](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-Home)
 
-- [Quanto Flx Skin Design Instructions](/stevehsudrawing/quantoflx/wiki/QFS-‐-QFSDI-‐-Home)
+- [Quanto Flx Skin Design Instructions](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-Home)
 
 - [Quanto Flx Package Design Specifications]()

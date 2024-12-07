@@ -1,8 +1,8 @@
 ﻿# Navigation
 
-[QFS](/stevehsudrawing/quantoflx/wiki/QFS-‐-Home) ‐ [QFSDI](/stevehsudrawing/quantoflx/wiki/QFS-‐-QFSDI-‐-Home) ‐ Panel
+[QFS](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-Home) ‐ [QFSDI](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-Home) ‐ Panel
 
-> Refer to: [QFCCFD ‐ @Resources - Config - Style - Panel.inc](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Style---Panel.inc)
+> Refer to: [QFCCFD ‐ @Resources - Config - Style - Panel.inc](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-Style-%E2%80%90-Panel.inc)
 
 - [Get Started](#get-started)
 - [Create a skin with scrolling content and Quick Resize function](#create-a-skin-with-scrolling-content-and-quick-resize-function)
@@ -283,7 +283,7 @@ Meter=Image
 MeterStyle=St.ZnCt|St.Gp.MvBts|St.Mi|St.Sl|St.Im.MvBts|St.Im.MvNxt.Ver
 ```
 
-When the `AutoQ` variable is set to `0`, you also need to add the following meter at the end of the config, and create a new [`Resizing.ini`](/stevehsudrawing/quantoflx/wiki/QFS-‐-QFCCFD-‐-@Resources-‐-Config-‐-Style-‐-Resizing.inc) in the current directory.
+When the `AutoQ` variable is set to `0`, you also need to add the following meter at the end of the config, and create a new [`Resizing.ini`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-‐-Config-‐-Style-‐-Resizing.inc) in the current directory.
 
 ```INI
 ; "Quick Resizing" Function Entry
@@ -300,7 +300,7 @@ MouseActionCursorName=SIZE_NS
 
 When the `AutoQ` variable is set to `1`, this *does not necessarily* mean that the quantity of displayed items will be consistent with the total quantity of items, and it may also indicate that this configuration does not require the "Quick Resizing" feature.
 
-If you really want the displayed item quantity to be consistent with the total quantity of items, then you should put the `DisQ` variable in the appropriate place (such as `#Pk@#Config\SkinSettings\SampleSkin.inc`, so it can be set in the [skin settings](/stevehsudrawing/quantoflx/wiki/QFS-‐-QFCCFD-‐-@Resources-‐-Config-‐-Style-‐-SkinSettings.inc)) and then add the following measure:
+If you really want the displayed item quantity to be consistent with the total quantity of items, then you should put the `DisQ` variable in the appropriate place (such as `#Pk@#Config\SkinSettings\SampleSkin.inc`, so it can be set in the [skin settings](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-‐-Config-‐-Style-‐-SkinSettings.inc)) and then add the following measure:
 
 ```INI
 [Ms.AutoQ]

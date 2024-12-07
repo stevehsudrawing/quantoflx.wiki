@@ -1,6 +1,6 @@
 ﻿# Navigation
 
-[QFS](/stevehsudrawing/quantoflx/wiki/QFS---Home) ‐ QFCCFD ‐ Home
+[QFS](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-Home) ‐ QFCCFD ‐ Home
 
 # About Quanto Flx Core Configuration File Description (aka QFCCFD)
 
@@ -24,7 +24,7 @@ The different colored blocks represent:
 	- 📁 `Cache`
 	- 📁 `Config`
 		- 📁 `BlurMode`
-		- 📁 [`ColorScheme`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---ColorScheme)
+		- 📁 [`ColorScheme`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-ColorScheme)
 			- 📁 `0`
 				- 📝 `Background.inc`
 				- 📝 `None.inc`
@@ -44,9 +44,9 @@ The different colored blocks represent:
 				- 📝 `Colors.inc`
 				- 🖼️ `Colors.png`
 				- 📝 `LanguageCode.inc`
-				- 📝 [`SkinSettingsTerms.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Language-en-us-SkinSettingsTerms.inc)
-				- 📝 [`Terms.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config----Config---Language-en-us-Terms.inc)
-				- 📝 [`TimeDatePlacematic.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Language-en-us-TimeDatePlacematic.inc)
+				- 📝 [`SkinSettingsTerms.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-Language-%E2%80%90-en%E2%80%90us-%E2%80%90-SkinSettingsTerms.inc)
+				- 📝 [`Terms.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90--Config-%E2%80%90-Language-%E2%80%90-en%E2%80%90us-%E2%80%90-Terms.inc)
+				- 📝 [`TimeDatePlacematic.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-Language-%E2%80%90-en%E2%80%90us-%E2%80%90-TimeDatePlacematic.inc)
 				- 📝 `TimeZoneName.inc`
 				- 📝 `Web.inc`
 			- 📁 ...
@@ -55,13 +55,13 @@ The different colored blocks represent:
 			- 📝 `Background.inc`
 			- 📝 `None.inc`
 			- 📝 `OptionWindow.inc`
-			- 📝 [`Panel.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Style---Panel.inc)
-			- 📝 [`Resizing.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Style---Resizing.inc)
-			- 📝 [`SkinSettings.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Style---SkinSettings.inc)
-			- 📝 [`Window.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Style---Window.inc)
-			- 📝 [`Wizard.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Style---Wizard.inc)
-		- 📝 [`Global.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Global.inc)
-		- 📝 [`GlobalConfig.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---GlobalConfig.inc)
+			- 📝 [`Panel.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-Style-%E2%80%90-Panel.inc)
+			- 📝 [`Resizing.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-Style-%E2%80%90-Resizing.inc)
+			- 📝 [`SkinSettings.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-Style-%E2%80%90-SkinSettings.inc)
+			- 📝 [`Window.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-Style-%E2%80%90-Window.inc)
+			- 📝 [`Wizard.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-Style-%E2%80%90-Wizard.inc)
+		- 📝 [`Global.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-Global.inc)
+		- 📝 [`GlobalConfig.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-GlobalConfig.inc)
 		- 📝 `Meta.inc`
-		- 📝 [`Settings.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Settings.inc)
+		- 📝 [`Settings.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-Settings.inc)
 	- 📁 `Image`

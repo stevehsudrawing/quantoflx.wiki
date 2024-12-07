@@ -1,8 +1,8 @@
 ﻿# Navigation
 
-[QFS](/stevehsudrawing/quantoflx/wiki/QFS-‐-Home) ‐ [QFSDI](/stevehsudrawing/quantoflx/wiki/QFS-‐-QFSDI-‐-Home) ‐ For all skin types
+[QFS](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-Home) ‐ [QFSDI](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-Home) ‐ For all skin types
 
-> Refer to: [QFCCFD ‐ @Resources - Config - Global.inc](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Global.inc)
+> Refer to: [QFCCFD ‐ @Resources - Config - Global.inc](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-Global.inc)
 
 - [For all meters](#for-all-meters)
 - [Create a `String` Meter](#create-a-string-meter)
