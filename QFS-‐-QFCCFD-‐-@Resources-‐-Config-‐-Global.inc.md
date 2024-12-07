@@ -12,10 +12,10 @@
 
 # Included Files
 
-- `#@#Config\Settings.inc`
+- [`#@#Config\Settings.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-Settings.inc)
 - `#@#Config\Language\en-us\Terms.inc`
 - `#@#Config\Language\#Lg#\Terms.inc`
-- `#@#Config\ColorScheme\#Cl.Sh#\#Sk.Ty#.inc`
+- [`#@#Config\ColorScheme\#Cl.Sh#\#Sk.Ty#.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-ColorScheme-%E2%80%90-Any-%E2%80%90-Any.inc)
 
 # Variables
 

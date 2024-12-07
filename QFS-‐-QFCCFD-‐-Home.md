@@ -24,20 +24,24 @@ The different colored blocks represent:
 	- 📁 `Cache`
 	- 📁 `Config`
 		- 📁 `BlurMode`
-		- 📁 [`ColorScheme`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-ColorScheme-%E2%80%90-Any-%E2%80%90-Any.inc)
+		- 📁 `ColorScheme`
 			- 📁 `0`
-				- 📝 `Background.inc`
-				- 📝 `None.inc`
-				- 📝 `OptionWindow.inc`
-				- 📝 `Panel.inc`
-				- 📝 `Resizing.inc`
-				- 📝 `SkinSettings.inc`
-				- 📝 `Window.inc`
-				- 📝 `Wizard.inc`
+				- 📝 [`Background.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-ColorScheme-%E2%80%90-Any-%E2%80%90-Any.inc)
+				- 📝 [`None.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-ColorScheme-%E2%80%90-Any-%E2%80%90-Any.inc)
+				- 📝 [`OptionWindow.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-ColorScheme-%E2%80%90-Any-%E2%80%90-Any.inc)
+				- 📝 [`Panel.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-ColorScheme-%E2%80%90-Any-%E2%80%90-Any.inc)
+				- 📝 [`Resizing.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-ColorScheme-%E2%80%90-Any-%E2%80%90-Any.inc)
+				- 📝 [`SkinSettings.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-ColorScheme-%E2%80%90-Any-%E2%80%90-Any.inc)
+				- 📝 [`Window.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-ColorScheme-%E2%80%90-Any-%E2%80%90-Any.inc)
+				- 📝 [`Wizard.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-ColorScheme-%E2%80%90-Any-%E2%80%90-Any.inc)
 			- 📁 `1`
+				- (As same as above)
 			- 📁 `2`
+				- (As same as above)
 			- 📁 `3`
+				- (As same as above)
 			- 📁 `4`
+				- (As same as above)
 		- 📁 `Language`
 			- 📁 `en-us`
 				- 📝 `CalendarEvents.xml`
@@ -49,7 +53,8 @@ The different colored blocks represent:
 				- 📝 [`TimeDatePlacematic.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-Language-%E2%80%90-en%E2%80%90us-%E2%80%90-TimeDatePlacematic.inc)
 				- 📝 `TimeZoneName.inc`
 				- 📝 `Web.inc`
-			- 📁 ...
+			- 📁 (Other language code)
+				- (As same as above)
 		- 📁 `Parameter`
 		- 📁 `Style`
 			- 📝 `Background.inc`
