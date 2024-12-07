@@ -24,7 +24,7 @@ The different colored blocks represent:
 	- 📁 `Cache`
 	- 📁 `Config`
 		- 📁 `BlurMode`
-		- 📁 [`ColorScheme`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-ColorScheme)
+		- 📁 [`ColorScheme`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-ColorScheme-%E2%80%90-Any-%E2%80%90-Any.inc)
 			- 📁 `0`
 				- 📝 `Background.inc`
 				- 📝 `None.inc`

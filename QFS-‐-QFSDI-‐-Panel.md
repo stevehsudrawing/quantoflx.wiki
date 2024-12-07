@@ -176,7 +176,7 @@ Y=(32*#sc#)r
 ; Items
 [Mt.Item.00]
 Meter=String
-MeterStyle=St.ZnCt2|St.Ft|St.Cstm.Tx.01|St.Bt.Gn|St.Cstm.Ps.YNx.01
+MeterStyle=St.ZnCt2|St.Ft|St.Cstm.Tx.01|St.Bt.Gn
 X=(16*#sc#)
 Y=((64-32*#Index#)*#sc#)
 [Mt.Item.01]

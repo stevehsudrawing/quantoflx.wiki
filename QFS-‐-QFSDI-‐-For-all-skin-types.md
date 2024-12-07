@@ -9,9 +9,9 @@
 	- [With Quanto Flx Common Text Formats Support](#with-quanto-flx-common-text-formats-support)
 - [Create a `Image` Meter with a monochrome icon](#create-a-image-meter-with-a-monochrome-icon)
 - [Create a button](#create-a-button)
-	- [With `St.Bt.Gn`, in response to one Hover Meter](#with-st-bt-gn-in-response-to-one-hover-meter)
-	- [With `St.Bt.Mt`, in response to multiple Hover Meters in a Group](#with-st-bt-mt-in-response-to-multiple-hover-meters-in-a-group)
-	- [With `St.Bt.Gn`, for `Shape` Meters](#with-st-bt-gn-for-shape-meters)
+	- [With `St.Bt.Gn`, in response to one Hover Meter](#with-stbtgn-in-response-to-one-hover-meter)
+	- [With `St.Bt.Mt`, in response to multiple Hover Meters in a Group](#with-stbtmt-in-response-to-multiple-hover-meters-in-a-group)
+	- [With `St.Bt.Gn`, for `Shape` Meters](#with-stbtgn-for-shape-meters)
 - [Create the entry of "Quick Resizing"](#create-the-entry-of-quick-resizing)
 
 # For all meters

@@ -14,10 +14,10 @@ This guide is organized by skin type.
 
 - [For all skin types](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-for-all-skin-types)
 
-- [`Panel`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-Panel)
+- [Panel](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-Panel)
 
-- `Window` and `Wizard`
+- [Window and Wizard](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-window-and-wizard)
 
-- `SkinSettings`
+- [Skin Settings](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-skin-settings)
 
-- `Resizing`
+- [Resizing](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-resizing)
