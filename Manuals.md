@@ -1,7 +1,7 @@
 # Manuals
 These manuals may help you customize Quanto Flx.
-- [Global Settings and Functions](/SteveHsuDrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions)
-- ["Quanto Flx Gadgets" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package)
-- ["Quanto Flx Miscellaneous" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Miscellaneous%22-Package)
-- ["Quanto Flx Shortcuts" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Shortcuts%22-Package)
-- ["Quanto Flx System" Package](/SteveHsuDrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-System%22-Package)
+- [Global Settings and Functions](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions)
+- ["Quanto Flx Gadgets" Package](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-Gadgets''-Package)
+- ["Quanto Flx Miscellaneous" Package](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-Miscellaneous''-Package)
+- ["Quanto Flx Shortcuts" Package](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-Shortcuts''-Package)
+- ["Quanto Flx System" Package](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-System''-Package)
