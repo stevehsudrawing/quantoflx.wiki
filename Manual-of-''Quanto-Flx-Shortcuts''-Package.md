@@ -39,35 +39,35 @@ There are four sizes of shortcut: 1x1, 2x2, 4x1, and 4x2. Click to open its targ
 
 ### Options that can be set in "Skin Settings"
 
-| Common Options | Availability |
-|:--|:-:|
-| Gradient Background | 🟢 |
-| Combination | 🟢 |
-| Opacity | 🟢 |
+| Common Options	| Availability	|
+|:----------------------|:-------------:|
+| Gradient Background	| 🟢		|
+| Combination		| 🟢		|
+| Opacity		| 🟢		|
 
-| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
-|-|-|-|-|-|-|
-| `Sz` | Scaling | Floating-Point Number | [1,16] | 1 | It only works in 2x2 and 4x2 sizes. |
-| `StctGp` | Belongs to Group... | Selection | `00` `01` `02` `03` `04` `05` `06` `07` `08` `09` `10` `11` `12` `13` `14` `15` `16` | `00` | See [this](#Shortcut-Group-and-Auto-Hide-Function) for the purpose of this option. When the setting value is `00`, this shortcut does not belong to any group. |
-| `AutoHide` | Auto-Hide | Integer | 0/1 | 0 | See [this](#Shortcut-Group-and-Auto-Hide-Function) for the purpose of this option. |
+| Variable Name	| Friendly Option Name	| Type			| Possible Values									| Default	| Description																				|
+|---------------|-----------------------|-----------------------|---------------------------------------------------------------------------------------|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `Sz`		| Scaling		| Floating-Point Number	| [1,16]										| 1		| It only works in 2x2 and 4x2 sizes.																	|
+| `StctGp`	| Belongs to Group...	| Selection		| `00` `01` `02` `03` `04` `05` `06` `07` `08` `09` `10` `11` `12` `13` `14` `15` `16`	| `00`		| See [this](#Shortcut-Group-and-Auto-Hide-Function) for the purpose of this option. When the setting value is `00`, this shortcut does not belong to any group.	|
+| `AutoHide`	| Auto-Hide		| Integer		| 0/1											| 0		| See [this](#Shortcut-Group-and-Auto-Hide-Function) for the purpose of this option.											|
 
 ### Modifiable Internal Variables
 
 The following settings need to be set using the [Shortcut Wizard](#Shortcut-Wizard).
 
-| Variable Name | Friendly Name | Type | Possible Values | Description |
-|-|-|-|-|-|
-| `StCt.Nm` | Name of the Shortcut | String | Any text | - |
-| `StCt.Tg` | Target of the Shortcut | String | Any path, e.g. local path, Intrnet link | - |
-| `StCt.TgPm` | Parameters | String | Any parameters | Some applications may require additional parameters to start properly. |
-| `StCt.Im.Cl` | Colored Part of the Icon | String | The path of a local image | - |
-| `StCt.Im.Mn` | Monochrome Part of the Icon (Advanced) | String | The path of a local image | Monochrome icons are colored with the foreground color, which overlays the colored icon. |
-| `StCt.2x2.UIII` | Show Large Icon instead of Small Icon (2x2) (Advanced) | Integer | 0/1 | - |
-| `StCt.2x2.Im.Cl` | Colored Part of the Large Icon (2x2) (Advanced) | String | The path of a local image | This image will cover the entire skin. |
-| `StCt.2x2.Im.Mn` | Monochrome Part of the Large Icon (2x2) (Advanced) | String | The path of a local image | This image will cover the entire skin. |
-| `StCt.4x2.UIII` | Show Banner instead of Icon (4x2) (Advanced) | Integer | 0/1 | - |
-| `StCt.4x2.Im.Cl` | Colored Part of the Banner (4x2) (Advanced) | String | The path of a local image | This image will cover the entire skin. |
-| `StCt.4x2.Im.Mn` | Monochrome Part of the Banner (4x2) (Advanced) | String | The path of a local image | This image will cover the entire skin. |
+| Variable Name		| Friendly Name							| Type		| Possible Values			| Description											|
+|-----------------------|---------------------------------------------------------------|---------------|---------------------------------------|-----------------------------------------------------------------------------------------------|
+| `StCt.Nm`		| Name of the Shortcut						| String	| Any text				| -												|
+| `StCt.Tg`		| Target of the Shortcut					| String	| Any path, e.g. local path, URL	| -												|
+| `StCt.TgPm`		| Parameters							| String	| Any parameters			| Some applications may require additional parameters to start properly.			|
+| `StCt.Im.Cl`		| Colored Part of the Icon					| String	| The path of a local image		| -												|
+| `StCt.Im.Mn`		| Monochrome Part of the Icon (Advanced)			| String	| The path of a local image		| Monochrome icons are colored with the foreground color, which overlays the colored icon.	|
+| `StCt.2x2.UIII`	| Show Large Icon instead of Small Icon (2x2) (Advanced)	| Integer	| 0/1					| -												|
+| `StCt.2x2.Im.Cl`	| Colored Part of the Large Icon (2x2) (Advanced)		| String	| The path of a local image		| This image will cover the entire skin.							|
+| `StCt.2x2.Im.Mn`	| Monochrome Part of the Large Icon (2x2) (Advanced)		| String	| The path of a local image		| This image will cover the entire skin.							|
+| `StCt.4x2.UIII`	| Show Banner instead of Icon (4x2) (Advanced)			| Integer	| 0/1					| -												|
+| `StCt.4x2.Im.Cl`	| Colored Part of the Banner (4x2) (Advanced)			| String	| The path of a local image		| This image will cover the entire skin.							|
+| `StCt.4x2.Im.Mn`	| Monochrome Part of the Banner (4x2) (Advanced)		| String	| The path of a local image		| This image will cover the entire skin.							|
 
 # Shortcut Wizard
 
@@ -101,17 +101,17 @@ Just like the "Folder" icon on the phone, click to show or hide multiple shortcu
 
 ### Skin Settings
 
-| Common Options | Availability |
-|:--|:-:|
-| Gradient Background | 🟢 |
-| Combination | 🟢 |
-| Opacity | 🟢 |
+| Common Options	| Availability	|
+|:----------------------|:-------------:|
+| Gradient Background	| 🟢		|
+| Combination		| 🟢		|
+| Opacity		| 🟢		|
 
-| Variable Name | Friendly Option Name | Type | Possible Values | Default | Description |
-|-|-|-|-|-|-|
-| `Im.**_Cl`<br>`Im.**_Mn` | Choose an icon | Action | - | - | This will **only** affect the appearance of this skin **without** affecting the selected shortcut. |
-| `CW`<br>`CH` | Width & Height | Integer | [2,16] | 2, 2 | The custom width and height of this skin in "Customizable Size" style. |
-| `QuickResize` | Enable "Quick Resizing" | Integer | 0/1 | 1 | If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style. |
+| Variable Name			| Friendly Option Name		| Type		| Possible Values	| Default	| Description																																																																	|
+|-------------------------------|-------------------------------|---------------|-----------------------|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `Im.**_Cl`	<br>`Im.**_Mn`	| Choose an icon		| Action	| -			| -		| This will **only** affect the appearance of this skin **without** affecting the selected shortcut.																																																						|
+| `CW`	<br>`CH`		| Width & Height		| Integer	| [2,16]		| 2, 2		| The custom width and height of this skin in "Customizable Size" style.																																																									|
+| `QuickResize`			| Enable "Quick Resizing"	| Integer	| 0/1			| 1		| If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style.	|
 
 ## Prepare Shortcuts
 

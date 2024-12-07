@@ -14,7 +14,7 @@ Of course, since Flx Edition and Original Edition are *not the same series*, the
 
 # Terminology Differences
 
-| Quanto Original | Quanto Flx | 
-|-	|-	|
-| Add-ons & Official Skin Suites | Packages |
-| Quanto Settings | Quanto Flx Manager |
+| Quanto Original			| Quanto Flx		| 
+|---------------------------------------|-----------------------|
+| Add-ons & Official Skin Suites	| Packages		|
+| Quanto Settings			| Quanto Flx Manager	|

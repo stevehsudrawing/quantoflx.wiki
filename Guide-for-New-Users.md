@@ -13,9 +13,9 @@
 # Install Rainmeter & Quanto Flx
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0000.png">
- <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0000.png">
- <img alt="Rainmeter Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0000.png" align="right" width="64">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0000.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0000.png">
+	<img alt="Rainmeter Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0000.png" align="right" width="64">
 </picture>
 
 1. Go to [Rainmeter Offcial Website](https://rainmeter.net), then click "Download". Follow the instructions to install.
@@ -57,9 +57,9 @@
 ## Skins
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Sample_0.png">
- <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Sample_1.png">
- <img alt="Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Sample_0.png" align="right" width="304">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Sample_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Sample_1.png">
+	<img alt="Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Sample_0.png" align="right" width="304">
 </picture>
 
 **Quanto Flx's "skin"** may have many forms, such as panels that follow a certain size and other components without background.
@@ -75,7 +75,7 @@ Middle-click to switch its scale/style (if available). Many skins have alternati
 Right-click to display the context menu. The context menu generally complements the usage of the skin and is the entry point to the Skin Settings, which is an important part of understanding the usage of the skin and customizing it. Hold Ctrl and right-click to open the Rainmeter skin generic context menu, ignoring the state (includes "Click through").
 
 | Context Menu Option	| Description												|
-|-	|-	|
+|-----------------------|-------------------------------------------------------------------------------------------------------|
 | Skin Settings		| Open its skin settings										|
 | Manage Quanto Flx	| Open Quanto Flx Manager										|
 | Help			| See the corresponding tips in the Quanto Flx Wiki, or the tips page given by the package author	|
@@ -87,25 +87,25 @@ Right-click to display the context menu. The context menu generally complements 
 ## Skin Settings
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/SkinSettings_0.png">
- <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/SkinSettings_1.png">
- <img alt="SkinSettings Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/SkinSettings_0.png" align="right" width="128">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/SkinSettings_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/SkinSettings_1.png">
+	<img alt="SkinSettings Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/SkinSettings_0.png" align="right" width="128">
 </picture>
 
 Open **Skin Settings** to set various parameters of the skin. There are 3 common setting options:
 
-| Option	| Description	|
-|-	|-	|
-| Gradient Background	| Enabling this feature will allow you to set the background of this skin to any solid color or gradient.	|
-| Combination	| Enabling this feature can help keep your layout from looking too loose and more organized. It should be noted that this will *only make visual changes*, it does not actually form a "skin group", and you still need to hold down Ctrl+Alt to move skins in batches.	|
-| Opacity	| You can adjust the opacity of each skin individually. Adjusting this option may have different effects on different skins, such as changing the opacity of the background for the panel, while adjusting other skins without a background will change the overall opacity.	|
+| Option		| Description																																	|
+|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Gradient Background	| Enabling this feature will allow you to set the background of this skin to any solid color or gradient.																						|
+| Combination		| Enabling this feature can help keep your layout from looking too loose and more organized. It should be noted that this will *only make visual changes*, it does not actually form a "skin group", and you still need to hold down Ctrl+Alt to move skins in batches.			|
+| Opacity		| You can adjust the opacity of each skin individually. Adjusting this option may have different effects on different skins, such as changing the opacity of the background for the panel, while adjusting other skins without a background will change the overall opacity.		|
 
 ## Quanto Flx Manager
 
 <picture>
- <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/~!Settings/Images/Main_0.png">
- <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/~!Settings/Images/Main_1.png">
- <img alt="Quanto Flx Manager Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/~!Settings/Images/Main_0.png" align="right" width="288">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/~!Settings/Images/Main_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/~!Settings/Images/Main_1.png">
+	<img alt="Quanto Flx Manager Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/~!Settings/Images/Main_0.png" align="right" width="288">
 </picture>
 
 When you need to add skins, modify settings, or enable features, you can open the **Quanto Flx Manager**, which is the control center of Quanto Flx, through the context menu of every skin or by clicking the "gear" icon on the "Control Bar".
@@ -130,7 +130,7 @@ Don't forget to refresh all skins after adjusting the settings (click the "Refre
 
 ### Backup & Restore
 
-Worried about losing your settings due to Quanto Flx updates or other mishaps? **Back them up**!  Most packages provide a **"Backup and Restore" page** to quickly back up or restore your settings. With just a few simple steps, you can back up or restore all skin settings. You may need to set the backup directory in "Global Settings" first.
+Worried about losing your settings due to Quanto Flx updates or other mishaps? **Back them up**! Most packages provide a **"Backup and Restore" page** to quickly back up or restore your settings. With just a few simple steps, you can back up or restore all skin settings. You may need to set the backup directory in "Global Settings" first.
 
 Please note that not all packages can restore all skin settings from an older backup. But despite it, Quanto Flx will provide you with **the function of "checking" the settings** file for manual comparison settings.
 

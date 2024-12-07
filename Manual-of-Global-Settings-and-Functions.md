@@ -15,44 +15,44 @@
 
 # General
 
-| Option | Type | Possible Values | Description |
-|-|-|-|-|
-| Language | Selection | List [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/%40Resources/Config/Language/LanguageList.inc) | Choose a language. You can also [create one yourself](https://github.com/SteveHsuDrawing/quantoflx/blob/main/%40Resources/Config/Language/README.md). |
-| 24-Hour Time Format | Integer | 0/1 | When disabled, all times displayed within Quanto Flx will be displayed in 12-hour format. |
-| Imperial Units | Integer | 0/1 | Temperature and wind speed are expressed in degrees Fahrenheit and miles per second, respectively, when using imperial units, otherwise in degrees Celsius and kilometers per second. |
-| Username | String Value | Any text | This option only affects the username displayed within Quanto Flx. |
-| User Image | String Value | A vaild local path of an image | This option only affects the user image displayed within Quanto Flx. |
-| Refresh System Settings | Action | - | Quanto Flx's identification of your system may not always be accurate. Click `Refresh` to try the calibration. |
+| Option			| Type		| Possible Values													| Description																						|
+|-------------------------------|---------------|-----------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Language			| Selection	| List [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/%40Resources/Config/Language/LanguageList.inc)	| Choose a language. You can also [create one yourself](https://github.com/SteveHsuDrawing/quantoflx/blob/main/%40Resources/Config/Language/README.md).					|
+| 24-Hour Time Format		| Integer	| 0/1															| When disabled, all times displayed within Quanto Flx will be displayed in 12-hour format.												|
+| Imperial Units		| Integer	| 0/1															| Temperature and wind speed are expressed in degrees Fahrenheit and miles per second, respectively, when using imperial units, otherwise in degrees Celsius and kilometers per second.	|
+| Username			| String Value	| Any text														| This option only affects the username displayed within Quanto Flx.															|
+| User Image			| String Value	| A vaild local path of an image											| This option only affects the user image displayed within Quanto Flx.															|
+| Refresh System Settings	| Action	| -															| Quanto Flx's identification of your system may not always be accurate. Click `Refresh` to try the calibration.									|
 
 # Appearance
 
-| Option | Type | Possible Values | Description |
-|-|-|-|-|
-| Color Scheme | Selection | `0` - Light<br>`1` - Dim<br>`2` - Dark<br>`3` - Colored<br>`4` - High Contrast | - |
-| Accent Color | Action | - | Click to choose an accent color. In "Colored" color scheme, this color will be the background color of the panel. |
-| Foreground Color | Action | - | Click to choose a foreground color. It's only available in "Colored" color scheme. |
-| General Font | String Value | Any font installed in your device | This will affect most text display within Quanto Flx. |
-| General Font Weight | Integer | [0,1000] | "Weight" refers to the thickness of the font. |
-| General Font Scaling | Floating-Point Number | [0.5,2] | - |
-| Bold Font Weight | Integer | [0,1000] | This option determines the weight of the font when it is made bold. |
-| Clock Font | String Value | Any font installed in your device | This will affect **clock text display** within Quanto Flx. |
-| Clock Font Weight | Integer | [0,1000] | - |
-| Opacity of Background | Floating-Point Number | [0,1] | - |
-| Opacity of Foreground | Floating-Point Number | [0,1] | It is **not recommended** to adjust it to a value that is too low. |
-| Opacity of Borders | Floating-Point Number | [0,1] | - |
-| Light Intensity | Floating-Point Number | [0,1] | - |
-| Light Distance | Integer | Any non-negative number | - |
-| Light Angle | Integer | [0,360] | - |
-| Spcaing | Integer | Any non-negative number | This option does not affect the actual size of the panel, it just adjusts it visually. |
-| Corner Radius | Integer | Any non-negative number | Adjusting it to a value that is too high may cause display abnormalities, such as corners appearing as flat ellipses. |
-| Panel Position Offset (Horizontal / Vertical) | Integer | [0,Spcaing] | This option does not affect the actual position of the panel, it just adjusts it visually. After adjustment, the appearance of the border will also change. |
-| Intensity of Crystal Effect | Floating-Point Number | [0,1] | - |
-| Crystal Border | Integer | Any non-negative number | - |
-| Scaling | Floating-Point Number | [0.5,8] | Please adjust according to the actual situation. Positions of skins will **not be scaled** when scaling. |
-| Blur Mode | Selection | `0` - OFF<br>`1` - Aero<br>`2` - Plugin | "Aero" is only available in Windows 7. "Plugin" refers to the [`FrostedGlass` Plugin](https://github.com/TheAzack9/FrostedGlass), which is only available in Windows 10/11. [Learn more about it.](#more-details-of-blur-mode) |
-| Acrylic | Integer | 0/1 | If turned off, another glass material blur will be tried. This option is only available when "Blur Mode" is "Plugin". |
-| Shadow | Integer | 0/1 | This option is only available when "Blur Mode" is "Plugin". |
-| Corners | Selection | `0` - Square<br>`1` - Rounded<br>`2` - Slightly Rounded | This option is **independent** of the "Corner Radius" option mentioned above. When this option is set to anything other than Square, the skin will render shadows by default and will not be affected by the "Shadow" option mentioned above. This option is only available when "Blur Mode" is "Plugin". |
+| Option					| Type			| Possible Values									| Description	|
+|-----------------------------------------------|-----------------------|---------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Color Scheme					| Selection		| `0` - Light<br>`1` - Dim<br>`2` - Dark<br>`3` - Colored<br>`4` - High Contrast	| -																																						|
+| Accent Color					| Action		| -											| Click to choose an accent color. In "Colored" color scheme, this color will be the background color of the panel.																								|
+| Foreground Color				| Action		| -											| Click to choose a foreground color. It's only available in "Colored" color scheme.																												|
+| General Font					| String Value		| Any font installed in your device							| This will affect most text display within Quanto Flx.																																|
+| General Font Weight				| Integer		| [0,1000]										| "Weight" refers to the thickness of the font.																																	|
+| General Font Scaling				| Floating-Point Number	| [0.5,2]										| -																																						|
+| Bold Font Weight				| Integer		| [0,1000]										| This option determines the weight of the font when it is made bold.																														|
+| Clock Font					| String Value		| Any font installed in your device							| This will affect **clock text display** within Quanto Flx.																															|
+| Clock Font Weight				| Integer		| [0,1000]										| -																																						|
+| Opacity of Background				| Floating-Point Number	| [0,1]											| -																																						|
+| Opacity of Foreground				| Floating-Point Number	| [0,1]											| It is **not recommended** to adjust it to a value that is too low.																														|
+| Opacity of Borders				| Floating-Point Number	| [0,1]											| -																																						|
+| Light Intensity				| Floating-Point Number	| [0,1]											| -																																						|
+| Light Distance				| Integer		| Any non-negative number								| -																																						|
+| Light Angle					| Integer		| [0,360]										| -																																						|
+| Spcaing					| Integer		| Any non-negative number								| This option does not affect the actual size of the panel, it just adjusts it visually.																											|
+| Corner Radius					| Integer		| Any non-negative number								| Adjusting it to a value that is too high may cause display abnormalities, such as corners appearing as flat ellipses.																								|
+| Panel Position Offset (Horizontal / Vertical)	| Integer		| [0,Spcaing]										| This option does not affect the actual position of the panel, it just adjusts it visually. After adjustment, the appearance of the border will also change.																			|
+| Intensity of Crystal Effect			| Floating-Point Number	| [0,1]											| -																																						|
+| Crystal Border				| Integer		| Any non-negative number								| -																																						|
+| Scaling					| Floating-Point Number	| [0.5,8]										| Please adjust according to the actual situation. Positions of skins will **not be scaled** when scaling.																									|
+| Blur Mode					| Selection		| `0` - OFF<br>`1` - Aero<br>`2` - Plugin						| "Aero" is only available in Windows 7. "Plugin" refers to the [`FrostedGlass` Plugin](https://github.com/TheAzack9/FrostedGlass), which is only available in Windows 10/11. [Learn more about it.](#more-details-of-blur-mode)										|
+| Acrylic					| Integer		| 0/1											| If turned off, another glass material blur will be tried. This option is only available when "Blur Mode" is "Plugin".																								|
+| Shadow					| Integer		| 0/1											| This option is only available when "Blur Mode" is "Plugin".																															|
+| Corners					| Selection		| `0` - Square<br>`1` - Rounded<br>`2` - Slightly Rounded				| This option is **independent** of the "Corner Radius" option mentioned above. When this option is set to anything other than Square, the skin will render shadows by default and will not be affected by the "Shadow" option mentioned above. This option is only available when "Blur Mode" is "Plugin".	|
 
 ## Themes
 
@@ -73,17 +73,17 @@ A theme saves or modifies the following parameters:
 
 The following lists several preset themes and parameters:
 
-| Name | Color Scheme | Opacity of Background | Opacity of Foreground | Opacity of Borders | Light Intensity | Light Distance | Light Angle | Spcaing | Corner Radius | Panel Position Offset | Intensity of Crystal Effect | Crystal Border |
-|-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| Vitality			 | 0	 | 0.8	 | 1	 | 0.1	 | 0.2	 | 1	 | 270	 | 2	 | 10	 | 0 / 0	 | 0	 | 1	 |
-| Modern			 | 0	 | 0.8	 | 1	 | 0	 | 0	 | 1	 | 270	 | 2	 | 0	 | 0 / 0	 | 0	 | 1	 |
-| Colormatic		 | 3	 | 1	 | 1	 | 0	 | 0	 | 1	 | 270	 | 2	 | 10	 | 0 / 0	 | 0	 | 1	 |
-| Vitality (Dim)	 | 1	 | 0.8	 | 1	 | 0.1	 | 0.2	 | 1	 | 270	 | 2	 | 10	 | 0 / 0	 | 0	 | 1	 |
-| Modern (Dark)		 | 2	 | 0.5	 | 1	 | 0	 | 0	 | 1	 | 270	 | 2	 | 0	 | 0 / 0	 | 0	 | 1	 |
-| Borderless		 | 2	 | 0	 | 1	 | 0	 | 0	 | 1	 | 270	 | 2	 | 10	 | 0 / 0	 | 0	 | 1	 |
-| Material			 | 0	 | 0.8	 | 1	 | 0.1	 | 0.3	 | 2	 | 270	 | 2	 | 12	 | 0 / 0	 | 0	 | 1	 |
-| Retro				 | 1	 | 0.8	 | 1	 | 0.2	 | 0.2	 | 1	 | 270	 | 4	 | 10	 | 0 / 0	 | 0.3	 | 1	 |
-| High Contrast		 | 4	 | 1	 | 1	 | 1	 | 0	 | 0	 | 270	 | 1	 | 0	 | 0 / 0	 | 0	 | 1	 |
+| Name				| Color Scheme	| Opacity of Background	| Opacity of Foreground	| Opacity of Borders	| Light Intensity	| Light Distance	| Light Angle	| Spcaing	| Corner Radius	| Panel Position Offset	| Intensity of Crystal Effect	| Crystal Border	|
+|-------------------------------|:-------------:|:---------------------:|:---------------------:|:---------------------:|:---------------------:|:---------------------:|:-------------:|:-------------:|:-------------:|:---------------------:|:-----------------------------:|:---------------------:|
+| Vitality			| 0		| 0.8			| 1			| 0.1			| 0.2			| 1			| 270		| 2		| 10		| 0 / 0			| 0				| 1			|
+| Modern			| 0		| 0.8			| 1			| 0			| 0			| 1			| 270		| 2		| 0		| 0 / 0			| 0				| 1			|
+| Colormatic			| 3		| 1			| 1			| 0			| 0			| 1			| 270		| 2		| 10		| 0 / 0			| 0				| 1			|
+| Vitality (Dim)		| 1		| 0.8			| 1			| 0.1			| 0.2			| 1			| 270		| 2		| 10		| 0 / 0			| 0				| 1			|
+| Modern (Dark)			| 2		| 0.5			| 1			| 0			| 0			| 1			| 270		| 2		| 0		| 0 / 0			| 0				| 1			|
+| Borderless			| 2		| 0			| 1			| 0			| 0			| 1			| 270		| 2		| 10		| 0 / 0			| 0				| 1			|
+| Material			| 0		| 0.8			| 1			| 0.1			| 0.3			| 2			| 270		| 2		| 12		| 0 / 0			| 0				| 1			|
+| Retro				| 1		| 0.8			| 1			| 0.2			| 0.2			| 1			| 270		| 4		| 10		| 0 / 0			| 0.3				| 1			|
+| High Contrast			| 4		| 1			| 1			| 1			| 0			| 0			| 270		| 1		| 0		| 0 / 0			| 0				| 1			|
 
 ## More details of "Blur Mode"
 
@@ -95,21 +95,21 @@ Due to the limitation of the plugin, acrylic material can only be rendered behin
 
 # Global Functions
 
-| Option | Description |
-|-|-|
-| Show Quanto Flx Tray Icon | Through this tray icon, you can perform global operations on Quanto Flx and Rainmeter. |
-| Switch the theme periodically | You can set a time schedule so that Quanto Flx automatically switches themes. |
-| Change the accent color and foreground color when wallpaper changes | Make the accent and foreground colors follow the wallpaper. You can choose the colors that the accent and foreground colors should correspond to. [Learn more about it.](#more-details-of-change-the-accent-color-and-foreground-color-when-wallpaper-changes) |
-| Energy-Saving Mode | It will disable animations and reduce the frequency of updates. |
-| Automatically enable the energy-saving mode when the battery is too low | - |
-| Make it easier for skins to be selected | If disabled, only the active part of the skin will be considered selected. |
-| Show skin background when the cursor is over it | This option is only available for skins without background. |
-| Touch Screen Mode | Enable this feature to display move buttons next to the scroll bar. |
-| Skin depth layer on screen | Use this option to adjust at which depth level the Quanto Flx skin is positioned on the screen. |
-| The overall opacity of the skin | When the cursor passes over the skin, the skin becomes opaque; when the cursor leaves, it returns to its original opacity. Don't confuse it with the Opacity settings in the "Appearance" section above. |
-| Lock the position of all skins | Enable this option to prevent the skin from being accidentally moved. |
-| Reset the position of the skin after unloading it | - |
-| Style Clipboard | This tool helps you quickly apply panel styles. [Learn more about it.](#more-details-of-style-clipboard) |
+| Option									| Description																																|
+|-------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Show Quanto Flx Tray Icon							| Through this tray icon, you can perform global operations on Quanto Flx and Rainmeter.																						|
+| Switch the theme periodically							| You can set a time schedule so that Quanto Flx automatically switches themes.																								|
+| Change the accent color and foreground color when wallpaper changes		| Make the accent and foreground colors follow the wallpaper. You can choose the colors that the accent and foreground colors should correspond to. [Learn more about it.](#more-details-of-change-the-accent-color-and-foreground-color-when-wallpaper-changes)	|
+| Energy-Saving Mode								| It will disable animations and reduce the frequency of updates.																									|
+| Automatically enable the energy-saving mode when the battery is too low	| -																																	|
+| Make it easier for skins to be selected					| If disabled, only the active part of the skin will be considered selected.																								|
+| Show skin background when the cursor is over it				| This option is only available for skins without background.																										|
+| Touch Screen Mode								| Enable this feature to display move buttons next to the scroll bar.																									|
+| Skin depth layer on screen							| Use this option to adjust at which depth level the Quanto Flx skin is positioned on the screen.																					|
+| The overall opacity of the skin						| When the cursor passes over the skin, the skin becomes opaque; when the cursor leaves, it returns to its original opacity. Don't confuse it with the Opacity settings in the "Appearance" section above.								|
+| Lock the position of all skins						| Enable this option to prevent the skin from being accidentally moved.																									|
+| Reset the position of the skin after unloading it				| -																																	|
+| Style Clipboard								| This tool helps you quickly apply panel styles. [Learn more about it.](#more-details-of-style-clipboard)																				|
 
 ## More details of "Change the accent color and foreground color when wallpaper changes"
 
@@ -137,13 +137,13 @@ When performing the "Restore" operation, Quanto Flx will try to read the skin se
 
 > The following is the explanation of some keywords:
 > 
-> | Keywords | Type | Description | Sample |
-> |-|-|-|-|
-> | `.\` | - | Current directory. | - |
-> | `%USERPROFILE%` | Environment Variable | Directory where users store their personal files. | `C:\Users\(Username)` |
-> | `#ROOTCONFIGPATH#` | Rainmeter Built-In Variable | Path to [Root config](https://docs.rainmeter.net/manual/skins/#Root). Here, it refers to the root directory of Quanto Flx. | `%USERPROFILE%\Documents\Rainmeter\Skins\QuantoFlx\` |
-> | `#Bkup.Pth#` | Quanto Flx Variable | Backup directory. | `%USERPROFILE%\Documents` |
-> | `#Sl.Pk#` | Quanto Flx Variable | The internal name of selected package. | `QuantoFlx.Gadgets` |
+> | Keywords		| Type				| Description															| Sample						|
+> |---------------------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
+> | `.\`		| -				| Current directory.														| -							|
+> | `%USERPROFILE%`	| Environment Variable		| Directory where users store their personal files.										| `C:\Users\(Username)`					|
+> | `#ROOTCONFIGPATH#`	| Rainmeter Built-In Variable	| Path to [Root config](https://docs.rainmeter.net/manual/skins/#Root). Here, it refers to the root directory of Quanto Flx.	| `%USERPROFILE%\Documents\Rainmeter\Skins\QuantoFlx\`	|
+> | `#Bkup.Pth#`	| Quanto Flx Variable		| Backup directory.														| `%USERPROFILE%\Documents`				|
+> | `#Sl.Pk#`		| Quanto Flx Variable		| The internal name of selected package.											| `QuantoFlx.Gadgets`					|
 
 The default `#Bkup.Pth#` is `%USERPROFILE%\Documents`. 
 

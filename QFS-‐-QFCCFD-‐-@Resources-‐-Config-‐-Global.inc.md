@@ -27,7 +27,7 @@
 ## Constant Variables
 
 |	| Variable Name		| Friendly Name															| Description																				|
-|-------|-----------------------|-------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|-------|-----------------------|-------------------------------------------------------------------------------------------------------------------------------|-------	----------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 🟨	| `Pk@`			| The location of the package's `@` folder											| Use this variable to access the contents of the `@` folder in your package. You will see this variable in many places.						|
 | 🟨	| `Ac.Variants`		| A group of commands that are executed when the "Variants..." option is selected in the skin's context menu or elsewhere	| Executing this command group will change the context menu used by the skin to the "Variants" list menu, changing back to the normal context menu when deselected.	|
 | 🟨	| `Ac.Skin_Settings`	| A group of commands that are executed when the "Skin Settings" option is selected in the skin's context menu or elsewhere	| Executing this command group can switch the skin to `SkinSettings.ini` to provide a graphical interface so that users can easily set skin parameters.			|
@@ -48,7 +48,7 @@
 
 |	| Variable Name	| Friendly Name					| Description																													|
 |-------|---------------|-----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 🟥	| `CM`		| The name of the context menu currently in use | You can use this command group to change the currently used context menu: `[!SetVariable "CM" "#Sk.Nm#.YourCustomContextMenu"][!Delay 16][!Update][!SkinCustomMenu][!Delay 16][!Update][!SetVariable "CM" "#Sk.Nm#.CMCommon"][!Update]`	|
+| 🟥	| `CM`		| The name of the context menu currently in use	| You can use this command group to change the currently used context menu: `[!SetVariable "CM" "#Sk.Nm#.YourCustomContextMenu"][!Delay 16][!Update][!SkinCustomMenu][!Delay 16][!Update][!SetVariable "CM" "#Sk.Nm#.CMCommon"][!Update]`	|
 
 # Meter Styles
 
@@ -80,37 +80,37 @@ Apply this Style to enable Quanto Flx Common Text Formats (aka QFCTF).
 
 Insert the following code into the two ends of the text you want to modify its style, you can get the corresponding style. Nested style is supported. Insert a "\\" into the code to escape formatting.
 
-| Code		| Description							|
-|--------------:|:--------------------------------------------------------------|
-| `//`		| Italic text.							| 
-| `**`		| Bold text.							|
-| `__`		| Underline text.						|
-| `--`		| Strikethrough text.						|
-| ` `` `	| Monospaced text.						|
-| `^^`		| Uppercased text.						|
-| `@@`		| Tint the text to the accent color.				|
-| `@^0`		| Tint the text to the color Black `rgb(0, 0, 0)`.      	|
-| `@^1`		| Tint the text to the color Red `rgb(170, 0, 0)`.    		|
-| `@^2`		| Tint the text to the color Yellow `rgb(170, 85, 0)`.   	|
-| `@^3`		| Tint the text to the color Green `rgb(0, 170, 0)`.    	|
-| `@^4`		| Tint the text to the color Cyan `rgb(0, 170, 170)`.  		|
-| `@^5`		| Tint the text to the color Blue `rgb(0, 0, 170)`.    		|
-| `@^6`		| Tint the text to the color Magenta `rgb(170, 0, 170)`.  	|
-| `@^7`		| Tint the text to the color Light Gray `rgb(170, 170, 170)`.	|
-| `@^8`		| Tint the text to the color Gray `rgb(85, 85, 85)`.   		|
-| `@^9`		| Tint the text to the color Bright Red `rgb(255, 85, 85)`.  	|
-| `@^A`		| Tint the text to the color Bright Yellow`rgb(255, 255, 85)`. 	|
-| `@^B`		| Tint the text to the color Bright Green`rgb(85, 255, 85)`.  	|
-| `@^C`		| Tint the text to the color Bright Cyan`rgb(85, 255, 255)`. 	|
-| `@^D`		| Tint the text to the color Bright Blue`rgb(85, 85, 255)`.  	|
-| `@^E`		| Tint the text to the color Bright Magenta`rgb(255, 85, 255)`. |
-| `@^F`		| Tint the text to the color White `rgb(255, 255, 255)`.	|
-| `+-3`		| Smaller text (6.2 pt).					|
-| `+-2`		| Smaller text (7.29 pt).					|
-| `+-1`		| Smaller text (8.55 pt).					|
-| `++1`		| Larger text (11.73 pt).					|
-| `++2`		| Larger text (13.7 pt).					|
-| `++3`		| Larger text (16 pt).						|
+| Code		| Description								|
+|--------------:|:----------------------------------------------------------------------|
+| `//`		| Italic text.								|
+| `**`		| Bold text.								|
+| `__`		| Underline text.							|
+| `--`		| Strikethrough text.							|
+| ` `` `	| Monospaced text.							|
+| `^^`		| Uppercased text.							|
+| `@@`		| Tint the text to the accent color.					|
+| `@^0`		| Tint the text to the color Black `rgb(0, 0, 0)`. 			|
+| `@^1`		| Tint the text to the color Red `rgb(170, 0, 0)`. 			|
+| `@^2`		| Tint the text to the color Yellow `rgb(170, 85, 0)`. 			|
+| `@^3`		| Tint the text to the color Green `rgb(0, 170, 0)`. 			|
+| `@^4`		| Tint the text to the color Cyan `rgb(0, 170, 170)`. 			|
+| `@^5`		| Tint the text to the color Blue `rgb(0, 0, 170)`. 			|
+| `@^6`		| Tint the text to the color Magenta `rgb(170, 0, 170)`. 		|
+| `@^7`		| Tint the text to the color Light Gray `rgb(170, 170, 170)`.		|
+| `@^8`		| Tint the text to the color Gray `rgb(85, 85, 85)`. 			|
+| `@^9`		| Tint the text to the color Bright Red `rgb(255, 85, 85)`. 		|
+| `@^A`		| Tint the text to the color Bright Yellow `rgb(255, 255, 85)`. 	|
+| `@^B`		| Tint the text to the color Bright Green `rgb(85, 255, 85)`. 		|
+| `@^C`		| Tint the text to the color Bright Cyan `rgb(85, 255, 255)`. 		|
+| `@^D`		| Tint the text to the color Bright Blue `rgb(85, 85, 255)`. 		|
+| `@^E`		| Tint the text to the color Bright Magenta `rgb(255, 85, 255)`.	|
+| `@^F`		| Tint the text to the color White `rgb(255, 255, 255)`.		|
+| `+-3`		| Smaller text (6.2 pt).						|
+| `+-2`		| Smaller text (7.29 pt).						|
+| `+-1`		| Smaller text (8.55 pt).						|
+| `++1`		| Larger text (11.73 pt).						|
+| `++2`		| Larger text (13.7 pt).						|
+| `++3`		| Larger text (16 pt).							|
 
 The following is a sample text and its rendering effect:
 
@@ -122,10 +122,10 @@ The following is a sample text and its rendering effect:
 
 ```
 Noticed? You can __style your text__! **Double-click here** to learn how it works.
-//Italic//    **Bold**
+//Italic// **Bold**
 __Underline__ --Strikethrough--
-``Monospaced``  ^^Uppercased^^
-@@Colored@@   __**@@Nested Style!@@**__
+``Monospaced`` ^^Uppercased^^
+@@Colored@@ __**@@Nested Style!@@**__
 +-3TEX+-3+-2TEX+-2+-1TEX+-1TEX++1TEX++1++2TEX++2++3TEXT++3
 @^F█@^F@^7█@^7@^8█@^8@^0█@^0@^1█@^1@^2█@^2@^3█@^3@^4█@^4@^5█@^5@^6█@^6@^9█@^9@^A█@^A@^B█@^B@^C█@^C@^D█@^D@^E█@^E
 *\*Insert \ to escape formatting*\*
@@ -182,7 +182,7 @@ Meter=Shape
 MeterStyle=St.ZnCt|St.Hv
 X=(-4*#Sc#)r
 Y=(-4*#Sc#)r
-Shape=Rectangle 0,0,(24*#Sc#),(24*#Sc#),(#Cr#/2),(#Cr#/2) | #Da.Sk# | #Fl.Cl.Hv#
+Shape=Rectangle 0,0,(24*#Sc#),(24*#Sc#),(#Cr#/2),(#Cr#/2)	| #Da.Sk#	| #Fl.Cl.Hv#
 ```
 
 The `HMt.Sample` Meter is hidden by default and will only be displayed when the cursor is above the `Mt.Sample` Meter.
@@ -208,7 +208,7 @@ Meter=Shape
 MeterStyle=St.ZnCt|St.Hv
 X=(-4*#Sc#)r
 Y=(-4*#Sc#)r
-Shape=Rectangle 0,0,(24*#Sc#),(24*#Sc#),(#Cr#/2),(#Cr#/2) | #Da.Sk# | Fill Color 196,43,28
+Shape=Rectangle 0,0,(24*#Sc#),(24*#Sc#),(#Cr#/2),(#Cr#/2)	| #Da.Sk#	| Fill Color 196,43,28
 Group=HMt.Sample
 
 [Mt.Sample.Hover.2]
@@ -236,11 +236,11 @@ Here is an example:
 [Mt.SampleButton]
 Meter=Shape
 MeterStyle=St.ZnCt|St.Bt.Sp
-Shape=Rectangle 0,0,(24*#sc#),(24*#sc#),(#Cr#/2),(#Cr#/2) | #da.sk# | #Fl.Cl.Ob#
+Shape=Rectangle 0,0,(24*#sc#),(24*#sc#),(#Cr#/2),(#Cr#/2)	| #da.sk#	| #Fl.Cl.Ob#
 Shape2=Rectangle (#sc#),(#sc#),(22*#sc#),(22*#sc#),(min((#Cr#/2-#sc#),0)),(min((#Cr#/2-#sc#),0))
-Shape3=Combine Shape | Exclude Shape2
-Shape4=Rectangle 0,0,(24*#sc#),(24*#sc#),(#Cr#/2),(#Cr#/2) | #da.sk# | #Fl.Cl.Ob#
-Shape5=Rectangle 0,0,(24*#sc#),(24*#sc#),(#Cr#/2),(#Cr#/2) | #da.sk# | Extend Hover
+Shape3=Combine Shape	| Exclude Shape2
+Shape4=Rectangle 0,0,(24*#sc#),(24*#sc#),(#Cr#/2),(#Cr#/2)	| #da.sk#	| #Fl.Cl.Ob#
+Shape5=Rectangle 0,0,(24*#sc#),(24*#sc#),(#Cr#/2),(#Cr#/2)	| #da.sk#	| Extend Hover
 ```
 
 When the cursor is moved to this Meter, the Meter will change color (depending on the color scheme you are using).
