@@ -1,14 +1,14 @@
-# Content
+﻿# Content
 
 - [Install Rainmeter & Quanto Flx](#install-rainmeter--quanto-flx)
 - [Use Quanto Flx](#use-quanto-flx)
-  - [Skins](#skins)
-  - [Skin Settings](#skin-settings)
-  - [Quanto Flx Manager](#quanto-flx-manager)
-    - [Skin List of Package](#skin-list-of-package)
-    - [Settings](#settings)
-    - [Backup & Restore](#backup--restore)
-  - [Something you should know](#something-you-should-know)
+	- [Skins](#skins)
+	- [Skin Settings](#skin-settings)
+	- [Quanto Flx Manager](#quanto-flx-manager)
+		- [Skin List of Package](#skin-list-of-package)
+		- [Settings](#settings)
+		- [Backup & Restore](#backup--restore)
+	- [Something you should know](#something-you-should-know)
 
 # Install Rainmeter & Quanto Flx
 
@@ -25,7 +25,7 @@
 3. Run it, and click "Install". Normally, you should see this:
 
 <div align="center">
-  <img width="400" alt="Install Package Setup" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0001.png">
+	<img width="400" alt="Install Package Setup" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0001.png">
 </div>
 
 > [!IMPORTANT]
@@ -36,12 +36,12 @@
 4. Follow the wizard to initialize Quanto Flx. Normally, you should see these:
 
 <div align="center">
-  <img width="400" alt="Quanto Flx Setup #1" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0007.png">
-  <img width="400" alt="Quanto Flx Setup #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0002.png">
-  <img width="400" alt="Quanto Flx Setup #3" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0003.png">
-  <img width="400" alt="Quanto Flx Setup #4" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0004.png">
-  <img width="400" alt="Quanto Flx Setup #5" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0005.png">
-  <img width="400" alt="Quanto Flx Setup #6" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0006.png">
+	<img width="400" alt="Quanto Flx Setup #1" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0007.png">
+	<img width="400" alt="Quanto Flx Setup #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0002.png">
+	<img width="400" alt="Quanto Flx Setup #3" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0003.png">
+	<img width="400" alt="Quanto Flx Setup #4" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0004.png">
+	<img width="400" alt="Quanto Flx Setup #5" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0005.png">
+	<img width="400" alt="Quanto Flx Setup #6" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0006.png">
 </div>
 
 > [!TIP]
@@ -74,15 +74,15 @@ Middle-click to switch its scale/style (if available). Many skins have alternati
 
 Right-click to display the context menu. The context menu generally complements the usage of the skin and is the entry point to the Skin Settings, which is an important part of understanding the usage of the skin and customizing it. Hold Ctrl and right-click to open the Rainmeter skin generic context menu, ignoring the state (includes "Click through").
 
-| Context Menu Option | Description |
-|-|-|
-| Skin Settings | Open its skin settings |
-| Manage Quanto Flx | Open Quanto Flx Manager |
-| Help | See the corresponding tips in the Quanto Flx Wiki, or the tips page given by the package author |
-| Variants... | View the list of styles available for this skin |
-| Refresh | Refresh this skin instantly |
-| Unload | Unload/Close this skin instantly |
-| More... | Switch to Rainmeter skin generic context menu |
+| Context Menu Option	| Description												|
+|-	|-	|
+| Skin Settings		| Open its skin settings										|
+| Manage Quanto Flx	| Open Quanto Flx Manager										|
+| Help			| See the corresponding tips in the Quanto Flx Wiki, or the tips page given by the package author	|
+| Variants...		| View the list of styles available for this skin							|
+| Refresh		| Refresh this skin instantly										|
+| Unload		| Unload/Close this skin instantly									|
+| More...		| Switch to Rainmeter skin generic context menu								|
 
 ## Skin Settings
 
@@ -94,11 +94,11 @@ Right-click to display the context menu. The context menu generally complements 
 
 Open **Skin Settings** to set various parameters of the skin. There are 3 common setting options:
 
-| Option | Description |
-|-|-|
-| Gradient Background | Enabling this feature will allow you to set the background of this skin to any solid color or gradient. |
-| Combination | Enabling this feature can help keep your layout from looking too loose and more organized. It should be noted that this will *only make visual changes*, it does not actually form a "skin group", and you still need to hold down Ctrl+Alt to move skins in batches. |
-| Opacity | You can adjust the opacity of each skin individually. Adjusting this option may have different effects on different skins, such as changing the opacity of the background for the panel, while adjusting other skins without a background will change the overall opacity. |
+| Option	| Description	|
+|-	|-	|
+| Gradient Background	| Enabling this feature will allow you to set the background of this skin to any solid color or gradient.	|
+| Combination	| Enabling this feature can help keep your layout from looking too loose and more organized. It should be noted that this will *only make visual changes*, it does not actually form a "skin group", and you still need to hold down Ctrl+Alt to move skins in batches.	|
+| Opacity	| You can adjust the opacity of each skin individually. Adjusting this option may have different effects on different skins, such as changing the opacity of the background for the panel, while adjusting other skins without a background will change the overall opacity.	|
 
 ## Quanto Flx Manager
 

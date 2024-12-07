@@ -1,10 +1,10 @@
-# Content
+﻿# Content
 
 - Overview
 - Use "Combination" function to organize your layout
 - [Create a special shortcut](#create-a-special-shortcut)
-  - [Create a shortcut to a website](#create-a-shortcut-to-a-website)
-  - [Create a shortcut to a Modern/UWP/Windows 11 program](#create-a-shortcut-to-a-modernuwpwindows-11-program)
+	- [Create a shortcut to a website](#create-a-shortcut-to-a-website)
+	- [Create a shortcut to a Modern/UWP/Windows 11 program](#create-a-shortcut-to-a-modernuwpwindows-11-program)
 - Use "Shortcut Group" function to conformity your shortcuts
 
 # Create a special shortcut
@@ -61,10 +61,10 @@ Now we've got everything in place. Go to Quanto Flx Manager -> "Quanto Flx Short
 
 - Set the icon:
 
-  - Click "Select" button next to the text box of "Icon".
+	- Click "Select" button next to the text box of "Icon".
 
-  - In a new window, go to the directory where the icon image just mentioned is located.
+	- In a new window, go to the directory where the icon image just mentioned is located.
 
-  - Select the biggest icon image in the folder. In general, images with a file name with `targetsize-256` are best used as shortcut icons.
+	- Select the biggest icon image in the folder. In general, images with a file name with `targetsize-256` are best used as shortcut icons.
 
 You can also click "Show advanced settings" to make further settings of this shortcut. When you're done, click "Next" -> "Apply" to make a shortcut.

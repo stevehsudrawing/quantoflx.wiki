@@ -1,15 +1,15 @@
-> [!TIP]
+﻿> [!TIP]
 > Use a widescreen device such as a computer or tablet for better readability.
 
 # Content
 
 * [General](#General)
 * [Appearance](#Appearance)
-  * [Themes](#Themes)
-  * [More details of "Blur Mode"](#more-details-of-blur-mode)
+	* [Themes](#Themes)
+	* [More details of "Blur Mode"](#more-details-of-blur-mode)
 * [Global Functions](#Global-Functions)
-  * [More details of "Change the accent color and foreground color when wallpaper changes"](#more-details-of-change-the-accent-color-and-foreground-color-when-wallpaper-changes)
-  * [More details of "Style Clipboard"](#more-details-of-style-clipboard)
+	* [More details of "Change the accent color and foreground color when wallpaper changes"](#more-details-of-change-the-accent-color-and-foreground-color-when-wallpaper-changes)
+	* [More details of "Style Clipboard"](#more-details-of-style-clipboard)
 * [Backup & Restore Function](#backup--restore-function)
 * [Update Quanto Flx](#Update-Quanto-Flx)
 

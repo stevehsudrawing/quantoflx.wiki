@@ -1,4 +1,4 @@
-<a href="">
+﻿<a href="">
 	<picture>
 		<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/.github/images/Misc/Wiki/_Footer/BackToTheTop_0.png">
 		<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/.github/images/Misc/Wiki/_Footer/BackToTheTop_1.png">

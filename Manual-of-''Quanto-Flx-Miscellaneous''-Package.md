@@ -1,4 +1,4 @@
-> [!TIP]
+﻿> [!TIP]
 > Use a widescreen device such as a computer or tablet for better readability.
 
 # Content
@@ -10,17 +10,17 @@
 | [Skeuomorphic Clock](#skeuomorphic-clock) | [Text Options](#text-options)| [Visualiser](#visualiser) | |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Background_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Background_1.png">
-  <img alt="Background Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Background_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Background_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Background_1.png">
+	<img alt="Background Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Background_0.png" align="right" width="32">
 </picture>
 
 # Background
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/Background_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/Background_1.png">
-  <img alt="Background Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/Background_0.png" align="right" width="384">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/Background_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/Background_1.png">
+	<img alt="Background Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/Background_0.png" align="right" width="384">
 </picture>
 
 To acccommodate panels.
@@ -53,9 +53,9 @@ For other styles: Click "Collapse" button on both sides to hide all skins, and c
 | `Cl.Eb` | Color of the "Expand" button | String | Any RGB color | `255,255,255` | - |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/BlankPanel_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/BlankPanel_1.png">
-  <img alt="BlankPanel Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/BlankPanel_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/BlankPanel_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/BlankPanel_1.png">
+	<img alt="BlankPanel Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/BlankPanel_0.png" align="right" width="32">
 </picture>
 
 # Blank Panel
@@ -109,17 +109,17 @@ Besides that, you can write custom Meters/Measures in the "Skin Settings" file.
 > | `#Sk.Nm#` | Quanto Flx Variable | Internel name of the skin. | `BlankPanel\01` |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Background_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Background_1.png">
-  <img alt="Background Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Background_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Background_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Background_1.png">
+	<img alt="Background Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Background_0.png" align="right" width="32">
 </picture>
 
 # Control Bar
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/ControlBar_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/ControlBar_1.png">
-  <img alt="ControlBar Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/ControlBar_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/ControlBar_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/ControlBar_1.png">
+	<img alt="ControlBar Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/ControlBar_0.png" align="right" width="32">
 </picture>
 
 Control skins in one bar.
@@ -158,9 +158,9 @@ Below is the explanation of buttons.
 | `Op.Bg_Cstm.Bg` | Background Opacity | Floating-Point Number | [0,1] | 0 | - |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Customization_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Customization_1.png">
-  <img alt="Customization Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Customization_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Customization_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Customization_1.png">
+	<img alt="Customization Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Customization_0.png" align="right" width="32">
 </picture>
 
 # Customizable Image Skin
@@ -195,9 +195,9 @@ Click to open the target you set.
 | `ImgRtt` | Rotate | Integer | [0,360] | 0 | - |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/CustomText_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/CustomText_1.png">
-  <img alt="CustomText Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/CustomText_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/CustomText_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/CustomText_1.png">
+	<img alt="CustomText Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/CustomText_0.png" align="right" width="32">
 </picture>
 
 # Custom Text
@@ -231,17 +231,17 @@ Put some word on the desktop.
 | `Cntn` | Content | String | Any string | `Lorem ipsum dolor sit amet, consectetur adipisicing elit` | - |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/DigitalClock_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/DigitalClock_1.png">
-  <img alt="DigitalClock Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/DigitalClock_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/DigitalClock_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/DigitalClock_1.png">
+	<img alt="DigitalClock Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/DigitalClock_0.png" align="right" width="32">
 </picture>
 
 # Digital Clock
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/DigitalClock_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/DigitalClock_1.png">
-  <img alt="DigitalClock Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/DigitalClock_0.png" align="right" width="160">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/DigitalClock_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/DigitalClock_1.png">
+	<img alt="DigitalClock Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/DigitalClock_0.png" align="right" width="160">
 </picture>
 
 You can choose to use a complete digital clock, or build one yourself.
@@ -277,9 +277,9 @@ Except for the following settings, other settings are the same as [Custom Text](
 | `DaylightSavingTime` | Daylight saving time | Integer | 0/1 | 1 | [Learn more about it.](https://docs.rainmeter.net/manual/measures/time/#DaylightSavingTime) |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/DividingLine_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/DividingLine_1.png">
-  <img alt="DividingLine Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/DividingLine_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/DividingLine_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/DividingLine_1.png">
+	<img alt="DividingLine Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/DividingLine_0.png" align="right" width="32">
 </picture>
 
 # Divider
@@ -302,17 +302,17 @@ Dividers.
 | `Cl.Cstm` | Spcacing between Clock & Date | Integer | Any integer | 0 | - |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Ruler_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Ruler_1.png">
-  <img alt="Ruler Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Ruler_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Ruler_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Ruler_1.png">
+	<img alt="Ruler Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Ruler_0.png" align="right" width="32">
 </picture>
 
 # Ruler
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/Ruler_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/Ruler_1.png">
-  <img alt="Ruler Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/Ruler_0.png" align="right" width="256">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/Ruler_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/Ruler_1.png">
+	<img alt="Ruler Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/Ruler_0.png" align="right" width="256">
 </picture>
 
 A tool to assist the user in placing the skin.
@@ -328,17 +328,17 @@ Click "Collapse" or "Expand" button to change its width.
 Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/SkeuomorphicClock_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/SkeuomorphicClock_1.png">
-  <img alt="SkeuomorphicClock Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/SkeuomorphicClock_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/SkeuomorphicClock_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/SkeuomorphicClock_1.png">
+	<img alt="SkeuomorphicClock Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/SkeuomorphicClock_0.png" align="right" width="32">
 </picture>
 
 # Skeuomorphic Clock
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/SkeuomorphicClock_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/SkeuomorphicClock_1.png">
-  <img alt="SkeuomorphicClock Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/SkeuomorphicClock_0.png" align="right" width="256">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/SkeuomorphicClock_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/SkeuomorphicClock_1.png">
+	<img alt="SkeuomorphicClock Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/SkeuomorphicClock_0.png" align="right" width="256">
 </picture>
 
 A wallpaper skeuomorphic clock.
@@ -361,17 +361,17 @@ Except for the following settings, other settings are consistent with [the skin 
 | `AeroEf` | Aero Effect | Integer | 0/1 | 1 | It is only effective when the system you're running is Windows 7 and the "Blur Mode" in the Global Settings is "Aero". |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/TextOptions_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/TextOptions_1.png">
-  <img alt="TextOptions Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/TextOptions_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/TextOptions_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/TextOptions_1.png">
+	<img alt="TextOptions Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/TextOptions_0.png" align="right" width="32">
 </picture>
 
 # Text Options
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/TextOptions_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/TextOptions_1.png">
-  <img alt="TextOptions Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/TextOptions_0.png" align="right" width="128">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/TextOptions_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/TextOptions_1.png">
+	<img alt="TextOptions Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/TextOptions_0.png" align="right" width="128">
 </picture>
 
 Customizable shortcuts or superlinks.
@@ -401,17 +401,17 @@ Click an option to open its target you set.
 | `Mt.0*_Tg` | Option Target | String | Any path or URL | (Non-fixed value) | - |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Visualiser_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Visualiser_1.png">
-  <img alt="Visualiser Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Visualiser_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Visualiser_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Visualiser_1.png">
+	<img alt="Visualiser Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Icons/Visualiser_0.png" align="right" width="32">
 </picture>
 
 # Visualiser
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/Visualiser_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/Visualiser_1.png">
-  <img alt="Visualiser Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/Visualiser_0.png" align="right" width="512">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/Visualiser_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/Visualiser_1.png">
+	<img alt="Visualiser Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Misc/Images/Visualiser_0.png" align="right" width="512">
 </picture>
 
 Bring the music to the screen!

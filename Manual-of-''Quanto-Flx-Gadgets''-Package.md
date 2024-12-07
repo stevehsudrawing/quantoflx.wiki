@@ -1,4 +1,4 @@
-> [!TIP]
+﻿> [!TIP]
 > Use a widescreen device such as a computer or tablet for better readability.
 
 # Content
@@ -11,9 +11,9 @@
 | [Weather](#Weather) | [World Clock](#World-Clock) | | |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calculator_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calculator_1.png">
-  <img alt="Calculator Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calculator_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calculator_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calculator_1.png">
+	<img alt="Calculator Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calculator_0.png" align="right" width="32">
 </picture>
 
 # Calculator
@@ -49,9 +49,9 @@ Click buttons to enter the formula into the calculator. Click `=` to display the
 | `Sound` | Sound | Integer | 0/1 | 1 | This option determines whether the button makes a sound when clicked. |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calendar_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calendar_1.png">
-  <img alt="Calendar Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calendar_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calendar_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calendar_1.png">
+	<img alt="Calendar Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calendar_0.png" align="right" width="32">
 </picture>
 
 # Calendar
@@ -90,9 +90,9 @@ For 4x4 style: Move the cursor to the highlighted date to view the holiday (if "
 | List of Events | `QuantoFlx\@Resources\Config\Language\(Language)\CalendarEvents.xml` | You can find the correct way to edit it in the "Using Event Files" entry in [this document](https://smurfier.github.io/LuaCalendar/). |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Clock_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Clock_1.png">
-  <img alt="Clock Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Clock_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Clock_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Clock_1.png">
+	<img alt="Clock Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Clock_0.png" align="right" width="32">
 </picture>
 
 # Clock
@@ -125,9 +125,9 @@ Displays the current time in the form of a digital or skeuomorphic clock.
 | `Ppos.X.Nm`<br>`Ppos.Y.Nm` | Text Position Offset (Horizontal/Vertical) | Integer | Any integer | 0 | If the numbers displayed on the skin are in the wrong position, you can try adjusting these values. Only available in 4x4 style. |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Desktop_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Desktop_1.png">
-  <img alt="Desktop Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Desktop_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Desktop_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Desktop_1.png">
+	<img alt="Desktop Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Desktop_0.png" align="right" width="32">
 </picture>
 
 # Desktop
@@ -163,9 +163,9 @@ Only available in "Customizable Size" style: Drag <picture><source media="(prefe
 | `ASIIOW` | Always show icon instead of wallpaper | Integer | 0/1 | 0 | - |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/FolderViewer_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/FolderViewer_1.png">
-  <img alt="FolderViewer Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/FolderViewer_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/FolderViewer_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/FolderViewer_1.png">
+	<img alt="FolderViewer Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/FolderViewer_0.png" align="right" width="32">
 </picture>
 
 # Folder Viewer
@@ -222,9 +222,9 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.
 | `HideExtensions` | Hide extensions on display | Integer | 0/1 | 1 | If turned off, files will show their full name. |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Gallery_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Gallery_1.png">
-  <img alt="Gallery Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Gallery_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Gallery_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Gallery_1.png">
+	<img alt="Gallery Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Gallery_0.png" align="right" width="32">
 </picture>
 
 # Gallery
@@ -264,9 +264,9 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.
 | `UpdateDivider` | Update Interval | Integer | [10,86400] | 30 | This option determines how often the image will be changed. |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/MediaControl_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/MediaControl_1.png">
-  <img alt="MediaControl Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/MediaControl_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/MediaControl_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/MediaControl_1.png">
+	<img alt="MediaControl Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/MediaControl_0.png" align="right" width="32">
 </picture>
 
 # Media Control
@@ -351,9 +351,9 @@ When using `WebNowPlaying` Plugin, make sure that *only one player is running*, 
 If your music player is not mentioned here, it is *not supported* by this skin, such as Kugou Music (酷狗音乐), QQ Music (QQ 音乐), etc.
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/RSS_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/RSS_1.png">
-  <img alt="RSS Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/RSS_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/RSS_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/RSS_1.png">
+	<img alt="RSS Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/RSS_0.png" align="right" width="32">
 </picture>
 
 # RSS Feeds
@@ -393,9 +393,9 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.
 | `UserAgent` | User Agent | String | A [valid user agent](https://docs.rainmeter.net/manual/measures/webparser/#UserAgent) | `Rainmeter WebParser plugin` | Normally, you don't need to modify it unless you have special needs. |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Search_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Search_1.png">
-  <img alt="Search Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Search_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Search_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Search_1.png">
+	<img alt="Search Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Search_0.png" align="right" width="32">
 </picture>
 
 # Search
@@ -431,9 +431,9 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.
 | `Cylindrical` | Cylindrical | Integer | 0/1 | 0 | If enabled, the skin's appearance will become cylindrical. |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Start_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Start_1.png">
-  <img alt="Start Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Start_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Start_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Start_1.png">
+	<img alt="Start Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Start_0.png" align="right" width="32">
 </picture>
 
 # Start
@@ -470,9 +470,9 @@ Only available in "Customizable Size" style: Drag <picture><source media="(prefe
 | `FEPWI` | Fill entire panel with image | Integer | 0/1 | 0 | If enabled, the image fills the entire skin. It only works when the "Icon Style" is "Custom Image". |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/StickyNotes_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/StickyNotes_1.png">
-  <img alt="StickyNotes Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/StickyNotes_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/StickyNotes_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/StickyNotes_1.png">
+	<img alt="StickyNotes Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/StickyNotes_0.png" align="right" width="32">
 </picture>
 
 # Sticky Notes
@@ -611,9 +611,9 @@ Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, ad
 | Contents | `#Pk@#Config\SkinSettings\StickyNotes\(Index).txt` | This text file stores the contents of the corresponding Sticky Note. |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/ToDoList_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/ToDoList_1.png">
-  <img alt="ToDoList Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/ToDoList_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/ToDoList_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/ToDoList_1.png">
+	<img alt="ToDoList Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/ToDoList_0.png" align="right" width="32">
 </picture>
 
 # To-Do List
@@ -652,9 +652,9 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.
 | `Title` | Title | String | Any text | `#Tm.To_Do_List#` | You can customize the title of this skin. |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Weather_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Weather_1.png">
-  <img alt="Weather Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Weather_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Weather_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Weather_1.png">
+	<img alt="Weather Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Weather_0.png" align="right" width="32">
 </picture>
 
 # Weather
@@ -753,9 +753,9 @@ A weather icon pack is a folder that stores icons representing various weather c
 | <img width="32" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/99.png">| <img width="32" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/99.png"> | `99.png` | Thunderstorm with heavy hail |
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/WorldClock_0.png">
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/WorldClock_1.png">
-  <img alt="WorldClock Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/WorldClock_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/WorldClock_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/WorldClock_1.png">
+	<img alt="WorldClock Icon" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/WorldClock_0.png" align="right" width="32">
 </picture>
 
 # World Clock

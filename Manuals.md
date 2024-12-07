@@ -1,4 +1,4 @@
-# Manuals
+﻿# Manuals
 These manuals may help you customize Quanto Flx.
 - [Global Settings and Functions](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions)
 - ["Quanto Flx Gadgets" Package](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-Gadgets''-Package)

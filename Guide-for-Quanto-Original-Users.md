@@ -1,4 +1,4 @@
-# Why choose Flx, instead of Original?
+﻿# Why choose Flx, instead of Original?
 
 Quanto Flx is a *huge improved edition* of [Quanto Original](/SteveHsuDrawing/quanto) with the same usage. It has the following improvements over previous edition:
 
@@ -15,6 +15,6 @@ Of course, since Flx Edition and Original Edition are *not the same series*, the
 # Terminology Differences
 
 | Quanto Original | Quanto Flx | 
-|-|-|
+|-	|-	|
 | Add-ons & Official Skin Suites | Packages |
 | Quanto Settings | Quanto Flx Manager |

@@ -1,12 +1,12 @@
-# In what cases do you NOT NEED to uninstall?
+﻿# In what cases do you NOT NEED to uninstall?
 
 - **Upgrading Quanto Flx**
 
-  Normally, there is no need to uninstall Quanto Flx before upgrading it.
+	Normally, there is no need to uninstall Quanto Flx before upgrading it.
 
 - **Unable to apply default layout after initializing Quanto Flx, or even launch Rainmeter**
 
-  In this case, what you need to do is to launch Rainmeter's Safe Layout (by holding down the "Crtl" key and opening Rainmeter) without having to uninstall Quanto Flx. Click [here](https://github.com/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#it-fails-to-initialize-quanto-flx-and-i-cant-even-launch-rainmeter-any-more) to learn more.
+	In this case, what you need to do is to launch Rainmeter's Safe Layout (by holding down the "Crtl" key and opening Rainmeter) without having to uninstall Quanto Flx. Click [here](https://github.com/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#it-fails-to-initialize-quanto-flx-and-i-cant-even-launch-rainmeter-any-more) to learn more.
 
 # Before uninstalling
 

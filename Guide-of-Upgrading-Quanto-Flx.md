@@ -1,4 +1,4 @@
-# Before upgrading
+﻿# Before upgrading
 
 > [!CAUTION]
 > If you install the upgrade directly, your settings will be lost. 

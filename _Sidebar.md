@@ -1,4 +1,4 @@
-<a href="https://github.com/stevehsudrawing/quantoflx/wiki">
+﻿<a href="https://github.com/stevehsudrawing/quantoflx/wiki">
 	<picture>
 		<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QuantoFlx_0.png">
 		<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QuantoFlx_1.png">

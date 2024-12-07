@@ -1,4 +1,4 @@
-# Guides
+﻿# Guides
 These guides describe how to install and use Quanto Flx.
 - [For New Users](https://github.com/stevehsudrawing/quantoflx/wiki/Guide-for-New-Users)
 - [For Quanto Original Users](https://github.com/stevehsudrawing/quantoflx/wiki/Guide-for-Quanto-Original-Users)

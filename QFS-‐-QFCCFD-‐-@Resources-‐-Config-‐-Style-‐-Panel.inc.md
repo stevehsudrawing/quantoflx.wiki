@@ -1,4 +1,4 @@
-# Navigation
+﻿# Navigation
 
 [QFS](/stevehsudrawing/quantoflx/wiki/QFS-‐-Home) ‐ [QFCCFD](https://github.com/stevehsudrawing/quantoflx/wiki/QFS-‐-QFCCFD-‐-Home) ‐ @Resources \ Config \ Style \ Panel.inc
 
