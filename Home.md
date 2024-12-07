@@ -12,10 +12,10 @@
 > ### [Manuals](/stevehsudrawing/quantoflx/wiki/Manuals)
 > These manuals may help you customize Quanto Flx.
 > - [Global Settings and Functions](/stevehsudrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions)
-> - ["Quanto Flx Gadgets" Package](/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package)
-> - ["Quanto Flx Miscellaneous" Package](/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Miscellaneous%22-Package)
-> - ["Quanto Flx Shortcuts" Package](/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Shortcuts%22-Package)
-> - ["Quanto Flx System" Package](/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-System%22-Package)
+> - ["Quanto Flx Gadgets" Package](/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-Gadgets''-Package)
+> - ["Quanto Flx Miscellaneous" Package](/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-Miscellaneous''-Package)
+> - ["Quanto Flx Shortcuts" Package](/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-Shortcuts''-Package)
+> - ["Quanto Flx System" Package](/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-System''-Package)
 
 > ### [Tips and Tricks](/stevehsudrawing/quantoflx/wiki/Tips-and-Tricks)
 > These articles may help you enrich your desktop with Quanto Flx.
@@ -27,10 +27,10 @@
 > - [It seems that skins always flicker when Quanto Flx Manager is changing pages or when the skin is refreshed?](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#it-seems-that-skins-always-flicker-when-quanto-flx-manager-is-changing-pages-or-when-the-skin-is-refreshed)
 > - [Rainmeter crashed along with Quanto Flx after I did certain things.](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#rainmeter-crashed-along-with-quanto-flx-after-i-did-certain-things)
 > - [Quanto Flx slowed down my computer.](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#quanto-flx-slowed-down-my-computer)
-> - [I accidentally set a skin to be "click through", now I can't access it.](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#i-accidentally-set-a-skin-to-be-%22click-through%22-now-i-cant-access-it)
+> - [I accidentally set a skin to be "click through", now I can't access it.](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#i-accidentally-set-a-skin-to-be-''click-through''-now-i-cant-access-it)
 > - [I would like to report a problem to you.](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#i-would-like-to-report-a-problem-to-you)
-> - [I can't control my music player with the "Media Control" skin.](/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package#recommended-settings)
-> - [Most of the skins of Quanto Flx System show abnormal parameters, they show 0 or just blank.](/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-System%22-Package#before-you-use-them)
+> - [I can't control my music player with the "Media Control" skin.](/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-Gadgets''-Package#recommended-settings)
+> - [Most of the skins of Quanto Flx System show abnormal parameters, they show 0 or just blank.](/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-System''-Package#before-you-use-them)
 
-> ### [Documentation of Quanto Flx Specifications (QFS)](https://github.com/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-Home)
+> ### [Documentation of Quanto Flx Specifications (QFS)](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-Home)
 > Learn about how to make a skin under Quanto Flx.
