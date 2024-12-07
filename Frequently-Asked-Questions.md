@@ -15,8 +15,8 @@
 
 ## External
 
-- [Most of the skins of Quanto Flx System show abnormal parameters, they show 0 or just blank.](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-System%22-Package#before-you-use-them)
-- [I can't control my music player with the "Media Control" skin.](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-%22Quanto-Flx-Gadgets%22-Package#recommended-settings)
+- [Most of the skins of Quanto Flx System show abnormal parameters, they show 0 or just blank.](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-System''-Package#before-you-use-them)
+- [I can't control my music player with the "Media Control" skin.](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-Gadgets''-Package#recommended-settings)
 
 # It fails to initialize Quanto Flx, and I can't even launch Rainmeter any more.
 
