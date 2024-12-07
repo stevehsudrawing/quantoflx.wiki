@@ -1,5 +1,5 @@
 ﻿> [!NOTE]
-> This manual still has some imperfections (in ["Parameters & Variables" section](#Parameters--Variables)). If you have suggestions, you can [create an issue](https://github.com/stevehsudrawing/quantoflx/issues).
+> This manual still has some imperfections (in ["Parameters & Variables" section](#Parameters--Variables)). If you have suggestions, you can [create an issue](/stevehsudrawing/quantoflx/issues).
 
 > [!TIP]
 > Use a widescreen device such as a computer or tablet for better readability.

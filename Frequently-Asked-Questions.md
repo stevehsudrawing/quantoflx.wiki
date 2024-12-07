@@ -15,8 +15,8 @@
 
 ## External
 
-- [Most of the skins of Quanto Flx System show abnormal parameters, they show 0 or just blank.](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-System''-Package#before-you-use-them)
-- [I can't control my music player with the "Media Control" skin.](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-Gadgets''-Package#recommended-settings)
+- [Most of the skins of Quanto Flx System show abnormal parameters, they show 0 or just blank.](/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-System''-Package#before-you-use-them)
+- [I can't control my music player with the "Media Control" skin.](/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-Gadgets''-Package#recommended-settings)
 
 # It fails to initialize Quanto Flx, and I can't even launch Rainmeter any more.
 
@@ -24,7 +24,7 @@ If Rainmeter ***becomes unresponsive for a long time or quits unexpectedly*** wh
 
 If you are ***unable to launch Rainmeter*** because the default layout is applied, *hold down Ctrl* while trying to open Rainmeter, which will cause Rainmeter to use the safe layout. Then start Rainmeter Manager, open the "Layouts" page and try to load the `QuantoFlx` layout.
 
-If you really ***can't load the `QuantoFlx` layout***, please launch Rainmeter as above, start Rainmeter Manager, open the "Skin" page, load the `QuantoFlx\Package\~!Settings\Main\Main.ini` skin, and add skins through Quanto Flx Manager. When adding skins, be careful about which skins will cause your Rainmeter to stop working. If you find such a skin, please mention it in [Issues](https://github.com/stevehsudrawing/quantoflx/issues) immediately.
+If you really ***can't load the `QuantoFlx` layout***, please launch Rainmeter as above, start Rainmeter Manager, open the "Skin" page, load the `QuantoFlx\Package\~!Settings\Main\Main.ini` skin, and add skins through Quanto Flx Manager. When adding skins, be careful about which skins will cause your Rainmeter to stop working. If you find such a skin, please mention it in [Issues](/stevehsudrawing/quantoflx/issues) immediately.
 
 # Skins appeared blurry on my computer screen.
 
@@ -65,7 +65,7 @@ It should be noted that the values displayed within the skin have a certain hyst
 
 # Rainmeter crashed along with Quanto Flx after I did certain things.
 
-Most of the time this happens *randomly* when there are no obvious performance issues, so you don't need to worry about it if Rainmeter restarts normally. However, if it crashes every time you perform the same operation, please [file an issue](https://github.com/stevehsudrawing/quantoflx/issues).
+Most of the time this happens *randomly* when there are no obvious performance issues, so you don't need to worry about it if Rainmeter restarts normally. However, if it crashes every time you perform the same operation, please [file an issue](/stevehsudrawing/quantoflx/issues).
 
 If this crash prevents you from launching Rainmeter again, find the Rainmeter shortcut or executable program itself and *hold down Ctrl* while trying to open it again to load Safe Layout. Then start Rainmeter Manager, open the "Layouts" page and try to load the `@Backup` layout.
 
@@ -86,7 +86,7 @@ If you can't load the `@Backup` layout, please go to `%AppData%\Rainmeter\Layout
 
 In addition, you can also restore the skin settings manually. Go to `%UserProfile%\Documents\Rainmeter\Skins\QuantoFlx\Package\(The package to which the skin belongs)\@\Config`, copy the default settings (`INC` flie) of the problematic skin in `Default` folder, then paste and overwrite it to `SkinSettings` folder. Then you can try to restart Rainmeter.
 
-Afterwards, please mention the problem in [Issues](https://github.com/stevehsudrawing/quantoflx/issues) and describe what you did to make it stop working properly. This may be due to incorrect operation or defects in the skin itself.
+Afterwards, please mention the problem in [Issues](/stevehsudrawing/quantoflx/issues) and describe what you did to make it stop working properly. This may be due to incorrect operation or defects in the skin itself.
 
 # Can I mix Quanto Flx with other Rainmeter skins or other desktop tools?
 
@@ -104,6 +104,6 @@ Press and hold Ctrl and right-click it, then uncheck that option (Settings -> Cl
 
 # I would like to report a problem to you.
 
-Got a question that's not covered in this wiki? Feel free to ask in [Issues](https://github.com/stevehsudrawing/quantoflx/issues) or send your question to [the email address of Quanto Series](mailto://quantoseries@outlook.com).
+Got a question that's not covered in this wiki? Feel free to ask in [Issues](/stevehsudrawing/quantoflx/issues) or send your question to [the email address of Quanto Series](mailto://quantoseries@outlook.com).
 
 Please note that your questions may not be responded to in a timely manner, so please be patient.

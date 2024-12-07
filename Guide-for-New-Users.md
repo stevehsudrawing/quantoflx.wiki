@@ -20,7 +20,7 @@
 
 1. Go to [Rainmeter Offcial Website](https://rainmeter.net), then click "Download". Follow the instructions to install.
 
-2. Back here and [download the latest release](https://github.com/stevehsudrawing/quantoflx/releases).
+2. Back here and [download the latest release](/stevehsudrawing/quantoflx/releases).
 
 3. Run it, and click "Install". Normally, you should see this:
 
@@ -31,7 +31,7 @@
 > [!IMPORTANT]
 > Quanto Flx needs to be adapted and optimized to your device, so system settings need to be calibrated at the beginning of the installation wizard. Therefore, whether you are installing Quanto Flx for the first time or upgrading from an older version, **"Apply included layouts" must be checked at this time**. If you skip it, the following problems may occur:
 >
-> - [The text in many input boxes in Quanto Flx is too small/large.](https://github.com/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#the-text-in-many-input-boxes-in-quanto-flx-is-too-smalllarge)
+> - [The text in many input boxes in Quanto Flx is too small/large.](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#the-text-in-many-input-boxes-in-quanto-flx-is-too-smalllarge)
 
 4. Follow the wizard to initialize Quanto Flx. Normally, you should see these:
 
@@ -47,8 +47,8 @@
 > [!TIP]
 > During the installation process, you may encounter the following problems:
 >
-> - [It fails to initialize Quanto Flx, and I can't even launch Rainmeter any more.](https://github.com/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#it-fails-to-initialize-quanto-flx-and-i-cant-even-launch-rainmeter-any-more)
-> - [Skins appeared blurry on my computer screen.](https://github.com/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#skins-appeared-blurry-on-my-computer-screen)
+> - [It fails to initialize Quanto Flx, and I can't even launch Rainmeter any more.](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#it-fails-to-initialize-quanto-flx-and-i-cant-even-launch-rainmeter-any-more)
+> - [Skins appeared blurry on my computer screen.](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#skins-appeared-blurry-on-my-computer-screen)
 >
 > Click on the hyperlink above to view the solution.
 
@@ -122,7 +122,7 @@ Some skins have multiple clones, click ">" to view them. The method for adding t
 
 ### Settings
 
-Not satisfied with the preset appearance provided? You can adjust them through **[Global Settings](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions)**. Global settings provide you with settings for language, appearance, and some additional features, and **appearance settings** provide you with global color settings as well as pixel-level detail settings. It also provide some **additional automation features** and some **practical features**, such as touch screen mode, style clipboard, etc.
+Not satisfied with the preset appearance provided? You can adjust them through **[Global Settings](/stevehsudrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions)**. Global settings provide you with settings for language, appearance, and some additional features, and **appearance settings** provide you with global color settings as well as pixel-level detail settings. It also provide some **additional automation features** and some **practical features**, such as touch screen mode, style clipboard, etc.
 
 Some packages may also provide **global settings for its skins**.
 
@@ -134,7 +134,7 @@ Worried about losing your settings due to Quanto Flx updates or other mishaps? *
 
 Please note that not all packages can restore all skin settings from an older backup. But despite it, Quanto Flx will provide you with **the function of "checking" the settings** file for manual comparison settings.
 
-[Learn more about it.](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions#backup--restore-function)
+[Learn more about it.](/stevehsudrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions#backup--restore-function)
 
 ## Something you should know
 

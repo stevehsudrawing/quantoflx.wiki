@@ -1,6 +1,6 @@
 ﻿# Navigation
 
-[QFS](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-Home) ‐ QFCCFD ‐ Home
+[QFS](/stevehsudrawing/quantoflx/wiki/QFS---Home) ‐ QFCCFD ‐ Home
 
 # About Quanto Flx Core Configuration File Description (aka QFCCFD)
 
@@ -24,7 +24,7 @@ The different colored blocks represent:
 	- 📁 `Cache`
 	- 📁 `Config`
 		- 📁 `BlurMode`
-		- 📁 [`ColorScheme`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-ColorScheme)
+		- 📁 [`ColorScheme`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---ColorScheme)
 			- 📁 `0`
 				- 📝 `Background.inc`
 				- 📝 `None.inc`
@@ -44,9 +44,9 @@ The different colored blocks represent:
 				- 📝 `Colors.inc`
 				- 🖼️ `Colors.png`
 				- 📝 `LanguageCode.inc`
-				- 📝 [`SkinSettingsTerms.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Language-en%E2%80%90us-SkinSettingsTerms.inc)
-				- 📝 [`Terms.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C--Config-%5C-Language-en%E2%80%90us-Terms.inc)
-				- 📝 [`TimeDatePlacematic.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Language-en%E2%80%90us-TimeDatePlacematic.inc)
+				- 📝 [`SkinSettingsTerms.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Language-en-us-SkinSettingsTerms.inc)
+				- 📝 [`Terms.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config----Config---Language-en-us-Terms.inc)
+				- 📝 [`TimeDatePlacematic.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Language-en-us-TimeDatePlacematic.inc)
 				- 📝 `TimeZoneName.inc`
 				- 📝 `Web.inc`
 			- 📁 ...
@@ -55,13 +55,13 @@ The different colored blocks represent:
 			- 📝 `Background.inc`
 			- 📝 `None.inc`
 			- 📝 `OptionWindow.inc`
-			- 📝 [`Panel.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Style-%5C-Panel.inc)
-			- 📝 [`Resizing.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Style-%5C-Resizing.inc)
-			- 📝 [`SkinSettings.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Style-%5C-SkinSettings.inc)
-			- 📝 [`Window.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Style-%5C-Window.inc)
-			- 📝 [`Wizard.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Style-%5C-Wizard.inc)
-		- 📝 [`Global.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Global.inc)
-		- 📝 [`GlobalConfig.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-GlobalConfig.inc)
+			- 📝 [`Panel.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Style---Panel.inc)
+			- 📝 [`Resizing.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Style---Resizing.inc)
+			- 📝 [`SkinSettings.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Style---SkinSettings.inc)
+			- 📝 [`Window.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Style---Window.inc)
+			- 📝 [`Wizard.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Style---Wizard.inc)
+		- 📝 [`Global.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Global.inc)
+		- 📝 [`GlobalConfig.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---GlobalConfig.inc)
 		- 📝 `Meta.inc`
-		- 📝 [`Settings.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%5C-Config-%5C-Settings.inc)
+		- 📝 [`Settings.inc`](/stevehsudrawing/quantoflx/wiki/QFS---QFCCFD---@Resources---Config---Settings.inc)
 	- 📁 `Image`

@@ -352,7 +352,7 @@ A wallpaper skeuomorphic clock.
 | Combination		| 🔴		|
 | Opacity		| 🟢		|
 
-Except for the following settings, other settings are consistent with [the skin settings of "Clock" in the QF Gadget Package](https://github.com/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-Gadgets''-Package#skin-settings-2).
+Except for the following settings, other settings are consistent with [the skin settings of "Clock" in the QF Gadget Package](/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-Gadgets''-Package#skin-settings-2).
 
 | Variable Name	| Friendly Option Name	| Type			| Possible Values	| Default	| Description															|
 |---------------|-----------------------|-----------------------|-----------------------|---------------|-------------------------------------------------------------------------------------------------------------------------------|

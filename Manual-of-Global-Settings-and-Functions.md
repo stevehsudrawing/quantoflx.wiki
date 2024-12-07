@@ -17,7 +17,7 @@
 
 | Option			| Type		| Possible Values													| Description																						|
 |-------------------------------|---------------|-----------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Language			| Selection	| List [here](https://github.com/SteveHsuDrawing/quantoflx/blob/main/%40Resources/Config/Language/LanguageList.inc)	| Choose a language. You can also [create one yourself](https://github.com/SteveHsuDrawing/quantoflx/blob/main/%40Resources/Config/Language/README.md).					|
+| Language			| Selection	| List [here](/stevehsudrawing/quantoflx/blob/main/%40Resources/Config/Language/LanguageList.inc)	| Choose a language. You can also [create one yourself](/stevehsudrawing/quantoflx/blob/main/%40Resources/Config/Language/README.md).					|
 | 24-Hour Time Format		| Integer	| 0/1															| When disabled, all times displayed within Quanto Flx will be displayed in 12-hour format.												|
 | Imperial Units		| Integer	| 0/1															| Temperature and wind speed are expressed in degrees Fahrenheit and miles per second, respectively, when using imperial units, otherwise in degrees Celsius and kilometers per second.	|
 | Username			| String Value	| Any text														| This option only affects the username displayed within Quanto Flx.															|
@@ -49,7 +49,7 @@
 | Intensity of Crystal Effect			| Floating-Point Number	| [0,1]											| -																																						|
 | Crystal Border				| Integer		| Any non-negative number								| -																																						|
 | Scaling					| Floating-Point Number	| [0.5,8]										| Please adjust according to the actual situation. Positions of skins will **not be scaled** when scaling.																									|
-| Blur Mode					| Selection		| `0` - OFF<br>`1` - Aero<br>`2` - Plugin						| "Aero" is only available in Windows 7. "Plugin" refers to the [`FrostedGlass` Plugin](https://github.com/TheAzack9/FrostedGlass), which is only available in Windows 10/11. [Learn more about it.](#more-details-of-blur-mode)										|
+| Blur Mode					| Selection		| `0` - OFF<br>`1` - Aero<br>`2` - Plugin						| "Aero" is only available in Windows 7. "Plugin" refers to the [`FrostedGlass` Plugin](/TheAzack9/FrostedGlass), which is only available in Windows 10/11. [Learn more about it.](#more-details-of-blur-mode)										|
 | Acrylic					| Integer		| 0/1											| If turned off, another glass material blur will be tried. This option is only available when "Blur Mode" is "Plugin".																								|
 | Shadow					| Integer		| 0/1											| This option is only available when "Blur Mode" is "Plugin".																															|
 | Corners					| Selection		| `0` - Square<br>`1` - Rounded<br>`2` - Slightly Rounded				| This option is **independent** of the "Corner Radius" option mentioned above. When this option is set to anything other than Square, the skin will render shadows by default and will not be affected by the "Shadow" option mentioned above. This option is only available when "Blur Mode" is "Plugin".	|
@@ -113,7 +113,7 @@ Due to the limitation of the plugin, acrylic material can only be rendered behin
 
 ## More details of "Change the accent color and foreground color when wallpaper changes"
 
-<div align="center"><img width="640" alt="Schematic diagram of color acquisition" src="https://raw.githubusercontent.com/SteveHsuDrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0000.png"></div>
+<div align="center"><img width="640" alt="Schematic diagram of color acquisition" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0000.png"></div>
 
 This function uses the Chameleon Plugin to get the four representative colors of the wallpaper from light to dark, as well as the average color. These colors will automatically update when the wallpaper is changed.
 
@@ -163,6 +163,6 @@ When performing the "Restore" operation, you should select a directory with a `P
 
 You can check for updates through the Quanto Flx Manager. Just go to "About" page and click "Check Now" or turn on "Automatic Update" to check for updates.
 
-Or, find updates [here](https://github.com/SteveHsuDrawing/quantoflx/releases).
+Or, find updates [here](/stevehsudrawing/quantoflx/releases).
 
 Before updating, it is recommended to back up the skin settings of each package and back up your layout in the Rainmeter Manager so that the settings can be restored after the update.
