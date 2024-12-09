@@ -2,7 +2,7 @@
 
 [QFS](/stevehsudrawing/quantoflx/wiki/QFS) ‐ [QFSDI](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI) ‐ Current Skin path - Skin config - Panel
 
-> Refer to: [QFCCFD ‐ @Resources - Config - Style - Panel.inc](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-Style-%E2%80%90-Panel.inc)
+> Refer to: [QFCCFD ‐ @Resources - Config - Style - Panel.inc](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-Config-%E2%80%90-Style-%E2%80%90-Panel.inc)
 
 - [Get Started](#get-started)
 - [Create a skin with scrolling content and Quick Resize function](#create-a-skin-with-scrolling-content-and-quick-resize-function)
