@@ -4,7 +4,7 @@
 
 > This article only introduces what you might need when writing skins.
 
-> Refer to: [QFS ‐ QFSDI ‐ Panel](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-Panel)
+> Refer to: [QFS ‐ QFSDI ‐ Current Skin path - Skin config - Panel](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-current-skin-path-%E2%80%90-skin-config-%E2%80%90-Panel)
 
 - [Included Files](#included-files)
 - [Meter Styles](#meter-styles)
