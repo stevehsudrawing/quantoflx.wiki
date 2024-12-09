@@ -22,15 +22,21 @@
 
 > ### [Frequently Asked Questions (FAQ)](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions)
 > It describes some common issues and how to fix them.
-> - [It fails to initialize Quanto Flx, and I can't even launch Rainmeter any more.](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#it-fails-to-initialize-quanto-flx-and-i-can-t-even-launch-rainmeter-any-more)
+> - [It fails to initialize Quanto Flx, and I can't even launch Rainmeter any more.](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#it-fails-to-initialize-quanto-flx-and-i-cant-even-launch-rainmeter-any-more)
 > - [Skins appeared blurry on my computer screen.](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#skins-appeared-blurry-on-my-computer-screen)
 > - [It seems that skins always flicker when Quanto Flx Manager is changing pages or when the skin is refreshed?](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#it-seems-that-skins-always-flicker-when-quanto-flx-manager-is-changing-pages-or-when-the-skin-is-refreshed)
+> - [The text in many input boxes in Quanto Flx is too small/large.](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#the-text-in-many-input-boxes-in-quanto-flx-is-too-smalllarge)
+> - [When I use the Volume/Screen Brightness skin to adjust the volume/screen brightness of my device, the adjusted values are always inaccurate.](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#when-i-use-the-volumescreen-brightness-skin-to-adjust-the-volumescreen-brightness-of-my-device-the-adjusted-values-are-always-inaccurate)
 > - [Rainmeter crashed along with Quanto Flx after I did certain things.](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#rainmeter-crashed-along-with-quanto-flx-after-i-did-certain-things)
+> - [Can I mix Quanto Flx with other Rainmeter skins or other desktop tools?](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#can-i-mix-quanto-flx-with-other-rainmeter-skins-or-other-desktop-tools)
 > - [Quanto Flx slowed down my computer.](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#quanto-flx-slowed-down-my-computer)
-> - [I accidentally set a skin to be "click through", now I can't access it.](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#i-accidentally-set-a-skin-to-be-''click-through''-now-i-cant-access-it)
+> - [I accidentally set a skin to be "click through", now I can't access it.](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#i-accidentally-set-a-skin-to-be-click-through-now-i-cant-access-it)
 > - [I would like to report a problem to you.](/stevehsudrawing/quantoflx/wiki/Frequently-Asked-Questions#i-would-like-to-report-a-problem-to-you)
-> - [I can't control my music player with the "Media Control" skin.](/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-Gadgets''-Package#recommended-settings)
 > - [Most of the skins of Quanto Flx System show abnormal parameters, they show 0 or just blank.](/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-System''-Package#before-you-use-them)
+> - [I can't control my music player with the "Media Control" skin.](/stevehsudrawing/quantoflx/wiki/Manual-of-''Quanto-Flx-Gadgets''-Package#recommended-settings)
 
-> ### [Documentation of Quanto Flx Specifications (QFS)](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-Home)
+> ### [Documentation of Quanto Flx Specifications (QFS)](/stevehsudrawing/quantoflx/wiki/QFS)
 > Learn about how to make a skin under Quanto Flx.
+> - [Quanto Flx Core Configuration File Description](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD)
+> - [Quanto Flx Skin Design Instructions](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI)
+> - [Quanto Flx Package Design Specifications](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFPDS)

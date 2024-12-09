@@ -1,6 +1,6 @@
 ﻿# Navigation
 
-[QFS](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-Home) ‐ [QFSDI](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-Home) ‐ Panel
+[QFS](/stevehsudrawing/quantoflx/wiki/QFS) ‐ [QFSDI](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI) ‐ Panel
 
 > Refer to: [QFCCFD ‐ @Resources - Config - Style - Panel.inc](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-Style-%E2%80%90-Panel.inc)
 
@@ -8,7 +8,7 @@
 - [Create a skin with scrolling content and Quick Resize function](#create-a-skin-with-scrolling-content-and-quick-resize-function)
 - [Create a skin with Quick Resize function](#create-a-skin-with-quick-resize-function)
 
-# Get Started
+# Get started
 
 To create a `Panel` skin, you should first add the following phrase to the beginning of the Config:
 

@@ -1,6 +1,9 @@
 ﻿# Navigation
 
-[QFS](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-Home) ‐ QFCCFD ‐ Home
+[QFS](/stevehsudrawing/quantoflx/wiki/QFS) ‐ QFCCFD
+
+- [About Quanto Flx Core Configuration File Description (aka QFCCFD)](#about-quanto-flx-core-configuration-file-description-aka-qfccfd)
+- [Contents of `@Resources` Folder](#contents-of-resources-folder)
 
 # About Quanto Flx Core Configuration File Description (aka QFCCFD)
 
@@ -52,7 +55,7 @@ The different colored blocks represent:
 				- 📝 [`Terms.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90--Config-%E2%80%90-Language-%E2%80%90-en%E2%80%90us-%E2%80%90-Terms.inc)
 				- 📝 [`TimeDatePlacematic.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-Language-%E2%80%90-en%E2%80%90us-%E2%80%90-TimeDatePlacematic.inc)
 				- 📝 `TimeZoneName.inc`
-				- 📝 `Web.inc`
+				- 📝 [`Web.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-Language-%E2%80%90-en%E2%80%90us-%E2%80%90-Web.inc)
 			- 📁 (Other language code)
 				- (As same as above)
 		- 📁 `Parameter`

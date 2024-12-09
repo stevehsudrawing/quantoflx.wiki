@@ -1,6 +1,6 @@
 ﻿# Navigation
 
-[QFS](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-Home) ‐ [QFSDI](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-Home) ‐ For all skin types
+[QFS](/stevehsudrawing/quantoflx/wiki/QFS) ‐ [QFSDI](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI) ‐ Current Skin path - Skin config - For all skin types
 
 > Refer to: [QFCCFD ‐ @Resources - Config - Global.inc](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-@Resources-%E2%80%90-Config-%E2%80%90-Global.inc)
 
@@ -52,22 +52,22 @@ Insert the following code into the two ends of the text you want to modify its s
 | ` `` `	| Monospaced text.							|
 | `^^`		| Uppercased text.							|
 | `@@`		| Tint the text to the accent color.					|
-| `@^0`		| Tint the text to the color Black `rgb(0, 0, 0)`. 			|
-| `@^1`		| Tint the text to the color Red `rgb(170, 0, 0)`. 			|
-| `@^2`		| Tint the text to the color Yellow `rgb(170, 85, 0)`. 			|
-| `@^3`		| Tint the text to the color Green `rgb(0, 170, 0)`. 			|
-| `@^4`		| Tint the text to the color Cyan `rgb(0, 170, 170)`. 			|
-| `@^5`		| Tint the text to the color Blue `rgb(0, 0, 170)`. 			|
-| `@^6`		| Tint the text to the color Magenta `rgb(170, 0, 170)`. 		|
-| `@^7`		| Tint the text to the color Light Gray `rgb(170, 170, 170)`.		|
-| `@^8`		| Tint the text to the color Gray `rgb(85, 85, 85)`. 			|
-| `@^9`		| Tint the text to the color Bright Red `rgb(255, 85, 85)`. 		|
-| `@^A`		| Tint the text to the color Bright Yellow `rgb(255, 255, 85)`. 	|
-| `@^B`		| Tint the text to the color Bright Green `rgb(85, 255, 85)`. 		|
-| `@^C`		| Tint the text to the color Bright Cyan `rgb(85, 255, 255)`. 		|
-| `@^D`		| Tint the text to the color Bright Blue `rgb(85, 85, 255)`. 		|
-| `@^E`		| Tint the text to the color Bright Magenta `rgb(255, 85, 255)`.	|
-| `@^F`		| Tint the text to the color White `rgb(255, 255, 255)`.		|
+| `@^0`		| Tint the text to the color Black		`rgb(0, 0, 0)`. 	|
+| `@^1`		| Tint the text to the color Red		`rgb(170, 0, 0)`. 	|
+| `@^2`		| Tint the text to the color Yellow		`rgb(170, 85, 0)`. 	|
+| `@^3`		| Tint the text to the color Green		`rgb(0, 170, 0)`. 	|
+| `@^4`		| Tint the text to the color Cyan		`rgb(0, 170, 170)`. 	|
+| `@^5`		| Tint the text to the color Blue		`rgb(0, 0, 170)`. 	|
+| `@^6`		| Tint the text to the color Magenta		`rgb(170, 0, 170)`. 	|
+| `@^7`		| Tint the text to the color Light Gray		`rgb(170, 170, 170)`.	|
+| `@^8`		| Tint the text to the color Gray		`rgb(85, 85, 85)`. 	|
+| `@^9`		| Tint the text to the color Bright Red		`rgb(255, 85, 85)`. 	|
+| `@^A`		| Tint the text to the color Bright Yellow	`rgb(255, 255, 85)`. 	|
+| `@^B`		| Tint the text to the color Bright Green	`rgb(85, 255, 85)`. 	|
+| `@^C`		| Tint the text to the color Bright Cyan	`rgb(85, 255, 255)`. 	|
+| `@^D`		| Tint the text to the color Bright Blue	`rgb(85, 85, 255)`. 	|
+| `@^E`		| Tint the text to the color Bright Magenta	`rgb(255, 85, 255)`.	|
+| `@^F`		| Tint the text to the color White		`rgb(255, 255, 255)`.	|
 | `+-3`		| Smaller text (6.2 pt).						|
 | `+-2`		| Smaller text (7.29 pt).						|
 | `+-1`		| Smaller text (8.55 pt).						|
