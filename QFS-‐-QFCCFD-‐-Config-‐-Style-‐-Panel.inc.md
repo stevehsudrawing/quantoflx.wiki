@@ -1,10 +1,10 @@
 ﻿# Navigation
 
-[QFS](/stevehsudrawing/quantoflx/wiki/QFS) ‐ [QFCCFD](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD) ‐ `@Resources` - `Config` - `Style` - `Panel.inc`
+[QFS](/stevehsudrawing/quantoflx/wiki/QFS) ‐ [QFCCFD](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD) ‐ `Config` - `Style` - `Panel.inc`
 
 > This article only introduces what you might need when writing skins.
 
-> Refer to: [QFS ‐ QFSDI ‐ Current Skin path - Skin config - Panel](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-current-skin-path-%E2%80%90-skin-config-%E2%80%90-Panel)
+> Refer to: [QFS ‐ QFSDI ‐ Current Skin Path - Skin Config - Panel](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-current-skin-path-%E2%80%90-skin-config-%E2%80%90-Panel)
 
 - [Included Files](#included-files)
 - [Meter Styles](#meter-styles)
@@ -12,6 +12,7 @@
 # Included Files
 
 - `#@#Config\BlurMode\#Bl.Gl.Md#\Panel.inc`
+	This configuration will automatically configure background blur.
 
 # Meter Styles
 

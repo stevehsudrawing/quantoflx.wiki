@@ -1,6 +1,6 @@
 ﻿# Navigation
 
-[QFS](/stevehsudrawing/quantoflx/wiki/QFS) ‐ [QFCCFD](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD) ‐ `@Resources` - `Config` - `Settings.inc`
+[QFS](/stevehsudrawing/quantoflx/wiki/QFS) ‐ [QFCCFD](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD) ‐ `Config` - `Settings.inc`
 
 > This article only introduces what you might need when writing skins.
 

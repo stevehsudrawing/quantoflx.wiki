@@ -1,6 +1,6 @@
 ﻿# Navigation
 
-[QFS](/stevehsudrawing/quantoflx/wiki/QFS) ‐ [QFCCFD](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD) ‐ `@Resources` - `Config` - `Global.inc`
+[QFS](/stevehsudrawing/quantoflx/wiki/QFS) ‐ [QFCCFD](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD) ‐ `Config` - `Global.inc`
 
 > This article only introduces what you might need when writing skins.
 
@@ -13,9 +13,13 @@
 # Included Files
 
 - [`#@#Config\Settings.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-Config-%E2%80%90-Settings.inc)
-- `#@#Config\Language\en-us\Terms.inc`
-- `#@#Config\Language\#Lg#\Terms.inc`
+	Global settings configuration.
+- [`#@#Config\Language\en-us\Terms.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-Language-%E2%80%90-en%E2%80%90us-%E2%80%90-Terms.inc)
+	Language configuration containing commonly used terms.
+- [`#@#Config\Language\#Lg#\Terms.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-Language-%E2%80%90-en%E2%80%90us-%E2%80%90-Terms.inc)
+	Language configuration containing commonly used terms.
 - [`#@#Config\ColorScheme\#Cl.Sh#\#Sk.Ty#.inc`](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFCCFD-%E2%80%90-Config-%E2%80%90-ColorScheme-%E2%80%90-Any-%E2%80%90-Any.inc)
+	Color scheme configuration.
 
 # Variables
 
