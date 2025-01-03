@@ -6,6 +6,8 @@
 - [Skins appeared blurry on my computer screen.](#skins-appeared-blurry-on-my-computer-screen)
 - [It seems that skins always flicker when Quanto Flx Manager is changing pages or when the skin is refreshed?](#it-seems-that-skins-always-flicker-when-quanto-flx-manager-is-changing-pages-or-when-the-skin-is-refreshed)
 - [The text in many input boxes in Quanto Flx is too small/large.](#the-text-in-many-input-boxes-in-quanto-flx-is-too-smalllarge)
+- [I tried upgrading Quanto Flx, but I noticed that my layout was still preserved, but all skins were restored to default.](#i-tried-upgrading-quanto-flx-but-i-noticed-that-my-layout-was-still-preserved-but-all-skins-were-restored-to-default)
+- [I want to upgrade Quanto Flx, but why do I need to check "Load included layout"?](#i-want-to-upgrade-quanto-flx-but-why-do-i-need-to-check-load-included-layout)
 - [When I use the Volume/Screen Brightness skin to adjust the volume/screen brightness of my device, the adjusted values are always inaccurate.](#when-i-use-the-volumescreen-brightness-skin-to-adjust-the-volumescreen-brightness-of-my-device-the-adjusted-values-are-always-inaccurate)
 - [Rainmeter crashed along with Quanto Flx after I did certain things.](#rainmeter-crashed-along-with-quanto-flx-after-i-did-certain-things)
 - [Can I mix Quanto Flx with other Rainmeter skins or other desktop tools?](#can-i-mix-quanto-flx-with-other-rainmeter-skins-or-other-desktop-tools)
@@ -58,6 +60,22 @@ The text in the input box needs to be scaled according to the DPI of the device 
 
 > [!TIP]
 > When starting the initialization wizard, Quanto Flx will automatically calibrate the system settings. This problem is probably because of the absence of applying the layout included in the installation package when installing this package.
+
+# I tried upgrading Quanto Flx, but I noticed that my layout was still preserved, but all skins were restored to default.
+
+> [!CAUTION]
+> Installing the Rainmeter package for Quanto Flx will **always restore all settings**.
+
+This happens mainly because **"Apply included layout" was not checked** when installing the Quanto Flx Rainmeter skin installation package. At this point your layout will be preserved, but all skins will be restored to default settings, which will make it look fragmented.
+
+**If this happens, your settings will be irreversible.** If you want to keep your settings after upgrading, please follow [this guide](https://github.com/stevehsudrawing/quantoflx/wiki/Guide-of-Upgrading-Quanto-Flx) carefully to upgrade Quanto Flx.
+
+# I want to upgrade Quanto Flx, but why do I need to check "Load included layout"?
+
+> [!CAUTION]
+> Installing the Rainmeter package for Quanto Flx will **always restore all settings**.
+
+Even if you want to keep all your skin settings and layouts after updating, you **should not uncheck "Load included layout"** but follow [this guide](https://github.com/stevehsudrawing/quantoflx/wiki/Guide-of-Upgrading-Quanto-Flx) to make a backup.
 
 # When I use the Volume/Screen Brightness skin to adjust the volume/screen brightness of my device, the adjusted values are always inaccurate.
 

@@ -2,6 +2,7 @@
 
 - Overview
 - Use "Combination" function to organize your layout
+- Use "Gradient Background" function to colorize your panels
 - [Create a special shortcut](#create-a-special-shortcut)
 	- [Create a shortcut to a website](#create-a-shortcut-to-a-website)
 	- [Create a shortcut to a Modern/UWP/Windows 11 program](#create-a-shortcut-to-a-modernuwpwindows-11-program)
