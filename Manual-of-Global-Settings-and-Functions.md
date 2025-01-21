@@ -17,7 +17,7 @@
 
 | Option			| Type		| Possible Values													| Description																						|
 |-------------------------------|---------------|-----------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Language			| Selection	| List [here](/stevehsudrawing/quantoflx/blob/main/%40Resources/Config/Language/LanguageList.inc)	| Choose a language. You can also [create one yourself](/stevehsudrawing/quantoflx/blob/main/%40Resources/Config/Language/README.md).					|
+| Language			| Selection	| List [here](/stevehsudrawing/quantoflx/blob/main/Skins/QuantoFlx/%40Resources/Config/Language/LanguageList.inc)	| Choose a language. You can also [create one yourself](/stevehsudrawing/quantoflx/blob/snapshot/Skins/QuantoFlx/%40Resources/Config/Language/README.md).				|
 | 24-Hour Time Format		| Integer	| 0/1															| When disabled, all times displayed within Quanto Flx will be displayed in 12-hour format.												|
 | Imperial Units		| Integer	| 0/1															| Temperature and wind speed are expressed in degrees Fahrenheit and miles per second, respectively, when using imperial units, otherwise in degrees Celsius and kilometers per second.	|
 | Username			| String Value	| Any text														| This option only affects the username displayed within Quanto Flx.															|
@@ -58,32 +58,42 @@
 
 A theme saves or modifies the following parameters:
 
-* Color Scheme
-* Opacity of Background
-* Opacity of Foreground
-* Opacity of Borders
-* Light Intensity
-* Light Distance
-* Light Angle
-* Spcaing
-* Corner Radius
-* Panel Position Offset
-* Intensity of Crystal Effect
-* Crystal Border
+* Basic parameters
+	* Color scheme; Corner radius; Spacing; Panel position offset (Horizonal & Vertical)
+* Opacity
+	* Background; Foreground; Borders
+* Light
+	* Intensity; Distance; Direction
+* Crystal effects
+	* Intensity; Borders
+* Color
+	* Accent; Foreground
+* Font & text
+	* Scaling and font weight of general font and clock font
+* Blur mode
+	* Blur mode settings for backgrounds and panels
 
-The following lists several preset themes and parameters:
+The parameters saved by a theme can be reflected in the lower right corner of the icon. When the theme saves this parameter, the corresponding block will light up.
 
-| Name				| Color Scheme	| Opacity of Background	| Opacity of Foreground	| Opacity of Borders	| Light Intensity	| Light Distance	| Light Angle	| Spcaing	| Corner Radius	| Panel Position Offset	| Intensity of Crystal Effect	| Crystal Border	|
-|-------------------------------|:-------------:|:---------------------:|:---------------------:|:---------------------:|:---------------------:|:---------------------:|:-------------:|:-------------:|:-------------:|:---------------------:|:-----------------------------:|:---------------------:|
-| Vitality			| 0		| 0.8			| 1			| 0.1			| 0.2			| 1			| 270		| 2		| 10		| 0 / 0			| 0				| 1			|
-| Modern			| 0		| 0.8			| 1			| 0			| 0			| 1			| 270		| 2		| 0		| 0 / 0			| 0				| 1			|
-| Colormatic			| 3		| 1			| 1			| 0			| 0			| 1			| 270		| 2		| 10		| 0 / 0			| 0				| 1			|
-| Vitality (Dim)		| 1		| 0.8			| 1			| 0.1			| 0.2			| 1			| 270		| 2		| 10		| 0 / 0			| 0				| 1			|
-| Modern (Dark)			| 2		| 0.5			| 1			| 0			| 0			| 1			| 270		| 2		| 0		| 0 / 0			| 0				| 1			|
-| Borderless			| 2		| 0			| 1			| 0			| 0			| 1			| 270		| 2		| 10		| 0 / 0			| 0				| 1			|
-| Material			| 0		| 0.8			| 1			| 0.1			| 0.3			| 2			| 270		| 2		| 12		| 0 / 0			| 0				| 1			|
-| Retro				| 1		| 0.8			| 1			| 0.2			| 0.2			| 1			| 270		| 4		| 10		| 0 / 0			| 0.3				| 1			|
-| High Contrast			| 4		| 1			| 1			| 1			| 0			| 0			| 270		| 1		| 0		| 0 / 0			| 0				| 1			|
+<picture>
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0001.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0002.png">
+	<img alt="Theme Parameters" width="400" align="center" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0001.png">
+</picture>
+
+The preset themes only store 4 parameters: Basic parameters, Opacity, Light, and Crystal effects. The following lists several preset themes and parameters:
+
+| Name				| Color Scheme	| Spcaing	| Corner Radius	| Panel Position Offset	| Intensity of Crystal Effect	| Crystal Border	| Opacity of Background	| Opacity of Foreground	| Opacity of Borders	| Light Intensity	| Light Distance	| Light Angle	|
+|-------------------------------|:-------------:|:-------------:|:-------------:|:---------------------:|:-----------------------------:|:---------------------:|:---------------------:|:---------------------:|:---------------------:|:---------------------:|:---------------------:|:-------------:|
+| Vitality			| 0		| 2		| 10		| 0 / 0			| 0				| 1			| 0.8			| 1			| 0.1			| 0.2			| 1			| 270		|
+| Modern			| 0		| 2		| 0		| 0 / 0			| 0				| 1			| 0.8			| 1			| 0			| 0			| 1			| 270		|
+| Colormatic			| 3		| 2		| 10		| 0 / 0			| 0				| 1			| 1			| 1			| 0			| 0			| 1			| 270		|
+| Vitality (Dim)		| 1		| 2		| 10		| 0 / 0			| 0				| 1			| 0.8			| 1			| 0.1			| 0.2			| 1			| 270		|
+| Modern (Dark)			| 2		| 2		| 0		| 0 / 0			| 0				| 1			| 0.5			| 1			| 0			| 0			| 1			| 270		|
+| Borderless			| 2		| 2		| 10		| 0 / 0			| 0				| 1			| 0			| 1			| 0			| 0			| 1			| 270		|
+| Material			| 0		| 2		| 12		| 0 / 0			| 0				| 1			| 0.8			| 1			| 0.1			| 0.3			| 2			| 270		|
+| Retro				| 1		| 4		| 10		| 0 / 0			| 0.3				| 1			| 0.8			| 1			| 0.2			| 0.2			| 1			| 270		|
+| High Contrast			| 4		| 1		| 0		| 0 / 0			| 0				| 1			| 1			| 1			| 1			| 0			| 0			| 270		|
 
 ## More details of "Blur Mode"
 
@@ -113,7 +123,9 @@ Due to the limitation of the plugin, acrylic material can only be rendered behin
 
 ## More details of "Change the accent color and foreground color when wallpaper changes"
 
-<div align="center"><img width="640" alt="Schematic diagram of color acquisition" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0000.png"></div>
+<div align="center">
+	<img width="640" alt="Schematic diagram of color acquisition" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0000.png">
+</div>
 
 This function uses the Chameleon Plugin to get the four representative colors of the wallpaper from light to dark, as well as the average color. These colors will automatically update when the wallpaper is changed.
 

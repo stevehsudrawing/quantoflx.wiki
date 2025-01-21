@@ -51,24 +51,24 @@
 
 # Meter Styles
 
-| 	| Style Name		| Friendly Name							| Description																														| Suitable Meter Types	| Apply with ... Style	|
-|-------|-----------------------|---------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|-----------------------|
-| 🟨	| `St.ZnCt`		| Set `Mt.Zn` as `Container`					| In a `Panel` or `Window` type skin, all Meters except the Meters necessary for the panel appearance must have this Style applied.															| (All Meter Type)	| - 			|
-| 🟨	| `St.Ft`		| Global Font Style						| All `String` Meters need to apply this Style, otherwise the text will be displayed abnormally.																			| `String`		| -			|
-| 🟨	| `St.Mi`		| Monochrome Icon Style						| When using a monochrome icon, you must apply this Style so that the icon is tinted with the foreground color.																		| `Image`		| -			|
-| 🟩	| `St.ZnCt2`		| Set `Mt.Zn2` as `Container`					| -																															| (All Meter Type)	| - 			|
-| 🟩	| `St.ZnCt3`		| Set `Mt.Zn3` as `Container`					| -																															| (All Meter Type)	| - 			|
-| 🟩	| `St.ZnCt4`		| Set `Mt.Zn4` as `Container`					| -																															| (All Meter Type)	| - 			|
-| 🟩	| `St.Hv`		| Hover Style 							| Applying this Style makes the Meter hidden by default.																								| (All Meter Type)	| - 			|
-| 🟩	| `St.Rz`		| Restricted Zone Style						| Applying this Style will make it impossible for the skin to be dragged from this Meter.																				| (All Meter Type) 	| -	 		|
-| 🟩	| `St.Sl`		| Protect text (Global Font) or Monochrome Icons from `Op.Fg`	| -																															| `String` and `Image`	| `St.Ft` or `St.Mi`	|
-| 🟩	| `St.Ft.Bd`		| Make the text (Global Font) Bolder				| -																															| `String`		| `St.Ft`		|
-| 🟩	| `St.Ft.Ww`		| Word warp							| -																															| `String` 		| `St.Ft` 		|
-| 🟩	| `St.Ft.Splk`		| Superlink Style						| -																															| `String` 		| `St.Ft` 		|
-| 🟩	| `St.Ft.Splk.Sl`	| Superlink Style, protecting text from `Op.Fg`			| -																															| `String` 		| `St.Ft` 		|
-| 🟩	| `St.Ft.CmTxFm`	| Quanto Flx Common Text Formats (QFCTF)			| Apply this Style to enable QFCTF. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-for-all-skin-types#with-quanto-flx-common-text-formats-support).								| `String` 		| `St.Ft` 		|
-| 🟩	| `St.Bt.Gn`		| Button Style, in response to one Hover Meter 			| Apply this Style in response to a single hover Meter named `H#CURRENTSECTION#`. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-for-all-skin-types#with-stbtgn-in-response-to-one-hover-meter).			| (All Meter Type)	| - 			|
-| 🟩	| `St.Bt.Mt`		| Button Style, in response to multiple Hover Meters in a Group	| Apply this Style in response to a hover Meter group named `H#CURRENTSECTION#`. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-for-all-skin-types#with-stbtmt-in-response-to-multiple-hover-meters-in-a-group).	| (All Meter Type)	| - 			|
-| 🟩	| `St.Bt.Sp`		| Button Style for `Shape` Meters 				| Apply this Style in response to a hover Shape in this section. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-for-all-skin-types#with-stbtgn-for-shape-meters).							| `Shape`		| - 			|
-| 🟩	| `St.MOAHdCs`		| Makes the cursor conform to the style of the button logic	| Change the shape of the mouse to a hand shape when it passes over the Meter.																						| (All Meter Type)	| - 			|
-| 🟩	| `St.Rsz`		| The entry of "Quick Resizing"					| Change the properties of the `Image` Meter so that it becomes a Quick Resize portal. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-for-all-skin-types#create-the-entry-of-quick-resizing).			| `Image`		| `St.Mi`		|
+| 	| Style Name		| Friendly Name							| Description																																				| Suitable Meter Types	| Apply with ... Style	|
+|-------|-----------------------|---------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|-----------------------|
+| 🟨	| `St.ZnCt`		| Set `Mt.Zn` as `Container`					| In a `Panel` or `Window` type skin, all Meters except the Meters necessary for the panel appearance must have this Style applied.																					| (All Meter Type)	| - 			|
+| 🟨	| `St.Ft`		| Global Font Style						| All `String` Meters need to apply this Style, otherwise the text will be displayed abnormally.																									| `String`		| -			|
+| 🟨	| `St.Mi`		| Monochrome Icon Style						| When using a monochrome icon, you must apply this Style so that the icon is tinted with the foreground color.																								| `Image`		| -			|
+| 🟩	| `St.ZnCt2`		| Set `Mt.Zn2` as `Container`					| -																																					| (All Meter Type)	| - 			|
+| 🟩	| `St.ZnCt3`		| Set `Mt.Zn3` as `Container`					| -																																					| (All Meter Type)	| - 			|
+| 🟩	| `St.ZnCt4`		| Set `Mt.Zn4` as `Container`					| -																																					| (All Meter Type)	| - 			|
+| 🟩	| `St.Hv`		| Hover Style 							| Applying this Style makes the Meter hidden by default.																														| (All Meter Type)	| - 			|
+| 🟩	| `St.Rz`		| Restricted Zone Style						| Applying this Style will make it impossible for the skin to be dragged from this Meter.																										| (All Meter Type) 	| -	 		|
+| 🟩	| `St.Sl`		| Protect text (Global Font) or Monochrome Icons from `Op.Fg`	| -																																					| `String` and `Image`	| `St.Ft` or `St.Mi`	|
+| 🟩	| `St.Ft.Bd`		| Make the text (Global Font) Bolder				| -																																					| `String`		| `St.Ft`		|
+| 🟩	| `St.Ft.Ww`		| Word warp							| -																																					| `String` 		| `St.Ft` 		|
+| 🟩	| `St.Ft.Splk`		| Superlink Style						| -																																					| `String` 		| `St.Ft` 		|
+| 🟩	| `St.Ft.Splk.Sl`	| Superlink Style, protecting text from `Op.Fg`			| -																																					| `String` 		| `St.Ft` 		|
+| 🟩	| `St.Ft.CmTxFm`	| Quanto Flx Common Text Formats (QFCTF)			| Apply this Style to enable QFCTF. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-current-skin-path-%E2%80%90-skin-config-%E2%80%90-for-all-skin-types#with-quanto-flx-common-text-formats-support).								| `String` 		| `St.Ft` 		|
+| 🟩	| `St.Bt.Gn`		| Button Style, in response to one Hover Meter 			| Apply this Style in response to a single hover Meter named `H#CURRENTSECTION#`. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-current-skin-path-%E2%80%90-skin-config-%E2%80%90-for-all-skin-types#with-stbtgn-in-response-to-one-hover-meter).			| (All Meter Type)	| - 			|
+| 🟩	| `St.Bt.Mt`		| Button Style, in response to multiple Hover Meters in a Group	| Apply this Style in response to a hover Meter group named `H#CURRENTSECTION#`. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-current-skin-path-%E2%80%90-skin-config-%E2%80%90-for-all-skin-types#with-stbtmt-in-response-to-multiple-hover-meters-in-a-group).	| (All Meter Type)	| - 			|
+| 🟩	| `St.Bt.Sp`		| Button Style for `Shape` Meters 				| Apply this Style in response to a hover Shape in this section. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-current-skin-path-%E2%80%90-skin-config-%E2%80%90-for-all-skin-types#with-stbtgn-for-shape-meters).						| `Shape`		| - 			|
+| 🟩	| `St.MOAHdCs`		| Makes the cursor conform to the style of the button logic	| Change the shape of the mouse to a hand shape when it passes over the Meter.																												| (All Meter Type)	| - 			|
+| 🟩	| `St.Rsz`		| The entry of "Quick Resizing"					| Change the properties of the `Image` Meter so that it becomes a Quick Resize portal. [Learn more about it](/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-current-skin-path-%E2%80%90-skin-config-%E2%80%90-for-all-skin-types#create-the-entry-of-quick-resizing).			| `Image`		| `St.Mi`		|

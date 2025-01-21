@@ -717,6 +717,24 @@ The 8x4 skin can display line graphs for multiple parameters.
 |---------------|-----------------------|---------------|-----------------------------------------------|-----------------------|---------------------------------------------------------------------------------------|
 | `IconPack`	| Icon Pack		| String	| The local path of a vaild "Weather Icon Pack"	| `#Pk@#Image\Weather`	| [Read it](#custom-weather-icon-pack) to learn how to make a custom weather icon pack.	|
 
+## Weather - Current - Air Quality
+
+> [!TIP]
+> This skin can exist independently, but the settings for longitude and latitude still need to be controlled by the "Weather - Current" skin.
+
+### Skin Settings
+
+| Variable Name			| Friendly Option Name		| Type			| Possible Values										| Default				| Description													|
+|-------------------------------|-------------------------------|-----------------------|-----------------------------------------------------------------------------------------------|---------------------------------------|---------------------------------------------------------------------------------------------------------------|
+| `UpdateRate`			| Update Rate			| Integer		| [3600,7200]											| 3600					| This option determines how often the data will be updated.							|
+| `ProxyServer`			| Proxy Server			| String		| A [valid proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer)	| `/auto`				| Normally, you don't need to modify it unless you have special needs.						|
+| `AQI`				| AQI calculation method	| Selection		| `european` `us`										| `Dv.AQI`				| Different regions may use different AQI calculation methods. Please choose according to the actual situation.	|
+
+## Weather - Current - Clothing Advices / Cloud Cover / Daylight Duration / Precipitation
+
+> [!IMPORTANT]
+> These skins are not available when the "Weather - Current" skin is not loaded.
+
 ## Custom Weather Icon Pack
 
 A weather icon pack is a folder that stores icons representing various weather conditions. This folder contains two folders, `0` and `1`, representing "night" and "day" respectively, and both folders need to contain the following images:
