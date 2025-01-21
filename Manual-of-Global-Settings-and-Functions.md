@@ -75,25 +75,26 @@ A theme saves or modifies the following parameters:
 
 The parameters saved by a theme can be reflected in the lower right corner of the icon. When the theme saves this parameter, the corresponding block will light up.
 
-<picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0001.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0002.png">
-	<img alt="Theme Parameters" width="400" align="center" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0001.png">
-</picture>
-
+<div align="center">
+	<picture>
+		<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0001.png">
+		<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0002.png">
+		<img alt="Theme Parameters" width="400" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0001.png">
+	</picture>
+</div>
 The preset themes only store 4 parameters: Basic parameters, Opacity, Light, and Crystal effects. The following lists several preset themes and parameters:
 
-| Name				| Color Scheme	| Spcaing	| Corner Radius	| Panel Position Offset	| Intensity of Crystal Effect	| Crystal Border	| Opacity of Background	| Opacity of Foreground	| Opacity of Borders	| Light Intensity	| Light Distance	| Light Angle	|
-|-------------------------------|:-------------:|:-------------:|:-------------:|:---------------------:|:-----------------------------:|:---------------------:|:---------------------:|:---------------------:|:---------------------:|:---------------------:|:---------------------:|:-------------:|
-| Vitality			| 0		| 2		| 10		| 0 / 0			| 0				| 1			| 0.8			| 1			| 0.1			| 0.2			| 1			| 270		|
-| Modern			| 0		| 2		| 0		| 0 / 0			| 0				| 1			| 0.8			| 1			| 0			| 0			| 1			| 270		|
-| Colormatic			| 3		| 2		| 10		| 0 / 0			| 0				| 1			| 1			| 1			| 0			| 0			| 1			| 270		|
-| Vitality (Dim)		| 1		| 2		| 10		| 0 / 0			| 0				| 1			| 0.8			| 1			| 0.1			| 0.2			| 1			| 270		|
-| Modern (Dark)			| 2		| 2		| 0		| 0 / 0			| 0				| 1			| 0.5			| 1			| 0			| 0			| 1			| 270		|
-| Borderless			| 2		| 2		| 10		| 0 / 0			| 0				| 1			| 0			| 1			| 0			| 0			| 1			| 270		|
-| Material			| 0		| 2		| 12		| 0 / 0			| 0				| 1			| 0.8			| 1			| 0.1			| 0.3			| 2			| 270		|
-| Retro				| 1		| 4		| 10		| 0 / 0			| 0.3				| 1			| 0.8			| 1			| 0.2			| 0.2			| 1			| 270		|
-| High Contrast			| 4		| 1		| 0		| 0 / 0			| 0				| 1			| 1			| 1			| 1			| 0			| 0			| 270		|
+| Name				| Color Scheme	| Spcaing	| Corner Radius	| Panel Position Offset	| Opacity of Background	| Opacity of Foreground	| Opacity of Borders	| Light Intensity	| Light Distance	| Light Angle	| Intensity of Crystal Effect	| Crystal Border	|
+|-------------------------------|:-------------:|:-------------:|:-------------:|:---------------------:|:---------------------:|:---------------------:|:---------------------:|:---------------------:|:---------------------:|:-------------:|:-----------------------------:|:---------------------:|
+| Vitality			| 0		| 2		| 10		| 0 / 0			| 0.8			| 1			| 0.1			| 0.2			| 1			| 270		| 0				| 1			|
+| Modern			| 0		| 2		| 0		| 0 / 0			| 0.8			| 1			| 0			| 0			| 1			| 270		| 0				| 1			|
+| Colormatic			| 3		| 2		| 10		| 0 / 0			| 1			| 1			| 0			| 0			| 1			| 270		| 0				| 1			|
+| Vitality (Dim)		| 1		| 2		| 10		| 0 / 0			| 0.8			| 1			| 0.1			| 0.2			| 1			| 270		| 0				| 1			|
+| Modern (Dark)			| 2		| 2		| 0		| 0 / 0			| 0.5			| 1			| 0			| 0			| 1			| 270		| 0				| 1			|
+| Borderless			| 2		| 2		| 10		| 0 / 0			| 0			| 1			| 0			| 0			| 1			| 270		| 0				| 1			|
+| Material			| 0		| 2		| 12		| 0 / 0			| 0.8			| 1			| 0.1			| 0.3			| 2			| 270		| 0				| 1			|
+| Retro				| 1		| 4		| 10		| 0 / 0			| 0.8			| 1			| 0.2			| 0.2			| 1			| 270		| 0.3				| 1			|
+| High Contrast			| 4		| 1		| 0		| 0 / 0			| 1			| 1			| 1			| 0			| 0			| 270		| 0				| 1			|
 
 ## More details of "Blur Mode"
 
@@ -127,7 +128,9 @@ Due to the limitation of the plugin, acrylic material can only be rendered behin
 	<img width="640" alt="Schematic diagram of color acquisition" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0000.png">
 </div>
 
-This function uses the Chameleon Plugin to get the four representative colors of the wallpaper from light to dark, as well as the average color. These colors will automatically update when the wallpaper is changed.
+> Image Source: [Pixabay](https://pixabay.com/photos/mountains-water-fall-nature-8379756/)
+
+This function uses the [Chameleon Plugin](https://github.com/socks-the-fox/chameleon) to get the four representative colors of the wallpaper from light to dark, as well as the average color. These colors will automatically update when the wallpaper is changed.
 
 ## More details of "Style Clipboard"
 
