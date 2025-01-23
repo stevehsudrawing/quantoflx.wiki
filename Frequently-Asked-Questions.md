@@ -5,6 +5,7 @@
 - [It fails to initialize Quanto Flx, and I can't even launch Rainmeter any more.](#it-fails-to-initialize-quanto-flx-and-i-cant-even-launch-rainmeter-any-more)
 - [Skins appeared blurry on my computer screen.](#skins-appeared-blurry-on-my-computer-screen)
 - [It seems that skins always flicker when Quanto Flx Manager is changing pages or when the skin is refreshed?](#it-seems-that-skins-always-flicker-when-quanto-flx-manager-is-changing-pages-or-when-the-skin-is-refreshed)
+- [Why does the Themes page in Global Settings sometimes show two or more selected boxes?](#why-does-the-themes-page-in-global-settings-sometimes-show-two-or-more-selected-boxes)
 - [The text in many input boxes in Quanto Flx is too small/large.](#the-text-in-many-input-boxes-in-quanto-flx-is-too-smalllarge)
 - [I tried upgrading Quanto Flx, but I noticed that my layout was still preserved, but all skins were restored to default.](#i-tried-upgrading-quanto-flx-but-i-noticed-that-my-layout-was-still-preserved-but-all-skins-were-restored-to-default)
 - [I want to upgrade Quanto Flx, but why do I need to check "Load included layout"?](#i-want-to-upgrade-quanto-flx-but-why-do-i-need-to-check-load-included-layout)
@@ -52,7 +53,11 @@ Quanto Flx provides "Scaling" function in the "Appearance - 2" page of "Global S
 
 # It seems that skins always flicker when Quanto Flx Manager is changing pages or when the skin is refreshed?
 
-This is caused by the "Blur Mode" being set to "Plugin", which will cause the background blur effect to not be rendered when the skin is loading content, making it look like it is "flickering". This is normal and there is currently no way to improve it. Currently the only way to solve this problem is to turn off the "Blur" function, but this will lose the blur effect.
+This is caused by the "Blur Mode" being set to "Plugin", which will cause the background blur effect to not be rendered when the skin is loading content, making it look like it is "flickering". **This is normal** and there is currently no way to improve it. Currently the only way to solve this problem is to turn off the "Blur" function, but this will lose the blur effect.
+
+# Why does the Themes page in Global Settings sometimes show two or more selected boxes?
+
+The display logic of the selection box on this page is: when the current appearance meets all the parameters of the theme, it will be displayed as "selected". This may happen because one of the themes in the selection is a subset of the theme in another selection. However, **this is not a serious problem and is normal**.
 
 # The text in many input boxes in Quanto Flx is too small/large.
 
