@@ -17,27 +17,28 @@ Duplicate these `en-us` folder in their location and rename it as a language cod
 1. Select the `en-us` folder.
 
 <div align="center">
-	<img width="967" alt="Translation #1" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0000.png">
+	<img width="645" alt="Translation #1" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0000.png">
 </div>
 
 2. Just Ctrl+C and then Ctrl+V to duplicate it.
 
 <div align="center">
-	<img width="967" alt="Translation #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0001.png">
+	<img width="645" alt="Translation #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0001.png">
 </div>
 
 3. Rename to the language code of your target language, such as `fr-fr` represents "français (France)" and `de-de` represents "Deutsch (Deutschland)".
 
 <div align="center">
-	<img width="967" alt="Translation #3" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0002.png">
+	<img width="645" alt="Translation #3" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0002.png">
 </div>
 
 This language code **must be a valid value in Windows**, as this language code will be used for most translations involving times and dates. For details, see [[MS-LCID]: Windows Language Code Identifier (LCID) Reference](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-lcid/a9eac961-e77d-41a6-90a5-ce1a8b0cdb9c).
 
-You can edit these with any text editor. 
+You can edit these with any text editor. It is recommended to use **[Sublime Text](https://www.sublimetext.com/) with ["Rainmeter" package](https://thatsich.github.io/sublime-rainmeter) installed** or **[Visual Studio Code](https://code.visualstudio.com/) with ["Rainmeter Support" extension](https://github.com/will-shaw/ws-rainmeter) installed** for editing.
 
 > [!CAUTION]
-> For `.inc` files, if there is no special instructions, please **save your files with "UTF-16 LE" or "UTF-16 LE with BOM" encoding** to avoid garbled characters.
+> For `inc` files, please **save your files with "UTF-16 LE" or "UTF-16 LE with BOM" encoding** to avoid garbled characters.
+> For `txt` and `xml` files, if there is no special instruction, please **save it in "UTF-8" encoding**.
 
 When you need to **test your translation**, please modify `Lg` Key Value in `QuantoFlx\@Resources\Config\Settings.inc` as the code of the language what you're translating, then refresh all skins.
 
