@@ -36,9 +36,15 @@ This language code **must be a valid value in Windows**, as this language code w
 
 You can edit these with any text editor. It is recommended to use **[Sublime Text](https://www.sublimetext.com/) with ["Rainmeter" package](https://thatsich.github.io/sublime-rainmeter) installed** or **[Visual Studio Code](https://code.visualstudio.com/) with ["Rainmeter Support" extension](https://github.com/will-shaw/ws-rainmeter) installed** for editing.
 
+> [!IMPORTANT]
+> When doing translations, check the files in the subfolders.
+
 > [!CAUTION]
-> For `inc` files, please **save your files with "UTF-16 LE" or "UTF-16 LE with BOM" encoding** to avoid garbled characters.
-> For `txt` and `xml` files, if there is no special instruction, please **save it in "UTF-8" encoding**.
+> To avoid garbled characters, you should:
+>
+> - For `inc` files, save files with **"UTF-16 LE" or "UTF-16 LE with BOM"** encoding.
+>
+> - For `txt` and `xml` files, if there is no special instruction, save it in **"UTF-8" or "UTF-8 with BOM"** encoding.
 
 When you need to **test your translation**, please modify `Lg` Key Value in `QuantoFlx\@Resources\Config\Settings.inc` as the code of the language what you're translating, then refresh all skins.
 
