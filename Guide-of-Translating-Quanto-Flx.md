@@ -8,12 +8,15 @@ If you are interested in translation, please read the following.
 
 First, you ***must*** install **[Git](https://git-scm.com/)** or **[GitHub Desktop](https://desktop.github.com/)** on your computer. This tutorial uses **Git for Windows** for demonstration. The specific steps may be different from those of GitHub Desktop, but the ideas are the same.
 
-To start working on translations, please **create a fork of this repository** at first. Then, find a suitable local folder (e.g. `%HOMEPATH%\Documents\Repositories`), and use Git to **clone your fork of this repository into this folder**.
+To start working on translations, please **create a fork of this repository** at first. Then, create or find a suitable local folder (e.g. `%HOMEPATH%\Documents\Repositories`), and use Git to **clone your fork of this repository into this folder**.
 
 > [!CAUTION]
 > Regardless, ***do not*** clone this repository into `%HOMEPATH%\Documents\Rainmeter` and its subfolders.
 
 ```Batchfile
+cd "%HOMEPATH%\Documents"
+mkdir Repositories
+cd .\Repositories
 git clone https://github.com/(your GitHub user name)/quantoflx.git
 cd .\quantoflx
 ```
@@ -108,11 +111,19 @@ There are **something you shouldn't translate**, such as names of variable keys 
 
 2. Complete your translation work:
 	
-	- Do it directly in this folder.
+	* Do it directly in this folder.
 
-	- Alternatively, you can install manually following the instructions in the `README.md`, and then do the translation work in the installed folder. This helps you test the translations. Then, copy the translated `QuantoFlx` folder back into the `\Skins` folder of the repository folder.
+	* Alternatively, you can install manually following the instructions in the `README.md`, and then do the translation work in the installed folder. This helps you test the translations. Then, copy the translated `QuantoFlx` folder back into the `\Skins` folder of the repository folder.
 
 3. Push the changes you make in `globalization-ready` branch of repository to GitHub.
+
+	* Using **Git**:
+	```Batchfile
+	cd "%HOMEPATH%\Documents\Repositories\quantoflx"
+	git add .
+	git commit -m "Upload files"
+	git push origin globalization-ready
+	```
 
 4. Create a pull request. Please provide the localized name of your language.
 
