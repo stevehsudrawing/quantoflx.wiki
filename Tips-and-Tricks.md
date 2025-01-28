@@ -56,6 +56,7 @@ You can also click "Show advanced settings" to make further settings of this QF 
 
 ### Create a QF shortcut to a Modern/UWP/Windows 11 program
 
+> [!TIP]
 > It is recommended to install [Everything](https://www.voidtools.com/) before doing the following. This will help find the required files or folders faster.
 
 First, you need to be clear about which app you want to add a QF shortcut. This tutorial uses "Microsoft Copilot" as an example. The necessary information for a QF shortcut is a name, a target, and an icon. This tutorial will explain how to find the latter two.
