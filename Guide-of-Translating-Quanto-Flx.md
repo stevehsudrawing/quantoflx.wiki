@@ -6,29 +6,6 @@ If you are interested in translation, please read the following.
 
 # What and how to translate
 
-First, you ***must*** install **[Git](https://git-scm.com/)** or **[GitHub Desktop](https://desktop.github.com/)** on your computer. This tutorial uses **Git for Windows** for demonstration. The specific steps may be different from those of GitHub Desktop, but the ideas are the same.
-
-To start working on translations, please **create a fork of this repository** at first. Then, create or find a suitable local folder (e.g. `%HOMEPATH%\Documents\Repositories`), and use Git to **clone your fork of this repository into this folder**.
-
-> [!CAUTION]
-> Regardless, ***do not*** clone this repository into `%HOMEPATH%\Documents\Rainmeter` and its subfolders.
-
-```Batchfile
-cd "%HOMEPATH%\Documents"
-mkdir Repositories
-cd .\Repositories
-git clone https://github.com/(your GitHub user name)/quantoflx.git
-cd .\quantoflx
-```
-
-Then, switch to the `globalization-ready` branch.
-
-```Batchfile
-git switch globalization-ready
-```
-
-Follow the instructions in the `README.md` file to manually install the Globalization Ready version of Quanto Flx.
-
 There are files you need to translate or localize:
 
 * `(.\Skins\)QuantoFlx\@Resources\Config\Language\en-us\*`
@@ -74,7 +51,7 @@ You can edit these with any text editor. It is recommended to use **[Sublime Tex
 >
 > - For `txt` and `xml` files, if there is no special instruction, save it in **"UTF-8" or "UTF-8 with BOM"** encoding.
 
-When you need to **test your translation**, please modify `Lg` Key Value in `QuantoFlx\@Resources\Config\Settings.inc` as the code of the language what you're translating, then refresh all skins.
+If you install it in Rainmeter, when you need to **test your translation**, modify `Lg` Key Value in `QuantoFlx\@Resources\Config\Settings.inc` as the code of the language what you're translating, then refresh all skins.
 
 ## Description of language files
 
@@ -105,9 +82,11 @@ There are **something you shouldn't translate**, such as names of variable keys 
 
 # I want to contribute to the translation, but how should I do?
 
-## Create a Pull Request
+You can use one of two methods:
 
-1. **Fork** the repository, and **clone** the repository you just forked to your computer, then **switch** to the `globalization-ready` branch.
+## Fork, then create a pull request after translation
+
+1. **Fork** the repository, and **clone** the repository you just forked to your computer.
 
 2. Complete your translation work:
 	
@@ -115,30 +94,22 @@ There are **something you shouldn't translate**, such as names of variable keys 
 
 	* Alternatively, you can install manually following the instructions in the `README.md`, and then do the translation work in the installed folder. This helps you test the translations. Then, copy the translated `QuantoFlx` folder back into the `\Skins` folder of the repository folder.
 
-3. Push the changes you make in `globalization-ready` branch of repository to GitHub.
+3. **Commit and push** the changes you make to GitHub.
 
-	* Using **Git**:
-	```Batchfile
-	cd "%HOMEPATH%\Documents\Repositories\quantoflx"
-	git add .
-	git commit -m "Upload files"
-	git push origin globalization-ready
-	```
-
-4. Create a pull request. Please provide the localized name of your language.
+4. **Create a pull request**. Please provide the localized name of your language.
 
 Your work will be adopted to be an available selection in Global Settings in the next version.
 
-## Send to Our Email Address
+## Download and install the installation package, then send to our email address after translation
 
-1. **Fork** the repository, and **clone** the repository you just forked to your computer, then **switch** to the `globalization-ready` branch.
+1. Download **the latest release marked "Globalization Ready"** and install it as normal.
 
 2. Complete your translation work:
 	
-	- Do it directly in this folder.
+	* Do it directly in this folder.
 
-	- Alternatively, you can install manually following the instructions in the `README.md`, and then do the translation work in the installed folder. This helps you test the translations.
+3. **Pack these files** into a zip archive.
 
-3. Pack these files into a zip archive and send it to the [Quanto Series email address](mailto://quantoseries@outlook.com) (either as an attachment or a web file sharing link). Please provide the localized name of your language and your GitHub user name.
+4. Send it to the [Quanto Series email address](mailto://quantoseries@outlook.com) (either as an attachment or a web file sharing link). Please provide the localized name of your language and your GitHub user name.
 
 Your work will be adopted to be an available selection in Global Settings in the next version.
