@@ -122,7 +122,7 @@ For an entry, there are four variables that can be set:
 
 | Variable Name		| Description																	| Possible Value																		|
 |-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `SMLs.(IN).Show`	| It determines whether this entry is displayed in the skin.											| `0` - Hide<br>1 - Show																	|
+| `SMLs.(IN).Show`	| It determines whether this entry is displayed in the skin.											| `0` - Hide<br>`1` - Show																	|
 | `SMLs.(IN).RSKN`	| It determines which value in the registry this entry reads.											| **AIDA64** - The full name of the value<br>**HWiNFO** - Index displayed in HWiNFO, just numbers								|
 | `SMLs.(IN).Sbtt`	| It determines which keywords will be replaced in the displayed text. [Regular expressions](https://perldoc.perl.org/perlre) are supported.	| Format: `"pattern1":"replacement1","pattern2":"replacement2"`<br>[Rainmeter Manual](https://docs.rainmeter.net/manual/measures/general-options/substitute/)	|
 | `SMLs.(IN).Sufx`	| It determines its suffix and usually its unit.												| Its unit																			|
@@ -147,7 +147,7 @@ In AIDA64, an entry in the registry is divided into two values:
 > | Type	| Description	| Possible Unit			|
 > |-------------|---------------|-------------------------------|
 > | `F`		| Fan Speed	| `RPM` / `%`			|
-> | `P`		| low-power	| `W`				|
+> | `P`		| Power		| `W`				|
 > | `S`		| System	| (Depends on the situation)	|
 > | `T`		| Temperature	| `°C` / `°F`			|
 > | `V`		| Voltage	| `V`				|
