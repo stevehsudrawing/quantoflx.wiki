@@ -50,6 +50,8 @@ You can edit these with any text editor. It is recommended to use **[Sublime Tex
 > - For `inc` files, save files with **"UTF-16 LE" or "UTF-16 LE with BOM"** encoding.
 >
 > - For `txt` and `xml` files, if there is no special instruction, save it in **"UTF-8" or "UTF-8 with BOM"** encoding.
+>
+> Third-party text editing software (such as those mentioned above) can often correctly identify the encoding and save in the original encoding, but there may be exceptions. The file encoding is often displayed in the lower right corner, so always pay attention to it when editing (if you can't see it, find a way to make it display the file encoding).
 
 If you install it in Rainmeter, when you need to **test your translation**, modify `Lg` Key Value in `QuantoFlx\@Resources\Config\Settings.inc` as the code of the language what you're translating, then refresh all skins.
 
