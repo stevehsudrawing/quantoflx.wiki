@@ -108,7 +108,7 @@ Your work will be adopted to be an available selection in Global Settings in the
 	
 	* Do it directly in this folder.
 
-3. **Pack these files** into a zip archive.
+3. **Pack the `QuantoFlx` folder** into a zip archive.
 
 4. Send it to the [Quanto Series email address](mailto://quantoseries@outlook.com) (either as an attachment or a web file sharing link). Please provide the localized name of your language and your GitHub user name.
 
