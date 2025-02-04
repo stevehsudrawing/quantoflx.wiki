@@ -325,16 +325,16 @@ When the cursor is moved over it, the skin's appearance will change and some but
 
 If you are using the following players, please set "Plugin" to `NowPlaying` and follow the following settings *first*:
 
-| If you're using ...		| Choose "Player Name" as ...	| Limitation								|
-|-------------------------------|-------------------------------|-----------------------------------------------------------------------|
-| AIMP				| `AIMP`			| -									|
-| foobar2000			| `CAD`				| [Plugin required](/RangerCD/foo-cad-plus/releases/)	|
-| iTunes			| `iTunes`			| -									|
-| J. River Media Center		| `CAD`				| Must be 19 or higher version						|
-| Media Jukebox			| `CAD`				| -									|
-| MusicBee			| `CAD`				| Must be 1.2 or higher version						|
-| Winamp			| `Winamp`			| -									|
-| Windows Media Player (Legacy)	| `WMP`				| Cannot switch the status of "Repeat" and "Shuffle" 			|
+| If you're using ...		| Choose "Player Name" as ...	| Limitation and Additional Operation of this Player					|
+|-------------------------------|-------------------------------|---------------------------------------------------------------------------------------|
+| AIMP				| `AIMP`			| -											|
+| foobar2000			| `CAD`				| [`foo_cad_plus` plugin required](https://github.com/RangerCD/foo-cad-plus/releases/)	|
+| iTunes			| `iTunes`			| -											|
+| J. River Media Center		| `CAD`				| Must be 19 or higher version								|
+| Media Jukebox			| `CAD`				| -											|
+| MusicBee			| `CAD`				| Must be 1.2 or higher version; Built-in "CD Art Display" plugin must be enabled	|
+| Winamp			| `Winamp`			| -											|
+| Windows Media Player (Legacy)	| `WMP`				| Cannot switch the status of "Repeat" and "Shuffle" 					|
 
 Although there is a `Spotify` option, using the `NowPlaying` Plugin to control Spotify Client is *not recommended*. You should use `WebNowPlaying` Plugin instead of `NowPlaying` to control it.
 
