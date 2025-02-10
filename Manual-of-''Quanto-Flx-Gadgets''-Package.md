@@ -154,13 +154,13 @@ Only available in "Customizable Size" style: Drag <picture><source media="(prefe
 | Combination		| 🟢		|
 | Opacity		| 🟢		|
 
-| Variable Name	| Friendly Option Name			| Type		| Possible Values		| Default		| Description																																																																|
-|---------------|---------------------------------------|---------------|-------------------------------|-----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `SPW`		| Width					| Integer	| [2,16]			| 4			| The custom width of this skin in "Customizable Size" style.																																																										|
-| `SPH`		| Height				| Integer	| [2,16]			| 2			| The custom height of this skin in "Customizable Size" style.																																																										|
+| Variable Name	| Friendly Option Name			| Type		| Possible Values		| Default		| Description																																																																	|
+|---------------|---------------------------------------|---------------|-------------------------------|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `SPW`		| Width					| Integer	| [2,16]			| 4			| The custom width of this skin in "Customizable Size" style.																																																											|
+| `SPH`		| Height				| Integer	| [2,16]			| 2			| The custom height of this skin in "Customizable Size" style.																																																											|
 | `QuickResize`	| Enable "Quick Resizing"		| Integer	| 0/1				| 1			| If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style.	|
-| `Cstm.Im`	| Custom icon				| String	| The path of a local image	| `#Pk@#Image\Desktop`	| -																																																																	|
-| `ASIIOW`	| Always show icon instead of wallpaper	| Integer	| 0/1				| 0			| -																																																																	|
+| `Cstm.Im`	| Custom icon				| String	| The path of a local image	| `#Pk@#Image\Desktop`	| -																																																																		|
+| `ASIIOW`	| Always show icon instead of wallpaper	| Integer	| 0/1				| 0			| -																																																																		|
 
 <picture>
 	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/FolderViewer_0.png">
@@ -286,7 +286,7 @@ This skin will only work properly if your music player is playing music and this
 When the cursor is moved over it, the skin's appearance will change and some buttons will appear. Below is an explanation of these buttons.
 
 | Icons	| Description	|
-|:------:|-------	|
+|:------:|--------------|
 |<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/State_0_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/State_0_1.png"> <img alt="Play" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/State_0_0.png" width="24"></picture> <picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/State_1_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/State_1_1.png"> <img alt="Pause" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/State_1_1.png" width="24"></picture>| Play or Pause	|
 |<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/PreviousTrack_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/PreviousTrack_1.png"> <img alt="Previous Track" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/PreviousTrack_0.png" width="24"></picture> <picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/NextTrack_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/NextTrack_1.png"> <img alt="Next Track" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/NextTrack_0.png" width="24"></picture>| Previous / Next Track	|
 |<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Info_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Info_1.png"> <img alt="Infomation" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Info_0.png" width="24"></picture>| Infomation. Click to copy it	|
@@ -300,7 +300,7 @@ When the cursor is moved over it, the skin's appearance will change and some but
 ## Extra Context Menu
 
 | Option	| Description			|
-|-------	|-------			|
+|---------------|-------------------------------|
 | Play / Pause	| Play or pause.		|
 | Context	| Switch to the next track.	|
 | Previous	| Switch to the previous track.	|
@@ -595,19 +595,19 @@ Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, ad
 | Combination		| 🟢		|
 | Opacity		| 🟢		|
 
-| Variable Name		| Friendly Option Name	| Type		| Possible Values																	| Default	| Description																		|
-|-----------------------|-----------------------|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `PW`			| Width			| Integer	| [2,16]																		| 4		| The custom width of this skin.															|
-| `PH`			| Height		| Integer	| [2,16]																		| 4		| The custom height of this skin.															|
+| Variable Name		| Friendly Option Name	| Type		| Possible Values																	| Default	| Description																|
+|-----------------------|-----------------------|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------|
+| `PW`			| Width			| Integer	| [2,16]																		| 4		| The custom width of this skin.													|
+| `PH`			| Height		| Integer	| [2,16]																		| 4		| The custom height of this skin.													|
 | `Color`		| Color			| Selection	| `0` - Default	<br>`1` - Yellow	<br>`2` - Green	<br>`3` - Pink	<br>`4` - Purple	<br>`5` - Blue	<br>`6` - Gray	<br>`7` - Charcoal	| `0`		| Comparison chart [here](/stevehsudrawing/quantoflx/blob/main/.github/images/QuantoFlx.Gadgets/Images/Misc/StickyNotes_0001.png).	|
-| `Ft.Fc.Cstm_Gn`	| Font			| String	| Any font installed in your device															| `#Ft.Fc.Gn#`	| The set font only affects its content.														|
-| `SrAl.Gn`		| String Align		| Selection	| `Left` - Left	<br>`Center` - Center	<br>`Right` - Right												| `Left`	| It's about the way the text is arranged.														|
-| `HideTitle`		| Hide Title		| Integer	| 0/1																			| 0		| If enabled, its content will fill the entire skin.													|
+| `Ft.Fc.Cstm_Gn`	| Font			| String	| Any font installed in your device															| `#Ft.Fc.Gn#`	| The set font only affects its content.												|
+| `SrAl.Gn`		| String Align		| Selection	| `Left` - Left	<br>`Center` - Center	<br>`Right` - Right												| `Left`	| It's about the way the text is arranged.												|
+| `HideTitle`		| Hide Title		| Integer	| 0/1																			| 0		| If enabled, its content will fill the entire skin.											|
 
 ## Other Related Configuration Files
 
 | Friendly File Name	| Located in						| Description								|
-|-------		|-------						|-------								|
+|-----------------------|-------------------------------------------------------|-----------------------------------------------------------------------|
 | Contents		| `#Pk@#Config\SkinSettings\StickyNotes\(Index).txt`	| This text file stores the contents of the corresponding Sticky Note.	|
 
 <picture>
@@ -724,11 +724,11 @@ The 8x4 skin can display line graphs for multiple parameters.
 
 ### Skin Settings
 
-| Variable Name			| Friendly Option Name		| Type			| Possible Values										| Default				| Description													|
-|-------------------------------|-------------------------------|-----------------------|-----------------------------------------------------------------------------------------------|---------------------------------------|---------------------------------------------------------------------------------------------------------------|
-| `UpdateRate`			| Update Rate			| Integer		| [3600,7200]											| 3600					| This option determines how often the data will be updated.							|
-| `ProxyServer`			| Proxy Server			| String		| A [valid proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer)	| `/auto`				| Normally, you don't need to modify it unless you have special needs.						|
-| `AQI`				| AQI calculation method	| Selection		| `european` `us`										| `Dv.AQI`				| Different regions may use different AQI calculation methods. Please choose according to the actual situation.	|
+| Variable Name			| Friendly Option Name		| Type		| Possible Values										| Default	| Description													|
+|-------------------------------|-------------------------------|---------------|-----------------------------------------------------------------------------------------------|---------------|---------------------------------------------------------------------------------------------------------------|
+| `UpdateRate`			| Update Rate			| Integer	| [3600,7200]											| 3600		| This option determines how often the data will be updated.							|
+| `ProxyServer`			| Proxy Server			| String	| A [valid proxy server](https://docs.rainmeter.net/manual/measures/webparser/#ProxyServer)	| `/auto`	| Normally, you don't need to modify it unless you have special needs.						|
+| `AQI`				| AQI calculation method	| Selection	| `european` `us`										| `Dv.AQI`	| Different regions may use different AQI calculation methods. Please choose according to the actual situation.	|
 
 ## Weather - Current - Clothing Advices / Cloud Cover / Daylight Duration / Precipitation
 

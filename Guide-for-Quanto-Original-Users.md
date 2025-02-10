@@ -6,7 +6,7 @@ Quanto Flx is a *huge improved edition* of [Quanto Original](/stevehsudrawing/qu
 * More customization options, more freedom in customizing layouts
 * [Automatic update function](/stevehsudrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions#update-quanto-flx) to keep you updated with the latest version
 * New [backup and restore function](/stevehsudrawing/quantoflx/wiki/Manual-of-Global-Settings-and-Functions#backup--restore-function), so you no longer have to worry about updates
-* Unify the official package specifications and Add-ons specifications into Quanto Flx Package Design Specifications, which is more standardized
+* Unify the official package specifications and Add-ons specifications into [Quanto Flx Specifications](/stevehsudrawing/quantoflx/wiki/QFS), which is more standardized
 
 Click [here](/stevehsudrawing/quanto/wiki/How-to-uninstall-Quanto-Original) to learn about how to uninstall Quanto Original.
 
