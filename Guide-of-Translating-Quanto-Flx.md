@@ -6,6 +6,8 @@ If you are interested in translation, please read the following.
 
 # What and how to translate
 
+For the completeness of the text, you should select the **latest "Globalization Ready" pre-release** or the **latest release** for translation on [the releases page](https://github.com/stevehsudrawing/quantoflx/releases). Releases and pre-releases that are part of the same "Globalization Ready" phase have the same text files. The differences between the different phases of "Globalization Ready" will be mentioned in [the Patreon community](https://www.patreon.com/c/quantoseries) when the pre-release is released.
+
 There are files you need to translate or localize:
 
 * `(.\Skins\)QuantoFlx\@Resources\Config\Language\en-us\*`
