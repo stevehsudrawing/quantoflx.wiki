@@ -15,14 +15,14 @@
 
 # General
 
-| Option			| Type		| Possible Values													| Description																						|
-|-------------------------------|---------------|-----------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Language			| Selection	| List [here](/stevehsudrawing/quantoflx/blob/main/Skins/QuantoFlx/%40Resources/Config/Language/LanguageList.inc)	| Choose a language. You can also [create one yourself](/stevehsudrawing/quantoflx/blob/snapshot/Skins/QuantoFlx/%40Resources/Config/Language/README.md).				|
-| 24-Hour Time Format		| Integer	| 0/1															| When disabled, all times displayed within Quanto Flx will be displayed in 12-hour format.												|
-| Imperial Units		| Integer	| 0/1															| Temperature and wind speed are expressed in degrees Fahrenheit and miles per second, respectively, when using imperial units, otherwise in degrees Celsius and kilometers per second.	|
-| Username			| String Value	| Any text														| This option only affects the username displayed within Quanto Flx.															|
-| User Image			| String Value	| A vaild local path of an image											| This option only affects the user image displayed within Quanto Flx.															|
-| Refresh System Settings	| Action	| -															| Quanto Flx's identification of your system may not always be accurate. Click `Refresh` to try the calibration.									|
+| Variable Name	| Option			| Type		| Possible Values													| Description																						|
+|---------------|-------------------------------|---------------|-----------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `Lg`		| Language			| Selection	| List [here](/stevehsudrawing/quantoflx/blob/main/Skins/QuantoFlx/%40Resources/Config/Language/LanguageList.inc)	| Choose a language. You can also [create one yourself](/stevehsudrawing/quantoflx/blob/snapshot/Skins/QuantoFlx/%40Resources/Config/Language/README.md).				|
+| `Tf`		| 24-Hour Time Format		| Integer	| 0 - 12-hour format<br>1 - 24-hour format										| When disabled, all times displayed within Quanto Flx will be displayed in 12-hour format.												|
+| `Un`		| Imperial Units		| Integer	| 0/1															| Temperature and wind speed are expressed in degrees Fahrenheit and miles per second, respectively, when using imperial units, otherwise in degrees Celsius and kilometers per second.	|
+| `Us.Nm`	| Username			| String Value	| Any text														| This option only affects the username displayed within Quanto Flx.															|
+| `Us.Im`	| User Image			| String Value	| A vaild local path of an image											| This option only affects the user image displayed within Quanto Flx.															|
+| -		| Refresh System Settings	| Action	| -															| Quanto Flx's identification of your system may not always be accurate. Click `Refresh` to try the calibration.									|
 
 # Appearance
 
