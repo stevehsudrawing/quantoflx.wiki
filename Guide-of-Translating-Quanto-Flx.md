@@ -14,15 +14,15 @@ Quanto Flx has [a corresponding translation project on Crowdin](https://crowdin.
 
 The languages currently taking over on Crowdin are:
 
-| Code		| Localized Name	|
-|---------------|-----------------------|
-| `de-de`	| Deutsch (Deutschland)	|
-| `es-es`	| Español (España)	|
-| `fr-fr`	| français (France)	|
-| `it-it`	| Italiano (Italia)	|
-| `ja-jp`	| 日本語 (日本)		|
-| `pt-br`	| Português (Brasil)	|
-| `ru-ru`	| Русский (Россия)	|
+|														| Code		| Localized Name	|
+|---------------------------------------------------------------------------------------------------------------|---------------|-----------------------|
+| <img src="https://raw.githubusercontent.com/yammadev/flag-icons/refs/heads/master/png/DE.png" width="21">	| `de-de`	| Deutsch (Deutschland)	|
+| <img src="https://raw.githubusercontent.com/yammadev/flag-icons/refs/heads/master/png/ES.png" width="21">	| `es-es`	| Español (España)	|
+| <img src="https://raw.githubusercontent.com/yammadev/flag-icons/refs/heads/master/png/FR.png" width="21">	| `fr-fr`	| français (France)	|
+| <img src="https://raw.githubusercontent.com/yammadev/flag-icons/refs/heads/master/png/IT.png" width="21">	| `it-it`	| Italiano (Italia)	|
+| <img src="https://raw.githubusercontent.com/yammadev/flag-icons/refs/heads/master/png/JP.png" width="21">	| `ja-jp`	| 日本語 (日本)		|
+| <img src="https://raw.githubusercontent.com/yammadev/flag-icons/refs/heads/master/png/BR.png" width="21">	| `pt-br`	| Português (Brasil)	|
+| <img src="https://raw.githubusercontent.com/yammadev/flag-icons/refs/heads/master/png/RU.png" width="21">	| `ru-ru`	| Русский (Россия)	|
 
 Because some strings carry special instructions, please pay attention to the "context" and "file context" of the string when translating.
 
