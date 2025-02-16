@@ -32,6 +32,13 @@ Because some strings carry special instructions, please pay attention to the "co
 	<img alt="Rainmeter Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0003.png" width="2560">
 </picture>
 
+`#CRLF#` or `[#CRLF]` means "wrap the text to the next line".
+
+There may be some [QFCTF identifiers](https://github.com/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-current-skin-path-%E2%80%90-skin-config-%E2%80%90-for-all-skin-types#with-quanto-flx-common-text-formats-support) in the text (such as `**`, `//`, `__`, etc). When translating, these identifiers should be added at the corresponding positions in the text.
+
+There are **something you shouldn't translate**, such as names of variable keys (nouns enclosed in brackets `[]` or Tic Tac Letters `#`) , `%x`.
+
+Key names starting with `Dv.` represent as "Default values". When you encounter a string of this type, pay attention to the "file context".
 
 ## Translate file by file
 
