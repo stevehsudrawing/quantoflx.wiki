@@ -88,7 +88,7 @@ You can edit these with any text editor. It is recommended to use **[Sublime Tex
 
 If you install it in Rainmeter, when you need to **test your translation**, modify `Lg` Key Value in `QuantoFlx\@Resources\Config\Settings.inc` as the code of the language what you're translating, then refresh all skins.
 
-## Description of language files
+### Description of language files
 
 Most language files are stored using `INI`/`INC` format files.
 
@@ -98,7 +98,7 @@ Every key has a name and a value, delimited by an equals sign `=`, and the name 
 
 When translating, please **modify the key value, not its name**. If the key name and key value have different text, please translate based on the key value.
 
-### About key names
+#### About key names
 
 | Key names starting with		| Represent as			|
 |---------------------------------------|-------------------------------|
@@ -109,7 +109,7 @@ When translating, please **modify the key value, not its name**. If the key name
 | `OpLs.*.Dc`				| The description of skin	|
 | Other keywords in language file	| Terms or sentences		|
 
-### About key values
+#### About key values
 
 `#CRLF#` or `[#CRLF]` means "wrap the text to the next line".
 
@@ -117,11 +117,11 @@ There may be some [QFCTF identifiers](https://github.com/stevehsudrawing/quantof
 
 There are **something you shouldn't translate**, such as names of variable keys (nouns enclosed in brackets `[]` or Tic Tac Letters `#`) , `%x`.
 
-#### How to submit
+### How to submit
 
 To submit, you can use one of two methods.
 
-##### Fork, then create a pull request after translation
+#### Fork, then create a pull request after translation
 
 1. **Fork** the repository, and **clone** the repository you just forked to your computer.
 
@@ -137,7 +137,7 @@ To submit, you can use one of two methods.
 
 Your work will be adopted to be an available selection in Global Settings in the next version.
 
-##### Download and install the installation package, then send to our email address after translation
+#### Download and install the installation package, then send to our email address after translation
 
 For the completeness of the text, you should select the **latest "Globalization Ready" pre-release** or the **latest release** for translation on [the releases page](https://github.com/stevehsudrawing/quantoflx/releases).
 
