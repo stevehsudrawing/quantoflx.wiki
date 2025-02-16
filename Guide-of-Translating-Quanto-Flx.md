@@ -4,17 +4,40 @@ Welcome your contributions of translation!
 
 If you are interested in translation, please read the following.
 
-# What and how to translate
-
-Releases and pre-releases that are part of the same **"Globalization Ready" phase** have the same text files. The differences between the different phases of "Globalization Ready" will be mentioned in [the Patreon community](https://www.patreon.com/c/quantoseries) when the pre-release is released.
+# How to translate
 
 ## Translate on Crowdin (Recommended)
 
+<a title="Crowdin" target="_blank" href="https://crowdin.com/project/quanto-flx"><img src="https://badges.crowdin.net/quanto-flx/localized.svg"></a>
+
 Quanto Flx has [a corresponding translation project on Crowdin](https://crowdin.com/project/quanto-flx). It is **recommended** to go to Crowdin for translation.
+
+The languages currently taking over on Crowdin are:
+
+| Code		| Localized Name	|
+|---------------|-----------------------|
+| `de-de`	| Deutsch (Deutschland)	|
+| `es-es`	| Español (España)	|
+| `fr-fr`	| français (France)	|
+| `it-it`	| Italiano (Italia)	|
+| `ja-jp`	| 日本語 (日本)		|
+| `pt-br`	| Português (Brasil)	|
+| `ru-ru`	| Русский (Россия)	|
+
+Because some strings carry special instructions, please pay attention to the "context" and "file context" of the string when translating.
+
+<picture>
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0003.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0004.png">
+	<img alt="Rainmeter Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0003.png" width="2560">
+</picture>
+
 
 ## Translate file by file
 
-For the completeness of the text, you should select the **latest "Globalization Ready" pre-release** or the **latest release** for translation on [the releases page](https://github.com/stevehsudrawing/quantoflx/releases).
+If the language you wish to submit is not listed above, you will need to translate each document individually and submit it to us.
+
+Releases and pre-releases that are part of the same **"Globalization Ready" phase** have the same text files. The differences between the different phases of "Globalization Ready" will be mentioned in [the Patreon community](https://www.patreon.com/c/quantoseries) when the pre-release is released.
 
 There are files you need to translate or localize:
 
@@ -65,7 +88,9 @@ You can edit these with any text editor. It is recommended to use **[Sublime Tex
 
 If you install it in Rainmeter, when you need to **test your translation**, modify `Lg` Key Value in `QuantoFlx\@Resources\Config\Settings.inc` as the code of the language what you're translating, then refresh all skins.
 
-### Description of language files
+## Description of language files
+
+Most language files are stored using `INI`/`INC` format files.
 
 Every key has a name and a value, delimited by an equals sign `=`, and the name appears to the left of it. 
 
@@ -73,7 +98,7 @@ Every key has a name and a value, delimited by an equals sign `=`, and the name 
 
 When translating, please **modify the key value, not its name**. If the key name and key value have different text, please translate based on the key value.
 
-#### About key names
+### About key names
 
 | Key names starting with		| Represent as			|
 |---------------------------------------|-------------------------------|
@@ -84,7 +109,7 @@ When translating, please **modify the key value, not its name**. If the key name
 | `OpLs.*.Dc`				| The description of skin	|
 | Other keywords in language file	| Terms or sentences		|
 
-#### About key values
+### About key values
 
 `#CRLF#` or `[#CRLF]` means "wrap the text to the next line".
 
@@ -92,11 +117,11 @@ There may be some [QFCTF identifiers](https://github.com/stevehsudrawing/quantof
 
 There are **something you shouldn't translate**, such as names of variable keys (nouns enclosed in brackets `[]` or Tic Tac Letters `#`) , `%x`.
 
-### I want to contribute to the translation, but how should I do?
+#### How to submit
 
-You can use one of two methods:
+To submit, you can use one of two methods.
 
-#### Fork, then create a pull request after translation
+##### Fork, then create a pull request after translation
 
 1. **Fork** the repository, and **clone** the repository you just forked to your computer.
 
@@ -112,7 +137,9 @@ You can use one of two methods:
 
 Your work will be adopted to be an available selection in Global Settings in the next version.
 
-#### Download and install the installation package, then send to our email address after translation
+##### Download and install the installation package, then send to our email address after translation
+
+For the completeness of the text, you should select the **latest "Globalization Ready" pre-release** or the **latest release** for translation on [the releases page](https://github.com/stevehsudrawing/quantoflx/releases).
 
 1. Download **the latest release marked "Globalization Ready"** and install it as normal.
 
