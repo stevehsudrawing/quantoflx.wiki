@@ -324,30 +324,36 @@ When the cursor is moved over it, the skin's appearance will change and some but
 
 ### Recommended Settings
 
-If you are using the following players, please set "Plugin" to `NowPlaying` and follow the following settings *first*:
+#### In what cases I should use `NowPlaying` plugin?
 
-| If you're using ...		| Choose "Player Name" as ...	| Limitation and Additional Operation of this Player					|
-|-------------------------------|-------------------------------|---------------------------------------------------------------------------------------|
-| AIMP				| `AIMP`			| -											|
-| foobar2000			| `CAD`				| [`foo_cad_plus` plugin required](https://github.com/RangerCD/foo-cad-plus/releases/)	|
-| iTunes			| `iTunes`			| -											|
-| J. River Media Center		| `CAD`				| Must be 19 or higher version								|
-| Media Jukebox			| `CAD`				| -											|
-| MusicBee			| `CAD`				| Must be 1.2 or higher version; Built-in "CD Art Display" plugin must be enabled	|
-| Winamp			| `Winamp`			| -											|
-| Windows Media Player (Legacy)	| `WMP`				| Cannot switch the status of "Repeat" and "Shuffle" 					|
+If you are using the following players, please set "Plugin" to `NowPlaying` and follow the following settings:
 
-Although there is a `Spotify` option, using the `NowPlaying` Plugin to control Spotify Client is *not recommended*. You should use `WebNowPlaying` Plugin instead of `NowPlaying` to control it.
+|	| If you're using ...		| Choose "Player Name" as ...	| Limitation and Additional Operation of this Player						|
+|-------|-------------------------------|-------------------------------|-----------------------------------------------------------------------------------------------|
+| 🟢	| AIMP				| `AIMP`			| -												|
+| 🟢	| iTunes			| `iTunes`			| -												|
+| 🟢	| Media Jukebox			| `CAD`				| -												|
+| 🟢	| Winamp			| `Winamp`			| -												|
+| 🟡	| foobar2000			| `CAD`				| [`foo_cad_plus` plugin](https://github.com/RangerCD/foo-cad-plus/releases/) is required	|
+| 🟡	| J. River Media Center		| `CAD`				| Must be 19 or higher version									|
+| 🟡	| MusicBee			| `CAD`				| Must be 1.2 or higher version; Built-in "CD Art Display" plugin must be enabled		|
+| 🟡	| Windows Media Player (Legacy)	| `WMP`				| Cannot switch the status of "Repeat" and "Shuffle" 						|
+| 🔴	| Last.fm Client		| `WLM`				| Most features may not be available								|
+| 🔴	| OpenPandora			| `WLM`				| Most features may not be available								|
+| 🔴	| TTPlayer (千千静听)		| `WLM`				| Most features may not be available								|
+| 🔴	| Zune				| `WLM`				| Most features may not be available								|
 
-When you are using Last.fm Client, TTPlayer (千千静听), OpenPandora or Zune, you can select the `WLM` option. *However, currently both Plugins are not fully adapted to it.*
+Although there is a `Spotify` option, using the `NowPlaying` Plugin to control Spotify Client is *not recommended*. You should use `WebNowPlaying` Plugin instead to control it.
 
-The `WebNowPlaying` Plugin is *only available* if you are using *Windows 10/11*.
+#### In what cases I can use `WebNowPlaying` plugin?
 
-You can use `WebNowPlaying` Plugin when you are using Windows 10 1507 (Original Release, Build 10240.0) or newer Windows and [a music player that supports System Media Transport Controls (aka SMTC)](/ModernFlyouts-Community/ModernFlyouts/blob/main/docs/GSMTC-Support-And-Popular-Apps.md).
+The `WebNowPlaying` Plugin is *only available* if you are using *Windows 10/11*. You can use `WebNowPlaying` Plugin when you are using Windows 10 1507 (Original Release, Build 10240.0) or newer Windows and [a music player that supports System Media Transport Controls (aka SMTC)](/ModernFlyouts-Community/ModernFlyouts/blob/main/docs/GSMTC-Support-And-Popular-Apps.md).
 
 If you are using browser-based players, please install [`WebNowPlaying` Extension](https://wnp.keifufu.dev/extension/getting-started) for your browser and use `WebNowPlaying` Plugin. You can view the list of supported sites [here](https://wnp.keifufu.dev/supported-sites).
 
 When using `WebNowPlaying` Plugin, make sure that *only one player is running*, otherwise conflicts may occur.
+
+#### I use a player not mentioned above.
 
 If your music player is not mentioned here, it is *not supported* by this skin, such as Kugou Music (酷狗音乐), QQ Music (QQ 音乐), etc.
 
