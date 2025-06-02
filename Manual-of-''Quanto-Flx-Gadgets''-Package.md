@@ -180,13 +180,25 @@ Displays the contents of a folder and can interact with files.
 
 ## Usage
 
-This will only work if there are files in the selected folder.
+It will only work properly if there are files in the folder and the filter settings (such as settings for displaying files/folders, file extension filters, search keywords, etc.) are appropriate.
 
-Left-click the icon or name of the file to open it, and right-click to open the menu for operating the file.
+Left-click the icon or name of the file to open it (always from the outside), and right-click to open the menu for operating the file.
 
 When the quantity of files in the folder exceeds the capacity of this panel, you can use the mouse wheel to browse.
 
 Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
+
+### Explorer Mode
+
+Explorer Mode uses a view like "Details" to view the contents of a folder.
+
+Click Name, Type, Size, Date, or the arrow above to *temporarily* change the sorting order.
+
+Click on the folder to enter it instead of opening Explorer. Click the "Up" arrow in the upper left corner to jump to the parent folder of this folder (when browsing the root directory of the drive, you cannot jump to "the parent folder" (i.e. drive list) through this method).
+
+Click the search box in the upper right part and enter keywords to *temporarily* enter the search state. 
+
+Click the `+` icon in the upper right corner to add an empty file or folder.
 
 ## Extra Context Menu
 
@@ -217,9 +229,11 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.
 | `SortType`		| Sorted by ...			| Selection		| `Name` - Name		<br>`Size` - Size	<br>`Type` - Type	<br>`Date` - Date		| `Name`			| -																												|
 | `SortDateType`	| Sorted by ... date		| Selection		| `Modified` - Modified	<br>`Created` - Created	<br>`Accessed` - Accessed				| `Modified`			| This option will only take effect when the previous option is set to `Date`.																			|
 | `SortAscending`	| Sort in ascending order	| Integer		| 0/1													| 1				| -																												|
-| `Extensions`		| File suffix filter		| String		| Blank; One or more suffixes										| (Blank)			| Leave blank to not filter. If you need to filter, fill in the suffix of the specified file type you want to see (e.g. `jpg;png`). [Learn more about it.](https://docs.rainmeter.net/manual/plugins/fileview/#Extensions)	|
-| `WildcardSearch`	| File name filter		| String		| Name filter (Required)										| `*`				| Fill in a `*` to not filter. If you need to filter, fill in the keyword. Wildcards (`*` and `?`) are supported. [Learn more about it.](https://docs.rainmeter.net/manual/plugins/fileview/#WildcardSearch)			|
+| `Extensions`		| File extension filter		| String		| Blank; One or more suffixes										| (Blank)			| Leave blank to not filter. If you need to filter, fill in the suffix of the specified file type you want to see (e.g. `jpg;png`). [Learn more about it.](https://docs.rainmeter.net/manual/plugins/fileview/#Extensions)	|
+| `Search`		| Search			| String		| Blank; Search keyword											| (Blank)			| The value of this option will be used for [wildcard search](https://docs.rainmeter.net/manual/plugins/fileview/#WildcardSearch), equivalent to `*#Search#*`.									|
 | `HideExtensions`	| Hide extensions on display	| Integer		| 0/1													| 1				| If turned off, files will show their full name.																						|
+| `DragNDropEnable`	| Enable drag and drop function	| Integer		| 0/1													| 1				| You can drag a file or folder into this skin to copy it, move it, or create a shortcut of it to the folders shown in this skin.												|
+| `DragNDropAction`	| Action after drag and drop	| Selection		| `Copy` - Copy it to this folder<br>`Move` - Move it to this folder<br>`Shortcut` - Create a shortcut	| `Shortcut`			| -																												|
 
 <picture>
 	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Gallery_0.png">
