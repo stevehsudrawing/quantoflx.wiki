@@ -26,9 +26,10 @@
 
 # Appearance
 
-| Option					| Type			| Possible Values									| Description	|
+| Option					| Type			| Possible Values									| Description																																					|
 |-----------------------------------------------|-----------------------|---------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Color Scheme					| Selection		| `0` - Light<br>`1` - Dim<br>`2` - Dark<br>`3` - Colored<br>`4` - High Contrast	| -																																						|
+| QFCTF Color Palette				| Selection		| `00` - CGA<br>`01` - Vintage<br>`02` - Campbell<br>`03` - Dark+<br>`04` - Ubuntu	| Click [here](#qfctf-color-palette) for details.																																|
 | Accent Color					| Action		| -											| Click to choose an accent color. In "Colored" color scheme, this color will be the background color of the panel.																								|
 | Foreground Color				| Action		| -											| Click to choose a foreground color. It's only available in "Colored" color scheme.																												|
 | General Font					| String Value		| Any font installed in your device							| This will affect most text display within Quanto Flx.																																|
@@ -49,7 +50,7 @@
 | Intensity of Crystal Effect			| Floating-Point Number	| [0,1]											| -																																						|
 | Crystal Border				| Integer		| Any non-negative number								| -																																						|
 | Scaling					| Floating-Point Number	| [0.5,8]										| Please adjust according to the actual situation. Positions of skins will **not be scaled** when scaling.																									|
-| Blur Mode					| Selection		| `0` - OFF<br>`1` - Aero<br>`2` - Plugin						| "Aero" is only available in Windows 7. "Plugin" refers to the [`FrostedGlass` Plugin](/TheAzack9/FrostedGlass), which is only available in Windows 10/11. [Learn more about it.](#more-details-of-blur-mode)										|
+| Blur Mode					| Selection		| `0` - OFF<br>`1` - Aero<br>`2` - Plugin						| "Aero" is only available in Windows 7. "Plugin" refers to the [`FrostedGlass` Plugin](/TheAzack9/FrostedGlass), which is only available in Windows 10/11. [Learn more about it.](#more-details-of-blur-mode)													|
 | Acrylic					| Integer		| 0/1											| If turned off, another glass material blur will be tried. This option is only available when "Blur Mode" is "Plugin".																								|
 | Shadow					| Integer		| 0/1											| This option is only available when "Blur Mode" is "Plugin".																															|
 | Corners					| Selection		| `0` - Square<br>`1` - Rounded<br>`2` - Slightly Rounded				| This option is **independent** of the "Corner Radius" option mentioned above. When this option is set to anything other than Square, the skin will render shadows by default and will not be affected by the "Shadow" option mentioned above. This option is only available when "Blur Mode" is "Plugin".	|
@@ -103,6 +104,36 @@ For Windows 8 or other systems without blur rendering function, it is *recommend
 It is always *not recommended to enable* global blur for panels, as it can become very performance intensive with more than a few panels on the desktop.
 
 Due to the limitation of the plugin, acrylic material can only be rendered behind the entire panel/window without leaving a gap. Therefore, it is *not recommended to enable global blur for the panel using "plugin" method*. If you really want to enable it, you should adjust "Spacing" to 0px and "Corner Radius" to 10px for the best effect.
+
+## QFCTF Color Palette
+
+When using QFCTF to render colored fonts, the following palettes are available:
+
+<kbd>
+	<picture>
+		<img alt="CGA" width="256" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPalette/CGA.png">
+	</picture><br>00 - CGA
+</kbd>
+<kbd>
+	<picture>
+		<img alt="Vintage" width="256" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPalette/Vintage.png">
+	</picture><br>01 - Vintage
+</kbd>
+<kbd>
+	<picture>
+		<img alt="Campbell" width="256" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPalette/Campbell.png">
+	</picture><br>02 - Campbell
+</kbd>
+<kbd>
+	<picture>
+		<img alt="DarkPlus" width="256" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPalette/DarkPlus.png">
+	</picture><br>03 - Dark+
+</kbd>
+<kbd>
+	<picture>
+		<img alt="Ubuntu" width="256" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPalette/Ubuntu.png">
+	</picture><br>04 - Ubuntu
+</kbd>
 
 # Global Functions
 
