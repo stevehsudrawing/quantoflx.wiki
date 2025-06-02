@@ -107,7 +107,7 @@ If you can't load the `@Backup` layout, please go to `%AppData%\Rainmeter\Layout
 > AlwaysOnTop=0
 > ```
 
-In addition, you can also restore the skin settings manually. Go to `%UserProfile%\Documents\Rainmeter\Skins\QuantoFlx\Package\(The package to which the skin belongs)\@\Config`, copy the default settings (`INC` flie) of the problematic skin in `Default` folder, then paste and overwrite it to `SkinSettings` folder. Then you can try to restart Rainmeter.
+In addition, you can also restore the skin settings manually. Go to `%UserProfile%\Documents\Rainmeter\Skins\QuantoFlx\Package\(The package to which the skin belongs)\@\Config`, copy the default settings (`INC` flie) of the problematic skin in `Default` folder, then paste and overwrite it to `SkinSettings` folder. Then you can try to restart Rainmeter. Specifically for Sticky Notes, you can also try to clear its content in `QuantoFlx\Package\QuantoFlx.Gadgets\@\Config\SkinSettings\StickyNotes\**.txt` (**instead of deleting the file!**).
 
 Afterwards, please mention the problem in [Issues](/stevehsudrawing/quantoflx/issues) and describe what you did to make it stop working properly. This may be due to incorrect operation or defects in the skin itself.
 

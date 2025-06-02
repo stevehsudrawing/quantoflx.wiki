@@ -41,56 +41,57 @@ MeterStyle=St.ZnCt|St.Ft|St.Ft.CmTxFm
 Text=**Lorem Ipsum** //dolor sit//
 ```
 
-Insert the following code into the two ends of the text you want to modify its style, you can get the corresponding style. Nested style is supported. Insert a "\\" into the code to escape formatting.
+Insert the following code into the two ends of the text to get the corresponding style. Nested style is supported. Insert a "\\" into the code to escape formatting.
 
-| Code		| Description								|
-|--------------:|:----------------------------------------------------------------------|
-| `//`		| Italic text.								|
-| `**`		| Bold text.								|
-| `__`		| Underline text.							|
-| `--`		| Strikethrough text.							|
-| ` `` `	| Monospaced text.							|
-| `^^`		| Uppercased text.							|
-| `@@`		| Tint the text to the accent color.					|
-| `@^0`		| Tint the text to the color Black		`rgb(0, 0, 0)`. 	|
-| `@^1`		| Tint the text to the color Red		`rgb(170, 0, 0)`. 	|
-| `@^2`		| Tint the text to the color Yellow		`rgb(170, 85, 0)`. 	|
-| `@^3`		| Tint the text to the color Green		`rgb(0, 170, 0)`. 	|
-| `@^4`		| Tint the text to the color Cyan		`rgb(0, 170, 170)`. 	|
-| `@^5`		| Tint the text to the color Blue		`rgb(0, 0, 170)`. 	|
-| `@^6`		| Tint the text to the color Magenta		`rgb(170, 0, 170)`. 	|
-| `@^7`		| Tint the text to the color Light Gray		`rgb(170, 170, 170)`.	|
-| `@^8`		| Tint the text to the color Gray		`rgb(85, 85, 85)`. 	|
-| `@^9`		| Tint the text to the color Bright Red		`rgb(255, 85, 85)`. 	|
-| `@^A`		| Tint the text to the color Bright Yellow	`rgb(255, 255, 85)`. 	|
-| `@^B`		| Tint the text to the color Bright Green	`rgb(85, 255, 85)`. 	|
-| `@^C`		| Tint the text to the color Bright Cyan	`rgb(85, 255, 255)`. 	|
-| `@^D`		| Tint the text to the color Bright Blue	`rgb(85, 85, 255)`. 	|
-| `@^E`		| Tint the text to the color Bright Magenta	`rgb(255, 85, 255)`.	|
-| `@^F`		| Tint the text to the color White		`rgb(255, 255, 255)`.	|
-| `+-3`		| Smaller text (6.2 pt).						|
-| `+-2`		| Smaller text (7.29 pt).						|
-| `+-1`		| Smaller text (8.55 pt).						|
-| `++1`		| Larger text (11.73 pt).						|
-| `++2`		| Larger text (13.7 pt).						|
-| `++3`		| Larger text (16 pt).							|
+| Code		| Description					|
+|--------------:|:----------------------------------------------|
+| `//`		| Italic text.					|
+| `**`		| Bold text.					|
+| `__`		| Underline text.				|
+| `--`		| Strikethrough text.				|
+| ` `` `	| Monospaced text.				|
+| `^^`		| Uppercased text.				|
+| `@@`		| Tint the text to the accent color.		|
+| `@^0`		| Tint the text to the color Black.		|
+| `@^1`		| Tint the text to the color Red.		|
+| `@^2`		| Tint the text to the color Green.		|
+| `@^3`		| Tint the text to the color Yellow.		|
+| `@^4`		| Tint the text to the color Blue.		|
+| `@^5`		| Tint the text to the color Magenta.		|
+| `@^6`		| Tint the text to the color Cyan.		|
+| `@^7`		| Tint the text to the color White.		|
+| `@^8`		| Tint the text to the color Light Black.	|
+| `@^9`		| Tint the text to the color Light Red.		|
+| `@^A`		| Tint the text to the color Light Green.	|
+| `@^B`		| Tint the text to the color Light Yellow.	|
+| `@^C`		| Tint the text to the color Light Blue.	|
+| `@^D`		| Tint the text to the color Light Magenta.	|
+| `@^E`		| Tint the text to the color Light Cyan.	|
+| `@^F`		| Tint the text to the color Light White.	|
+| `+-3`		| Smaller text (6.2 pt).			|
+| `+-2`		| Smaller text (7.29 pt).			|
+| `+-1`		| Smaller text (8.55 pt).			|
+| `++1`		| Larger text (11.73 pt).			|
+| `++2`		| Larger text (13.7 pt).			|
+| `++3`		| Larger text (16 pt).				|
 
 The following is a sample text and its rendering effect:
 
 <picture>
 	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPreview_0.png">
 	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPreview_1.png">
-	<img alt="Quanto Flx Common Text Formats Demo #1" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPreview_0.png" align="right" width="190">
+	<img alt="Quanto Flx Common Text Formats Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPreview_0.png" align="right" width="190">
 </picture>
 
 ```
 Noticed? You can __style your text__! **Double-click here** to learn how it works.
-//Italic// **Bold**
-__Underline__ --Strikethrough--
-``Monospaced`` ^^Uppercased^^
-@@Colored@@ __**@@Nested Style!@@**__
+//Italic//		**Bold**
+__Underline__	--Strikethrough--
+``Monospaced``	^^Uppercased^^
+@@Colored@@		__**@@Nested Style!@@**__
 +-3TEX+-3+-2TEX+-2+-1TEX+-1TEX++1TEX++1++2TEX++2++3TEXT++3
-@^F█@^F@^7█@^7@^8█@^8@^0█@^0@^1█@^1@^2█@^2@^3█@^3@^4█@^4@^5█@^5@^6█@^6@^9█@^9@^A█@^A@^B█@^B@^C█@^C@^D█@^D@^E█@^E
+``@^0██@^0@^1██@^1@^2██@^2@^3██@^3@^4██@^4@^5██@^5@^6██@^6@^7██@^7
+@^8██@^8@^9██@^9@^A██@^A@^B██@^B@^C██@^C@^D██@^D@^E██@^E@^F██@^F``
 *\*Insert \ to escape formatting*\*
 ```
 
