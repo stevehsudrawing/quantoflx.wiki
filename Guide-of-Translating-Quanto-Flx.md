@@ -32,7 +32,7 @@ Because some strings carry special instructions, please pay attention to the "co
 	<img alt="Rainmeter Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0003.png" width="2560">
 </picture>
 
-`#CRLF#` or `[#CRLF]` means "wrap the text to the next line".
+To maintain text consistency, be sure to use the given terminology for translation. If the terminology is different, the project administrator will attempt to correct your translation (if there are any mistakes, please vote or add a comment). In addition, there may be imperfections in the termbase, so please help us improve it.
 
 There may be some [QFCTF identifiers](https://github.com/stevehsudrawing/quantoflx/wiki/QFS-%E2%80%90-QFSDI-%E2%80%90-current-skin-path-%E2%80%90-skin-config-%E2%80%90-for-all-skin-types#with-quanto-flx-common-text-formats-support) in the text (such as `**`, `//`, `__`, etc). When translating, these identifiers should be added at the corresponding positions in the text.
 
