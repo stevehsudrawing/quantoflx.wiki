@@ -18,7 +18,7 @@ The languages currently taking over on Crowdin are:
 |---------------------------------------------------------------------------------------------------------------|---------------|-----------------------|
 | <img src="https://raw.githubusercontent.com/yammadev/flag-icons/refs/heads/master/png/DE.png" width="21">	| `de-de`	| Deutsch (Deutschland)	|
 | <img src="https://raw.githubusercontent.com/yammadev/flag-icons/refs/heads/master/png/ES.png" width="21">	| `es-es`	| Español (España)	|
-| <img src="https://raw.githubusercontent.com/yammadev/flag-icons/refs/heads/master/png/FR.png" width="21">	| `fr-fr`	| français (France)	|
+| <img src="https://raw.githubusercontent.com/yammadev/flag-icons/refs/heads/master/png/FR.png" width="21">	| `fr-fr`	| Français (France)	|
 | <img src="https://raw.githubusercontent.com/yammadev/flag-icons/refs/heads/master/png/IT.png" width="21">	| `it-it`	| Italiano (Italia)	|
 | <img src="https://raw.githubusercontent.com/yammadev/flag-icons/refs/heads/master/png/JP.png" width="21">	| `ja-jp`	| 日本語 (日本)		|
 | <img src="https://raw.githubusercontent.com/yammadev/flag-icons/refs/heads/master/png/BR.png" width="21">	| `pt-br`	| Português (Brasil)	|
@@ -71,7 +71,7 @@ Duplicate these `en-us` folder in their location and rename it as a language cod
 	<img width="645" alt="Before Translation #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0001.png">
 </div>
 
-3. Rename to the language code of your target language, such as `fr-fr` represents "français (France)" and `de-de` represents "Deutsch (Deutschland)".
+3. Rename to the language code of your target language, such as `fr-fr` represents "Français (France)" and `de-de` represents "Deutsch (Deutschland)".
 
 <div align="center">
 	<img width="645" alt="Before Translation #3" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0002.png">
