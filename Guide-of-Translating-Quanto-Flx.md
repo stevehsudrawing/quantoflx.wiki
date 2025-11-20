@@ -27,9 +27,9 @@ The languages currently taking over on Crowdin are:
 Because some strings carry special instructions, please pay attention to the "context" and "file context" of the string when translating.
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0003.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0004.png">
-	<img alt="Rainmeter Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0003.png" width="2560">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0003.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0004.png">
+	<img alt="Rainmeter Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0003.png" width="2560">
 </picture>
 
 To maintain text consistency, be sure to use the given terminology for translation. If the terminology is different, the project administrator will attempt to correct your translation (if there are any mistakes, please vote or add a comment). In addition, there may be imperfections in the termbase, so please help us improve it.
@@ -62,19 +62,19 @@ Duplicate these `en-us` folder in their location and rename it as a language cod
 1. Select the `en-us` folder.
 
 <div align="center">
-	<img width="645" alt="Before Translation #1" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0000.png">
+	<img width="645" alt="Before Translation #1" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0000.png">
 </div>
 
 2. Just Ctrl+C and then Ctrl+V to duplicate it.
 
 <div align="center">
-	<img width="645" alt="Before Translation #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0001.png">
+	<img width="645" alt="Before Translation #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0001.png">
 </div>
 
 3. Rename to the language code of your target language, such as `fr-fr` represents "Français (France)" and `de-de` represents "Deutsch (Deutschland)".
 
 <div align="center">
-	<img width="645" alt="Before Translation #3" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0002.png">
+	<img width="645" alt="Before Translation #3" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-of-Translating-Quanto-Flx/0002.png">
 </div>
 
 This language code **must be a valid value in Windows**, as this language code will be used for most translations involving times and dates. For details, see [[MS-LCID]: Windows Language Code Identifier (LCID) Reference](https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-lcid/a9eac961-e77d-41a6-90a5-ce1a8b0cdb9c).

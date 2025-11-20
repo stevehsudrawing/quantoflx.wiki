@@ -78,9 +78,9 @@ The parameters saved by a theme can be reflected in the lower right corner of th
 
 <div align="center">
 	<picture>
-		<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0001.png">
-		<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0002.png">
-		<img alt="Theme Parameters" width="400" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0001.png">
+		<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0001.png">
+		<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0002.png">
+		<img alt="Theme Parameters" width="400" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0001.png">
 	</picture>
 </div>
 The preset themes only store 4 parameters: Basic parameters, Opacity, Light, and Crystal effects. The following lists several preset themes and parameters:
@@ -112,35 +112,35 @@ When using QFCTF to render colored fonts, the following palettes are available:
 <kbd>
 	<div align="center">
 		<picture>
-			<img alt="CGA" width="256" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPalette/CGA.png">
+			<img alt="CGA" width="256" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/QFCTFPalette/CGA.png">
 		</picture><br>00 - CGA
 	</div>
 </kbd>
 <kbd>
 	<div align="center">
 		<picture>
-			<img alt="Vintage" width="256" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPalette/Vintage.png">
+			<img alt="Vintage" width="256" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/QFCTFPalette/Vintage.png">
 		</picture><br>01 - Vintage
 	</div>
 </kbd>
 <kbd>
 	<div align="center">
 		<picture>
-			<img alt="Campbell" width="256" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPalette/Campbell.png">
+			<img alt="Campbell" width="256" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/QFCTFPalette/Campbell.png">
 		</picture><br>02 - Campbell
 	</div>
 </kbd>
 <kbd>
 	<div align="center">
 		<picture>
-			<img alt="DarkPlus" width="256" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPalette/DarkPlus.png">
+			<img alt="DarkPlus" width="256" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/QFCTFPalette/DarkPlus.png">
 		</picture><br>03 - Dark+
 	</div>
 </kbd>
 <kbd>
 	<div align="center">
 		<picture>
-			<img alt="Ubuntu" width="256" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPalette/Ubuntu.png">
+			<img alt="Ubuntu" width="256" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/QFCTFPalette/Ubuntu.png">
 		</picture><br>04 - Ubuntu
 	</div>
 </kbd>
@@ -168,7 +168,7 @@ When using QFCTF to render colored fonts, the following palettes are available:
 ## More details of "Change the accent color and foreground color when wallpaper changes"
 
 <div align="center">
-	<img width="640" alt="Schematic diagram of color acquisition" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0000.png">
+	<img width="640" alt="Schematic diagram of color acquisition" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Manual-of-Global-Settings-and-Functions/0000.png">
 </div>
 
 > Image Source: [Pixabay](https://pixabay.com/photos/mountains-water-fall-nature-8379756/)

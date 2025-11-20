@@ -32,7 +32,7 @@ If you really ***can't load the `QuantoFlx` layout***, please launch Rainmeter a
 # Skins appeared blurry on my computer screen.
 
 <div align="center">
-	<img width="750" alt="High DPI Sample" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Frequently-Asked-Questions/0000.png">
+	<img width="750" alt="High DPI Sample" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Frequently-Asked-Questions/0000.png">
 </div>
 
 This is because Rainmeter will be forcibly enlarged on high DPI screens. Please follow the steps below to turn off the forced enlargement feature:

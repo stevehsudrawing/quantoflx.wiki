@@ -17,9 +17,9 @@ In the Backup Wizard, click on the option of Package to back up. You can choose 
 
 <div align="center">
 	<picture>
-		<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/~!Settings/Images/BackupWizard_0.png">
-		<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/~!Settings/Images/BackupWizard_1.png">
-		<img alt="Backup Wizard" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/~!Settings/Images/BackupWizard_0.png" width="800">
+		<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/~!Settings/Images/BackupWizard_0.png">
+		<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/~!Settings/Images/BackupWizard_1.png">
+		<img alt="Backup Wizard" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/~!Settings/Images/BackupWizard_0.png" width="800">
 	</picture>
 </div>
 
@@ -30,7 +30,7 @@ You can use Rainmeter Manager to save your current layout. The Rainmeter Manager
 Once the Rainmeter Manager is open, select the Layout page, and you will see the "Save new layout" part. Enter the name of the current layout, and then click "Save". You can also check the settings above when you need them.
 
 <div align="center">
-	<img alt="Rainmeter Manager - Layouts #1" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Upgrading-Quanto-Flx/0000.png" width="781">
+	<img alt="Rainmeter Manager - Layouts #1" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-of-Upgrading-Quanto-Flx/0000.png" width="781">
 </div>
 
 # Process of upgrading
@@ -41,8 +41,8 @@ Once you have done the backup you just made, you're ready to install this upgrad
 > In order to apply the backup after the upgrade, you **must check "Apply included layout"** in the Rainmeter Skin Suite installation process (If you don't select this option, you'll see a "broken" layout), and then **select "No, I updated Quanto Flx from an older version"** in the "Is it your first time using Quanto Flx" step. You should **restore the settings first** and then restore the layout.
 
 <div align="center">
-	<img alt="Rainmeter Skin Suite Installation (Quanto Flx)" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Upgrading-Quanto-Flx/0001.png" width="415">
-	<img alt="Quanto Flx Setup" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Upgrading-Quanto-Flx/0002.png" width="576">
+	<img alt="Rainmeter Skin Suite Installation (Quanto Flx)" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-of-Upgrading-Quanto-Flx/0001.png" width="415">
+	<img alt="Quanto Flx Setup" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-of-Upgrading-Quanto-Flx/0002.png" width="576">
 </div>
 
 ## Restore all your settings
@@ -53,9 +53,9 @@ Click "Restore settings from a backup", and then select the folder you just back
 
 <div align="center">
 	<picture>
-		<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/~!Settings/Images/RestorationWizard_0.png">
-		<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/~!Settings/Images/RestorationWizard_1.png">
-		<img alt="Restoration Wizard" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/~!Settings/Images/RestorationWizard_0.png" width="800">
+		<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/~!Settings/Images/RestorationWizard_0.png">
+		<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/~!Settings/Images/RestorationWizard_1.png">
+		<img alt="Restoration Wizard" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/~!Settings/Images/RestorationWizard_0.png" width="800">
 	</picture>
 </div>
 
@@ -72,7 +72,7 @@ You will see the "Saved layouts" part in the "Layout" page of Rainmeter Manager 
 > If you don't restore the skin settings beforehand, you'll see the "broken" layout.
 
 <div align="center">
-	<img alt="Rainmeter Manager - Layouts #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-of-Upgrading-Quanto-Flx/0003.png" width="781">
+	<img alt="Rainmeter Manager - Layouts #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-of-Upgrading-Quanto-Flx/0003.png" width="781">
 </div>
 
 After following the steps above, most of the skin's settings and layout should be retained.

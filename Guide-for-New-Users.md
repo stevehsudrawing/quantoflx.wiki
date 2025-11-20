@@ -13,9 +13,9 @@
 # Install Rainmeter & Quanto Flx
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0000.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0000.png">
-	<img alt="Rainmeter Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0000.png" align="right" width="64">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-for-New-Users/0000.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-for-New-Users/0000.png">
+	<img alt="Rainmeter Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-for-New-Users/0000.png" align="right" width="64">
 </picture>
 
 1. Go to [Rainmeter Offcial Website](https://rainmeter.net), then click "Download". Follow the instructions to install.
@@ -25,7 +25,7 @@
 3. Run it, and click "Install". Normally, you should see this:
 
 <div align="center">
-	<img width="400" alt="Install Package Setup" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0001.png">
+	<img width="400" alt="Install Package Setup" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-for-New-Users/0001.png">
 </div>
 
 > [!IMPORTANT]
@@ -36,12 +36,12 @@
 4. Follow the wizard to initialize Quanto Flx. Normally, you should see these:
 
 <div align="center">
-	<img width="400" alt="Quanto Flx Setup #1" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0007.png">
-	<img width="400" alt="Quanto Flx Setup #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0002.png">
-	<img width="400" alt="Quanto Flx Setup #3" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0003.png">
-	<img width="400" alt="Quanto Flx Setup #4" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0004.png">
-	<img width="400" alt="Quanto Flx Setup #5" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0005.png">
-	<img width="400" alt="Quanto Flx Setup #6" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Guide-for-New-Users/0006.png">
+	<img width="400" alt="Quanto Flx Setup #1" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-for-New-Users/0007.png">
+	<img width="400" alt="Quanto Flx Setup #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-for-New-Users/0002.png">
+	<img width="400" alt="Quanto Flx Setup #3" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-for-New-Users/0003.png">
+	<img width="400" alt="Quanto Flx Setup #4" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-for-New-Users/0004.png">
+	<img width="400" alt="Quanto Flx Setup #5" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-for-New-Users/0005.png">
+	<img width="400" alt="Quanto Flx Setup #6" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Guide-for-New-Users/0006.png">
 </div>
 
 > [!TIP]
@@ -57,9 +57,9 @@
 ## Skins
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Sample_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Sample_1.png">
-	<img alt="Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Sample_0.png" align="right" width="304">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Sample_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Sample_1.png">
+	<img alt="Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Sample_0.png" align="right" width="304">
 </picture>
 
 **Quanto Flx's "skin"** may have many forms, such as panels that follow a certain size and other components without background.
@@ -87,9 +87,9 @@ Right-click to display the context menu. The context menu generally complements 
 ## Skin Settings
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/SkinSettings_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/SkinSettings_1.png">
-	<img alt="SkinSettings Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/SkinSettings_0.png" align="right" width="128">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/SkinSettings_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/SkinSettings_1.png">
+	<img alt="SkinSettings Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/SkinSettings_0.png" align="right" width="128">
 </picture>
 
 Open **Skin Settings** to set various parameters of the skin. There are 3 common setting options:
@@ -103,9 +103,9 @@ Open **Skin Settings** to set various parameters of the skin. There are 3 common
 ## Quanto Flx Manager
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/~!Settings/Images/Main_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/~!Settings/Images/Main_1.png">
-	<img alt="Quanto Flx Manager Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/~!Settings/Images/Main_0.png" align="right" width="288">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/~!Settings/Images/Main_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/~!Settings/Images/Main_1.png">
+	<img alt="Quanto Flx Manager Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/~!Settings/Images/Main_0.png" align="right" width="288">
 </picture>
 
 When you need to add skins, modify settings, or enable features, you can open the **Quanto Flx Manager**, which is the control center of Quanto Flx, through the context menu of every skin or by clicking the "gear" icon on the "Control Bar".

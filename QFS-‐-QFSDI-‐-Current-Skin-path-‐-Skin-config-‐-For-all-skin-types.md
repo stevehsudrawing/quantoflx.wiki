@@ -78,9 +78,9 @@ Insert the following code into the two ends of the text to get the corresponding
 The following is a sample text and its rendering effect:
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPreview_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPreview_1.png">
-	<img alt="Quanto Flx Common Text Formats Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPreview_0.png" align="right" width="190">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/QFCTFPreview_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/QFCTFPreview_1.png">
+	<img alt="Quanto Flx Common Text Formats Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/QFCTFPreview_0.png" align="right" width="190">
 </picture>
 
 ```
@@ -96,9 +96,9 @@ __Underline__	--Strikethrough--
 ```
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPreview1_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPreview1_1.png">
-	<img alt="Quanto Flx Common Text Formats Demo #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPreview1_0.png" align="right" width="190">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/QFCTFPreview1_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/QFCTFPreview1_1.png">
+	<img alt="Quanto Flx Common Text Formats Demo #2" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/QFCTFPreview1_0.png" align="right" width="190">
 </picture>
 
 ```
@@ -130,7 +130,7 @@ Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, ad
 A monochrome icon is a flat icon that consists of only white and transparent parts, such as this one (use dark mode to view):
 
 <div align="center">
-	<img alt="Monochrome icon sample" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/Skins/QuantoFlx/%40Resources/Image/MonoIcons/20/Quanto.png" width="40">
+	<img alt="Monochrome icon sample" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/Skins/QuantoFlx/%40Resources/Image/MonoIcons/20/Quanto.png" width="40">
 </div>
 
 Here is an example:

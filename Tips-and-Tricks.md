@@ -17,7 +17,7 @@ In the following, Quanto Flx will be referred to as QF.
 QF will provide you with as many functions as possible to customize your desktop. This article aims to introduce you how to flexibly use some of QF's functions so that you can beautify your desktop more easily.
 
 <div align="center">
-	<img alt="Quanto Flx Demo Overview" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Demo/Overview.png" width="400">
+	<img alt="Quanto Flx Demo Overview" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Demo/Overview.png" width="400">
 </div>
 
 # Create a special QF shortcut
@@ -31,7 +31,7 @@ For the sake of distinction, the shortcut skins created using the QF Shortcut Wi
 You can first follow the normal steps to create a shortcut on the desktop, and then select the first option in the QF Shortcut Wizard to let this QF shortcut point to the shortcut on the desktop. This is useful if you want to hide desktop icons and use QF shortcuts instead.
 
 <div align="center">
-	<img alt="Indirectly pointing to the target" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Wiki/Tips-and-Tricks/0000.png" width="644">
+	<img alt="Indirectly pointing to the target" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Wiki/Tips-and-Tricks/0000.png" width="644">
 </div>
 
 For website shortcuts, you can first right-click on a blank area on the desktop and select "New" -> "Shortcut", and then paste the target URL in, so that a website shortcut can be created.

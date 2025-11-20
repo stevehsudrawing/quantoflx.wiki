@@ -11,17 +11,17 @@
 | [Weather](#Weather)			| [World Clock](#World-Clock)	|					|				|
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calculator_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calculator_1.png">
-	<img alt="Calculator Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calculator_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Calculator_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Calculator_1.png">
+	<img alt="Calculator Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Calculator_0.png" align="right" width="32">
 </picture>
 
 # Calculator
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Calculator_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Calculator_1.png">
-	<img alt="Calculator Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Calculator_0.png" align="right" width="256">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Calculator_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Calculator_1.png">
+	<img alt="Calculator Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Calculator_0.png" align="right" width="256">
 </picture>
 
 A simple desktop calculator.
@@ -49,17 +49,17 @@ Click buttons to enter the formula into the calculator. Click `=` to display the
 | `Sound`	| Sound			| Integer	| 0/1			| 1		| This option determines whether the button makes a sound when clicked.	|
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calendar_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calendar_1.png">
-	<img alt="Calendar Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Calendar_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Calendar_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Calendar_1.png">
+	<img alt="Calendar Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Calendar_0.png" align="right" width="32">
 </picture>
 
 # Calendar
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Calendar_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Calendar_1.png">
-	<img alt="Calendar Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Calendar_0.png" align="right" width="192">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Calendar_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Calendar_1.png">
+	<img alt="Calendar Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Calendar_0.png" align="right" width="192">
 </picture>
 
 Shows today's date or the calendar for the month.
@@ -90,17 +90,17 @@ For 4x4 style: Move the cursor to the highlighted date to view the holiday (if "
 | List of Events	| `#Pk@#\Config\SkinSettings\CalendarEvents.xml`	| You can find the correct way to edit it in the "Using Event Files" entry in [this document](https://smurfier.github.io/LuaCalendar/).	|
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Clock_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Clock_1.png">
-	<img alt="Clock Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Clock_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Clock_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Clock_1.png">
+	<img alt="Clock Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Clock_0.png" align="right" width="32">
 </picture>
 
 # Clock
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Clock_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Clock_1.png">
-	<img alt="Clock Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Clock_0.png" align="right" width="192">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Clock_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Clock_1.png">
+	<img alt="Clock Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Clock_0.png" align="right" width="192">
 </picture>
 
 Displays the current time in the form of a digital or skeuomorphic clock.
@@ -125,17 +125,17 @@ Displays the current time in the form of a digital or skeuomorphic clock.
 | `Ppos.X.Nm`	<br>`Ppos.Y.Nm`	| Text Position Offset (Horizontal/Vertical)	| Integer	| Any integer												| 0		| If the numbers displayed on the skin are in the wrong position, you can try adjusting these values. Only available in 4x4 style.							|
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Desktop_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Desktop_1.png">
-	<img alt="Desktop Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Desktop_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Desktop_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Desktop_1.png">
+	<img alt="Desktop Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Desktop_0.png" align="right" width="32">
 </picture>
 
 # Desktop
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Desktop_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Desktop_1.png">
-	<img alt="Desktop Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Desktop_0.png" align="right" width="160">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Desktop_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Desktop_1.png">
+	<img alt="Desktop Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Desktop_0.png" align="right" width="160">
 </picture>
 
 Click to show or hide skins on the desktop.
@@ -144,7 +144,7 @@ Click to show or hide skins on the desktop.
 
 Click to show or hide skins on the desktop.
 
-Only available in "Customizable Size" style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
+Only available in "Customizable Size" style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
 
 ## Skin Settings
 
@@ -158,22 +158,22 @@ Only available in "Customizable Size" style: Drag <picture><source media="(prefe
 |---------------|---------------------------------------|---------------|-------------------------------|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `SPW`		| Width					| Integer	| [2,16]			| 4			| The custom width of this skin in "Customizable Size" style.																																																											|
 | `SPH`		| Height				| Integer	| [2,16]			| 2			| The custom height of this skin in "Customizable Size" style.																																																											|
-| `QuickResize`	| Enable "Quick Resizing"		| Integer	| 0/1				| 1			| If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style.	|
+| `QuickResize`	| Enable "Quick Resizing"		| Integer	| 0/1				| 1			| If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style.	|
 | `Cstm.Im`	| Custom icon				| String	| The path of a local image	| `#Pk@#Image\Desktop`	| -																																																																		|
 | `ASIIOW`	| Always show icon instead of wallpaper	| Integer	| 0/1				| 0			| -																																																																		|
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/FolderViewer_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/FolderViewer_1.png">
-	<img alt="FolderViewer Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/FolderViewer_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/FolderViewer_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/FolderViewer_1.png">
+	<img alt="FolderViewer Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/FolderViewer_0.png" align="right" width="32">
 </picture>
 
 # Folder Viewer
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/FolderViewer_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/FolderViewer_1.png">
-	<img alt="FolderViewer Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/FolderViewer_0.png" align="right" width="512">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/FolderViewer_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/FolderViewer_1.png">
+	<img alt="FolderViewer Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/FolderViewer_0.png" align="right" width="512">
 </picture>
 
 Displays the contents of a folder and can interact with files.
@@ -186,7 +186,7 @@ Left-click the icon or name of the file to open it (always from the outside), an
 
 When the quantity of files in the folder exceeds the capacity of this panel, you can use the mouse wheel to browse.
 
-Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
+Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
 
 ### Explorer Mode
 
@@ -236,17 +236,17 @@ Click the `+` icon in the upper right corner to add an empty file or folder.
 | `DragNDropAction`	| Action after drag and drop	| Selection		| `Copy` - Copy it to this folder<br>`Move` - Move it to this folder<br>`Shortcut` - Create a shortcut	| `Shortcut`			| -																												|
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Gallery_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Gallery_1.png">
-	<img alt="Gallery Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Gallery_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Gallery_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Gallery_1.png">
+	<img alt="Gallery Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Gallery_0.png" align="right" width="32">
 </picture>
 
 # Gallery
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Gallery_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Gallery_1.png">
-	<img alt="Gallery Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Gallery_0.png" align="right" width="256">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Gallery_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Gallery_1.png">
+	<img alt="Gallery Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Gallery_0.png" align="right" width="256">
 </picture>
 
 Shuffle images from a folder.
@@ -259,7 +259,7 @@ Move the cursor to the file name in the upper left corner to display its path an
 
 Clicking the "Zoom" icon will use the image viewer to open the image. Clicking the "Next Image" icon will randomly switch to a picture. Clicking the "Open this folder" icon will open the folder where the picture is located. Clicking the "Settings" icon will open the skin settings.
 
-Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
+Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
 
 ## Skin Settings
 
@@ -279,17 +279,17 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.
 | `Animation`		| Animation			| Selection	| `00` - None<br>`01` - Fade in<br>`02` - Slide in<br>`03` - Zoom in<br>`04` - Shutters<br>`05` - Checkerboard<br>`06` - Grid<br>`07` - Brush	| `03`				| Select the transition animation that appears when switching between images.	|
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/MediaControl_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/MediaControl_1.png">
-	<img alt="MediaControl Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/MediaControl_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/MediaControl_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/MediaControl_1.png">
+	<img alt="MediaControl Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/MediaControl_0.png" align="right" width="32">
 </picture>
 
 # Media Control
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/MediaControl_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/MediaControl_1.png">
-	<img alt="MediaControl Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/MediaControl_0.png" align="right" width="264">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/MediaControl_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/MediaControl_1.png">
+	<img alt="MediaControl Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/MediaControl_0.png" align="right" width="264">
 </picture>
 
 To control your music player in your fingertips.
@@ -302,15 +302,15 @@ When the cursor is moved over it, the skin's appearance will change and some but
 
 | Icons																																																																																																																									| Description					|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|-----------------------------------------------|
-|<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/State_0_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/State_0_1.png"> <img alt="Play" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/State_0_0.png" width="24"></picture> <picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/State_1_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/State_1_1.png"> <img alt="Pause" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/State_1_1.png" width="24"></picture>						| Play or Pause					|
-|<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/PreviousTrack_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/PreviousTrack_1.png"> <img alt="Previous Track" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/PreviousTrack_0.png" width="24"></picture> <picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/NextTrack_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/NextTrack_1.png"> <img alt="Next Track" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/NextTrack_0.png" width="24"></picture>	| Previous / Next Track				|
-|<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Info_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Info_1.png"> <img alt="Infomation" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Info_0.png" width="24"></picture>																																																																| Infomation. Click to copy it			|
-|<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Repeat_0_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Repeat_0_1.png"> <img alt="Repeat" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Repeat_0_0.png" width="24"></picture>																																																															| Repeat. Shows only for supported players	|
-|<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Shuffle_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Shuffle_1.png"> <img alt="Shuffle" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Shuffle_0.png" width="24"></picture>																																																															| Shuffle. Shows only for supported players	|
-|<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Open_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Open_1.png"> <img alt="Open" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Open_0.png" width="24"></picture>																																																																	| Open the player you selected in Skin Settings	|
-|<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Settings_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Settings_1.png"> <img alt="Settings" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Settings_0.png" width="24"></picture>																																																															| Open Skin Settings				|
-|<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/LikeOrDislike_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/LikeOrDislike_1.png"> <img alt="Like or Dislike" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/LikeOrDislike_0.png" width="54"></picture>																																																												| Like or Dislike. Shows only in certain modes	|
-|<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Stars_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Stars_1.png"> <img alt="Stars" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Stars_0.png" width="144"></picture>																																																																| Rating. Shows only in certain modes		|
+|<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/State_0_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/State_0_1.png"> <img alt="Play" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/State_0_0.png" width="24"></picture> <picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/State_1_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/State_1_1.png"> <img alt="Pause" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/State_1_1.png" width="24"></picture>						| Play or Pause					|
+|<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/PreviousTrack_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/PreviousTrack_1.png"> <img alt="Previous Track" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/PreviousTrack_0.png" width="24"></picture> <picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/NextTrack_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/NextTrack_1.png"> <img alt="Next Track" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/NextTrack_0.png" width="24"></picture>	| Previous / Next Track				|
+|<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Info_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Info_1.png"> <img alt="Infomation" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Info_0.png" width="24"></picture>																																																																| Infomation. Click to copy it			|
+|<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Repeat_0_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Repeat_0_1.png"> <img alt="Repeat" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Repeat_0_0.png" width="24"></picture>																																																															| Repeat. Shows only for supported players	|
+|<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Shuffle_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Shuffle_1.png"> <img alt="Shuffle" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Shuffle_0.png" width="24"></picture>																																																															| Shuffle. Shows only for supported players	|
+|<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Open_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Open_1.png"> <img alt="Open" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Open_0.png" width="24"></picture>																																																																	| Open the player you selected in Skin Settings	|
+|<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Settings_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Settings_1.png"> <img alt="Settings" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Settings_0.png" width="24"></picture>																																																															| Open Skin Settings				|
+|<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/LikeOrDislike_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/LikeOrDislike_1.png"> <img alt="Like or Dislike" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/LikeOrDislike_0.png" width="54"></picture>																																																												| Like or Dislike. Shows only in certain modes	|
+|<picture> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Stars_0.png"> <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Stars_1.png"> <img alt="Stars" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Stars_0.png" width="144"></picture>																																																																| Rating. Shows only in certain modes		|
 
 ## Extra Context Menu
 
@@ -372,17 +372,17 @@ When using `WebNowPlaying` Plugin, make sure that *only one player is running*, 
 If your music player is not mentioned here, it is *not supported* by this skin, such as Kugou Music (酷狗音乐), QQ Music (QQ 音乐), etc.
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/RSS_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/RSS_1.png">
-	<img alt="RSS Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/RSS_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/RSS_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/RSS_1.png">
+	<img alt="RSS Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/RSS_0.png" align="right" width="32">
 </picture>
 
 # RSS Feeds
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/RSS_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/RSS_1.png">
-	<img alt="RSS Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/RSS_0.png" align="right" width="128">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/RSS_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/RSS_1.png">
+	<img alt="RSS Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/RSS_0.png" align="right" width="128">
 </picture>
 
 Keep track of the latest news from your RSS feeds.
@@ -393,7 +393,7 @@ The content will only be displayed if the network conditions are normal, the tar
 
 Click a title to open the pointed website. Scroll the wheel to browse the retrieved titles.
 
-Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
+Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
 
 ## Skin Settings
 
@@ -414,17 +414,17 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.
 | `UserAgent`	| User Agent			| String	| A [valid user agent](https://docs.rainmeter.net/manual/measures/webparser/#UserAgent)				| `Rainmeter WebParser plugin`	| Normally, you don't need to modify it unless you have special needs.									|
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Search_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Search_1.png">
-	<img alt="Search Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Search_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Search_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Search_1.png">
+	<img alt="Search Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Search_0.png" align="right" width="32">
 </picture>
 
 # Search
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Search_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Search_1.png">
-	<img alt="Search Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Search_0.png" align="right" width="128">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Search_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Search_1.png">
+	<img alt="Search Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Search_0.png" align="right" width="128">
 </picture>
 
 A simple desktop search bar.
@@ -433,7 +433,7 @@ A simple desktop search bar.
 
 Click the skin or press the set shortcut key to activate the text box. Enter what you want to search for and press "Enter" key to view the search results through the browser.
 
-Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
+Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
 
 ## Skin Settings
 
@@ -446,23 +446,23 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.
 | Variable Name	| Friendly Option Name		| Type		| Possible Values																| Default	| Description																																																																	|
 |---------------|-------------------------------|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `PW`		| Width				| Integer	| [2,16]																	| 4		| The custom width of this skin.																																																														|
-| `QuickResize`	| Enable "Quick Resizing"	| Integer	| 0/1																		| 1		| If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style.	|
+| `QuickResize`	| Enable "Quick Resizing"	| Integer	| 0/1																		| 1		| If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style.	|
 | `ScEg`	| Search Engine			| Selection	| `0` - Baidu	<br>`1` - Google	<br>`2` - Microsoft Bing	<br>`3` - Wikipedia	<br>`4` - Yahoo!	<br>`5` - Yandex	| `1`		| Choose a search engine that you commonly use.																																																													|
 | `HotKey`	| Hotkey			| String	| A valid key combination															| `Crtl Alt /`	| Separate the two keys with a space. If you do not need to use it, leave it blank.																																																								|
 | `Cylindrical`	| Cylindrical			| Integer	| 0/1																		| 0		| If enabled, the skin's appearance will become cylindrical.																																																											|
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Start_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Start_1.png">
-	<img alt="Start Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Start_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Start_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Start_1.png">
+	<img alt="Start Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Start_0.png" align="right" width="32">
 </picture>
 
 # Start
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Start_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Start_1.png">
-	<img alt="Start Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Start_0.png" align="right" width="192">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Start_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Start_1.png">
+	<img alt="Start Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Start_0.png" align="right" width="192">
 </picture>
 
 Like the Start button on the taskbar, click to open the Start menu.
@@ -471,7 +471,7 @@ Like the Start button on the taskbar, click to open the Start menu.
 
 Like the Start button on the taskbar, click to open the Start menu. 
 
-Only available in "Customizable Size" style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
+Only available in "Customizable Size" style: Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
 
 ## Skin Settings
 
@@ -485,23 +485,23 @@ Only available in "Customizable Size" style: Drag <picture><source media="(prefe
 |---------------|-------------------------------|---------------|-------------------------------------------------------------------------------------------------------|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `SPW`		| Width				| Integer	| [2,16]												| 4			| The custom width of this skin in "Customizable Size" style.																																																											|
 | `SPH`		| Height			| Integer	| [2,16]												| 2			| The custom height of this skin in "Customizable Size" style.																																																											|
-| `QuickResize`	| Enable "Quick Resizing"	| Integer	| 0/1													| 1			| If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style.	|
+| `QuickResize`	| Enable "Quick Resizing"	| Integer	| 0/1													| 1			| If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style.	|
 | `IconStyle`	| Icon Style			| Selection	| `11` - Windows 11	<br>`8/10` - Windows 8/10	<br>`7` - Windows 7	<br>`0` - Custom Image	| `#Sy.Vr#`		| The first three icons will be colored according to the Accent Color. If you select "Custom Image", you must select a valid image.																																																		|
 | `CstmIm`	| Custom Image			| String	| The path of any image											| `#@#Image\Null.png`	| It only works when the "Icon Style" is "Custom Image".																																																											|
 | `FEPWI`	| Fill entire panel with image	| Integer	| 0/1													| 0			| If enabled, the image fills the entire skin. It only works when the "Icon Style" is "Custom Image".																																																						|
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/StickyNotes_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/StickyNotes_1.png">
-	<img alt="StickyNotes Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/StickyNotes_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/StickyNotes_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/StickyNotes_1.png">
+	<img alt="StickyNotes Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/StickyNotes_0.png" align="right" width="32">
 </picture>
 
 # Sticky Notes
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/StickyNotes_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/StickyNotes_1.png">
-	<img alt="StickyNotes Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/StickyNotes_0.png" align="right" width="128">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/StickyNotes_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/StickyNotes_1.png">
+	<img alt="StickyNotes Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/StickyNotes_0.png" align="right" width="128">
 </picture>
 
 A simple tool for documenting something.
@@ -519,7 +519,7 @@ Click the "Add Another" button to add another Sticky Note.
 
 Click the "Settings" button to open Skin Settings.
 
-Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
+Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
 
 ### Text Formatting
 
@@ -562,9 +562,9 @@ Insert the following code into the two ends of the text to get the corresponding
 The following is a sample text and its rendering effect:
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPreview_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPreview_1.png">
-	<img alt="Quanto Flx Common Text Formats Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPreview_0.png" align="right" width="190">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/QFCTFPreview_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/QFCTFPreview_1.png">
+	<img alt="Quanto Flx Common Text Formats Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/QFCTFPreview_0.png" align="right" width="190">
 </picture>
 
 ```
@@ -580,9 +580,9 @@ __Underline__	--Strikethrough--
 ```
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPreview1_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPreview1_1.png">
-	<img alt="Quanto Flx Common Text Formats Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/QFCTFPreview1_0.png" align="right" width="190">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/QFCTFPreview1_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/QFCTFPreview1_1.png">
+	<img alt="Quanto Flx Common Text Formats Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/QFCTFPreview1_0.png" align="right" width="190">
 </picture>
 
 ```
@@ -633,17 +633,17 @@ Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, ad
 | Contents		| `#Pk@#Config\SkinSettings\StickyNotes\(Index).txt`	| This text file stores the contents of the corresponding Sticky Note.	|
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/ToDoList_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/ToDoList_1.png">
-	<img alt="ToDoList Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/ToDoList_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/ToDoList_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/ToDoList_1.png">
+	<img alt="ToDoList Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/ToDoList_0.png" align="right" width="32">
 </picture>
 
 # To-Do List
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/ToDoList_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/ToDoList_1.png">
-	<img alt="ToDoList Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/ToDoList_0.png" align="right" width="128">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/ToDoList_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/ToDoList_1.png">
+	<img alt="ToDoList Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/ToDoList_0.png" align="right" width="128">
 </picture>
 
 A practical tool for recording matters.
@@ -658,7 +658,7 @@ Check the checkbox on the left to indicate "Resolved". Light the star on the lef
 
 When the quantity of files in the folder exceeds the capacity of this panel, you can use the mouse wheel to browse.
 
-Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
+Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png" width="16"></picture> in the lower right corner to resize.
 
 ## Skin Settings
 
@@ -674,17 +674,17 @@ Drag <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.
 | `Title`	| Title			| String	| Any text		| `#Tm.To_Do_List#`	| You can customize the title of this skin.					|
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Weather_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Weather_1.png">
-	<img alt="Weather Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/Weather_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Weather_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Weather_1.png">
+	<img alt="Weather Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/Weather_0.png" align="right" width="32">
 </picture>
 
 # Weather
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Weather_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Weather_1.png">
-	<img alt="Weather Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/Weather_0.png" align="right" width="384">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Weather_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Weather_1.png">
+	<img alt="Weather Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/Weather_0.png" align="right" width="384">
 </picture>
 
 See what the weather looks like around the world.
@@ -763,47 +763,47 @@ A weather icon pack is a folder that stores icons representing various weather c
 
 | Night																						| Day																						| File Name	| Description			|
 |:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|---------------|-------------------------------|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/00.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/00.png">	| `00.png`	| Clear sky			|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/01.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/01.png">	| `01.png`	| Mainly clear			|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/02.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/02.png">	| `02.png`	| Partly cloudy			|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/03.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/03.png">	| `03.png`	| Overcast			|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/45.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/45.png">	| `45.png`	| Fog				|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/48.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/48.png">	| `48.png`	| Depositing rime fog		|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/51.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/51.png">	| `51.png`	| Light drizzle			|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/53.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/53.png">	| `53.png`	| Moderate drizzle		|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/55.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/55.png">	| `55.png`	| Heavy drizzle			|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/56.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/56.png">	| `56.png`	| Freezing drizzle		|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/57.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/57.png">	| `57.png`	| Heavy freezing drizzle	|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/61.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/61.png">	| `61.png`	| Slight rain			|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/63.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/63.png">	| `63.png`	| Moderate rain			|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/65.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/65.png">	| `65.png`	| Heavy rain			|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/66.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/66.png">	| `66.png`	| Freezing rain			|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/67.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/67.png">	| `67.png`	| Heavy freezing rain		|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/71.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/71.png">	| `71.png`	| Slight snow			|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/73.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/73.png">	| `73.png`	| Moderate snow			|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/75.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/75.png">	| `75.png`	| Heavy snow			|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/77.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/77.png">	| `77.png`	| Snow grains			|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/80.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/80.png">	| `80.png`	| Slight rain showers		|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/81.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/81.png">	| `81.png`	| Moderate rain showers		|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/82.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/82.png">	| `82.png`	| Heavy rain showers		|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/85.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/85.png">	| `85.png`	| Moderate snow showers		|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/86.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/86.png">	| `86.png`	| Heavy snow showers		|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/95.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/95.png">	| `95.png`	| Thunderstorm			|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/96.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/96.png">	| `96.png`	| Thunderstorm with slight hail	|
-| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/99.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/main/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/99.png">	| `99.png`	| Thunderstorm with heavy hail	|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/00.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/00.png">	| `00.png`	| Clear sky			|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/01.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/01.png">	| `01.png`	| Mainly clear			|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/02.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/02.png">	| `02.png`	| Partly cloudy			|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/03.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/03.png">	| `03.png`	| Overcast			|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/45.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/45.png">	| `45.png`	| Fog				|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/48.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/48.png">	| `48.png`	| Depositing rime fog		|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/51.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/51.png">	| `51.png`	| Light drizzle			|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/53.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/53.png">	| `53.png`	| Moderate drizzle		|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/55.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/55.png">	| `55.png`	| Heavy drizzle			|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/56.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/56.png">	| `56.png`	| Freezing drizzle		|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/57.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/57.png">	| `57.png`	| Heavy freezing drizzle	|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/61.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/61.png">	| `61.png`	| Slight rain			|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/63.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/63.png">	| `63.png`	| Moderate rain			|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/65.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/65.png">	| `65.png`	| Heavy rain			|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/66.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/66.png">	| `66.png`	| Freezing rain			|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/67.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/67.png">	| `67.png`	| Heavy freezing rain		|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/71.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/71.png">	| `71.png`	| Slight snow			|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/73.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/73.png">	| `73.png`	| Moderate snow			|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/75.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/75.png">	| `75.png`	| Heavy snow			|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/77.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/77.png">	| `77.png`	| Snow grains			|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/80.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/80.png">	| `80.png`	| Slight rain showers		|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/81.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/81.png">	| `81.png`	| Moderate rain showers		|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/82.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/82.png">	| `82.png`	| Heavy rain showers		|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/85.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/85.png">	| `85.png`	| Moderate snow showers		|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/86.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/86.png">	| `86.png`	| Heavy snow showers		|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/95.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/95.png">	| `95.png`	| Thunderstorm			|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/96.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/96.png">	| `96.png`	| Thunderstorm with slight hail	|
+| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/0/99.png">	| <img width="32" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/refs/heads/snapshot/Skins/QuantoFlx/Package/QuantoFlx.Gadgets/%40/Image/Weather/1/99.png">	| `99.png`	| Thunderstorm with heavy hail	|
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/WorldClock_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/WorldClock_1.png">
-	<img alt="WorldClock Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Icons/WorldClock_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/WorldClock_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/WorldClock_1.png">
+	<img alt="WorldClock Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Icons/WorldClock_0.png" align="right" width="32">
 </picture>
 
 # World Clock
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/WorldClock_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/WorldClock_1.png">
-	<img alt="WorldClock Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Gadgets/Images/WorldClock_0.png" align="right" width="256">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/WorldClock_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/WorldClock_1.png">
+	<img alt="WorldClock Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Gadgets/Images/WorldClock_0.png" align="right" width="256">
 </picture>
 
 View time around the world.

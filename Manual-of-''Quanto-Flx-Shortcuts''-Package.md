@@ -8,17 +8,17 @@
 * [Shortcut Group and Auto-Hide Function](#Shortcut-Group-and-Auto-Hide-Function)
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Shortcuts/Icons/Shortcuts_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Shortcuts/Icons/Shortcuts_1.png">
-	<img alt="Shortcuts Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Shortcuts/Icons/Shortcuts_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Shortcuts/Icons/Shortcuts_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Shortcuts/Icons/Shortcuts_1.png">
+	<img alt="Shortcuts Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Shortcuts/Icons/Shortcuts_0.png" align="right" width="32">
 </picture>
 
 # Shortcut
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Shortcuts/Images/Shortcuts_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Shortcuts/Images/Shortcuts_1.png">
-	<img alt="Shortcuts Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Shortcuts/Images/Shortcuts_0.png" align="right" width="128">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Shortcuts/Images/Shortcuts_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Shortcuts/Images/Shortcuts_1.png">
+	<img alt="Shortcuts Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Shortcuts/Images/Shortcuts_0.png" align="right" width="128">
 </picture>
 
 Similar to the Shortcuts on the desktop, in Quanto Flx, these shortcuts are designed in the form of tiles.
@@ -26,9 +26,9 @@ Similar to the Shortcuts on the desktop, in Quanto Flx, these shortcuts are desi
 This package comes with 260 preset shortcuts and up to 240 custom shortcuts can be set.
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Shortcuts/Images/Overview_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Shortcuts/Images/Overview_1.png">
-	<img alt="Shortcuts Overview" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Shortcuts/Images/Overview_0.png" width="540">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Shortcuts/Images/Overview_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Shortcuts/Images/Overview_1.png">
+	<img alt="Shortcuts Overview" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Shortcuts/Images/Overview_0.png" width="540">
 </picture>
 
 ## Usage
@@ -78,17 +78,17 @@ Generally, when you want to modify the configuration of the shortcut, this Wizar
 When modifying the preset shortcuts, some options are **not allowed to be changed**, such as its name and target, but its icons and large icons and banners can still be modified.
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Shortcuts/Icons/ShortcutGroups_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Shortcuts/Icons/ShortcutGroups_1.png">
-	<img alt="ShortcutGroups Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Shortcuts/Icons/ShortcutGroups_0.png" align="right" width="32">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Shortcuts/Icons/ShortcutGroups_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Shortcuts/Icons/ShortcutGroups_1.png">
+	<img alt="ShortcutGroups Icon" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Shortcuts/Icons/ShortcutGroups_0.png" align="right" width="32">
 </picture>
 
 # Shortcut Group and Auto-Hide Function
 
 <picture>
-	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Shortcuts/Images/ShortcutGroups_0.png">
-	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Shortcuts/Images/ShortcutGroups_1.png">
-	<img alt="ShortcutGroups Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/QuantoFlx.Shortcuts/Images/ShortcutGroups_0.png" align="right" width="160">
+	<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Shortcuts/Images/ShortcutGroups_0.png">
+	<source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Shortcuts/Images/ShortcutGroups_1.png">
+	<img alt="ShortcutGroups Demo" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/QuantoFlx.Shortcuts/Images/ShortcutGroups_0.png" align="right" width="160">
 </picture>
 
 The purpose of the shortcut grouping is to be able to show or hide multiple shortcuts at one time. Its essence is [Skin Group](https://docs.rainmeter.net/manual/groups/), which can be shown or hidden through the Rainmeter Bang command.
@@ -111,7 +111,7 @@ Just like the "Folder" icon on the phone, click to show or hide multiple shortcu
 |-------------------------------|-------------------------------|---------------|-----------------------|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `Im.**_Cl`	<br>`Im.**_Mn`	| Choose an icon		| Action	| -			| -		| This will **only** affect the appearance of this skin **without** affecting the selected shortcut.																																																						|
 | `CW`	<br>`CH`		| Width & Height		| Integer	| [2,16]		| 2, 2		| The custom width and height of this skin in "Customizable Size" style.																																																									|
-| `QuickResize`			| Enable "Quick Resizing"	| Integer	| 0/1			| 1		| If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/main/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style.	|
+| `QuickResize`			| Enable "Quick Resizing"	| Integer	| 0/1			| 1		| If turned off, <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png"><source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_1.png"><img alt="Resize" src="https://raw.githubusercontent.com/stevehsudrawing/quantoflx/snapshot/.github/images/Misc/Resize_0.png" width="16"></picture> will be hidden in "Customizable Size" style.	|
 
 ## Prepare Shortcuts
 
